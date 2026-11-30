@@ -198,7 +198,7 @@ You can connect to the kista from your local computer using the built in SFTP to
 sftp -oPort=<port-number> <username>@ekista.hdc.ntnu.no
 
 # -- practical example
-sftp -oPort=2124 johndoe-importer@ekista.hdc.ntnu.no
+sftp -oPort=2124 johndoe-upload@ekista.hdc.ntnu.no
 ```
 
 Once logged in you can follow the examples from our [internal kista guide](/do-science/data-transfers/internal-kista) for [upload](/do-science/data-transfers/internal-kista#upload) or [download](/do-science/data-transfers/internal-kista#download) of data.
