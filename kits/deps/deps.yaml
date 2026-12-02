@@ -1,0 +1,72 @@
+schemaVersion: "3"
+kind: mixin
+displayName: Project dependencies
+description: Dependencies and internet openings.
+version: "1.0.0"
+
+capabilities:
+  # Which hosts the sandbox may reach.
+  - type: com.docker.sandbox/network-policy@1
+    config:
+      # Open only while the install commands below run.
+      install:
+        allow:
+          # Debian mirrors (deb.debian.org also serves debian-security)
+          - deb.debian.org
+          # The base image's own apt repository (Docker Hardened Images)
+          - dhi.io
+          # Ubuntu package mirrors (ports.ubuntu.com serves arm64 / Apple Silicon).
+          - archive.ubuntu.com
+          - security.ubuntu.com
+          - ports.ubuntu.com
+          # uv installer script + the release binary it downloads
+          - astral.sh
+          - releases.astral.sh
+          - github.com
+          - release-assets.githubusercontent.com
+          - objects.githubusercontent.com
+          # PyPI, for `uv tool install tox`
+          - pypi.org
+          - files.pythonhosted.org
+
+      # Open while Claude is working.
+      runtime:
+        allow:
+          # GitHub
+          - github.com
+          - release-assets.githubusercontent.com
+          - objects.githubusercontent.com
+          # PyPI (files.pythonhosted.org serves the package downloads)
+          # -- used by tox tests
+          - pypi.org
+          - files.pythonhosted.org
+          # uv installer script + the release binary it downloads
+          - astral.sh
+          - releases.astral.sh
+
+  # Commands to run inside the sandbox.
+  - type: com.docker.sandbox/lifecycle@1
+    config:
+      # Run once, when the sandbox is created.
+      install:
+        - description: System packages
+          command: >-
+            apt-get update
+            && apt-get install -y --no-install-recommends ncdu
+          user: "0"  # root
+
+        - description: uv global installation
+          # Download to a file first so a failed download fails the step,
+          # then check that uv actually works.
+          command: >-
+            curl -LsSf https://astral.sh/uv/install.sh -o /tmp/uv-install.sh
+            && UV_NO_MODIFY_PATH=1 UV_INSTALL_DIR=/usr/local/bin sh /tmp/uv-install.sh
+            && /usr/local/bin/uv --version
+          user: "0"
+          env: [HTTP_PROXY, HTTPS_PROXY]
+
+        - description: tox with uv
+          # Runs as the agent user, so tox lands in ~/.local/bin
+          command: /usr/local/bin/uv tool install tox --with tox-uv-bare
+          user: "1000"
+          env: [HTTP_PROXY, HTTPS_PROXY]
