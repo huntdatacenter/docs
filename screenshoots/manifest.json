@@ -1,0 +1,42 @@
+[
+  {
+    "route": "/",
+    "label": "Home",
+    "desktop": "desktop/home.png",
+    "mobile": "mobile/home.png",
+    "desktopSize": "1280 × 1474 px",
+    "mobileSize": "780 × 4926 px"
+  },
+  {
+    "route": "/do-science/",
+    "label": "Do science",
+    "desktop": "desktop/do-science.png",
+    "mobile": "mobile/do-science.png",
+    "desktopSize": "1280 × 1695 px",
+    "mobileSize": "780 × 4814 px"
+  },
+  {
+    "route": "/administer-science/",
+    "label": "Administer science",
+    "desktop": "desktop/administer-science.png",
+    "mobile": "mobile/administer-science.png",
+    "desktopSize": "1280 × 1667 px",
+    "mobileSize": "780 × 4758 px"
+  },
+  {
+    "route": "/govern-science/",
+    "label": "Govern science",
+    "desktop": "desktop/govern-science.png",
+    "mobile": "mobile/govern-science.png",
+    "desktopSize": "1280 × 1379 px",
+    "mobileSize": "780 × 3894 px"
+  },
+  {
+    "route": "/about/",
+    "label": "About",
+    "desktop": "desktop/about.png",
+    "mobile": "mobile/about.png",
+    "desktopSize": "1280 × 993 px",
+    "mobileSize": "780 × 2104 px"
+  }
+]
