@@ -6,6 +6,9 @@ description: >-
   README (Python 3.13, Node.js 24, Yarn 4), with that environment on PATH.
 version: "1.0.0"
 
+# Lets other kits ask to be installed after this one.
+provides: ["micromamba-node24"]
+
 capabilities:
   # Which hosts the sandbox may reach.
   - type: com.docker.sandbox/network-policy@1
