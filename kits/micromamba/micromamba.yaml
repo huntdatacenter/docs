@@ -22,6 +22,10 @@ capabilities:
           - objects.githubusercontent.com
           # conda-forge channel: package index and package downloads
           - conda.anaconda.org
+          # npm packages for the `yarn install` step below
+          - registry.yarnpkg.com
+          - registry.npmjs.org
+          - repo.yarnpkg.com
 
       # Open while the agent is working.
       runtime:
@@ -89,3 +93,18 @@ capabilities:
             'case ":$PATH:" in *":/opt/micromamba/envs/node24/bin:"*) ;; *) export PATH="/opt/micromamba/envs/node24/bin:$PATH" ;; esac'
             >> /etc/sandbox-persistent.sh
           user: "0"
+
+        - description: yarn install in the repository
+          # Same as running `yarn install --immutable` yourself after the
+          # sandbox starts: node_modules is ready, and the lockfile is
+          # never rewritten (the step fails instead, like CI).
+          # Skipped with a message if the repository is not mounted yet.
+          command: >-
+            cd "${WORKSPACE_DIR:?WORKSPACE_DIR not set}"
+            && if [ ! -f package.json ]; then
+            echo "no package.json in $WORKSPACE_DIR, skipping yarn install";
+            exit 0; fi
+            && export PATH="/opt/micromamba/envs/node24/bin:$PATH"
+            && yarn install --immutable
+          user: "1000"
+          env: [WORKSPACE_DIR, HTTP_PROXY, HTTPS_PROXY]
