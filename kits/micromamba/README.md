@@ -2,7 +2,7 @@
 
 This kit gives a new sandbox the same `node24` environment the main README builds by hand with `mamba create`:
 Python 3.13, Node.js 24 and Yarn 4 from conda-forge.
-`yarn install`, `yarn dev`, `yarn test --run` and `yarn build` then work straight away.
+It also runs `yarn install --immutable` in the repository, so `yarn dev`, `yarn test --run` and `yarn build` work straight away.
 
 The kit definition is in [`micromamba.yaml`](./micromamba.yaml).
 It follows the same layout as [`../deps/deps.yaml`](../deps/deps.yaml).
@@ -31,10 +31,9 @@ It follows the same layout as [`../deps/deps.yaml`](../deps/deps.yaml).
    yarn --version    # 4.x
    ```
 
-4. Install the dependencies and run the site:
+4. The dependencies are already installed (step 4 below), so run the site:
 
    ```bash
-   yarn install
    yarn dev
    ```
 
@@ -50,6 +49,7 @@ Anything not listed here stays blocked.
 | -------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------- |
 | During install only        | `github.com`, `release-assets.githubusercontent.com`, `objects.githubusercontent.com` | Download the micromamba binary          |
 | During install only        | `conda.anaconda.org`                                                          | conda-forge packages for the environment |
+| During install only        | `registry.yarnpkg.com`, `registry.npmjs.org`, `repo.yarnpkg.com`              | `yarn install` (step 4)                   |
 | While the agent is working | `conda.anaconda.org`                                                          | Add or update packages later             |
 | While the agent is working | `registry.yarnpkg.com`, `registry.npmjs.org`                                  | `yarn install`                            |
 | While the agent is working | `repo.yarnpkg.com`                                                            | `yarn set version` and corepack           |
@@ -72,6 +72,14 @@ Anything not listed here stays blocked.
    Shell hooks and completion scripts must not go in that file, because they break the agent's Bash tool.
    The step only adds its lines once, even if it runs again.
 
+4. **`yarn install` in the repository** (as the agent user).
+   Goes to `$WORKSPACE_DIR` (the repository folder) and runs `yarn install --immutable` with node24 first in PATH.
+   `--immutable` means `yarn.lock` is never rewritten: if it is out of date, the step fails, the same way CI does.
+   If there is no `package.json` there, the step prints a message and skips instead of failing.
+   `node_modules` lands in the repository folder, which is shared with the host, so it is still there in the next sandbox.
+   The warnings `esbuild ... lists build scripts, but all build scripts have been disabled` are expected,
+   because `.yarnrc.yml` sets `enableScripts: false`.
+
 ## Everyday use
 
 - Add a package: `micromamba install -n node24 -c conda-forge <package>`
@@ -87,6 +95,7 @@ What has been tested, and what has not:
 | Step 1: download micromamba           | Works (`sbx env run`, micromamba 2.10.0 on aarch64)                     |
 | Step 2: create `node24`               | Works in a real build (Yarn 4.19.0). The current command also passed a dry run (below) |
 | Step 3: put `node24` on PATH          | Works                                                                   |
+| Step 4: `yarn install`                | Dry run on 3 December 2026: the command from `micromamba.yaml`, as user 1000 with a clean environment, installed 264 packages into an empty checkout and exited 0, with no changes to tracked files. Not yet run through `sbx env run` |
 | Project in the sandbox                | `yarn install --immutable`, `yarn test --run` (43 tests) and `yarn build` pass with Yarn 4.19.0, with no changes to tracked files |
 | Whole kit, end to end                 | Works with Yarn 4 (second run). Re-check after the next `sbx env run` because the repository changed |
 
