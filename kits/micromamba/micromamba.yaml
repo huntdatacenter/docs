@@ -1,0 +1,88 @@
+schemaVersion: "3"
+kind: mixin
+displayName: Micromamba (node24 environment)
+description: >-
+  Installs micromamba and creates the `node24` conda environment from the
+  README (Python 3.13, Node.js 24, Yarn 4), with that environment on PATH.
+version: "1.0.0"
+
+capabilities:
+  # Which hosts the sandbox may reach.
+  - type: com.docker.sandbox/network-policy@1
+    config:
+      # Open only while the install commands below run.
+      install:
+        allow:
+          # micromamba static binary (GitHub release + the asset it redirects to)
+          - github.com
+          - release-assets.githubusercontent.com
+          - objects.githubusercontent.com
+          # conda-forge channel: package index and package downloads
+          - conda.anaconda.org
+
+      # Open while the agent is working.
+      runtime:
+        allow:
+          # conda-forge, to add or update packages in the environment
+          - conda.anaconda.org
+          # npm packages for `yarn install` (Yarn uses its own registry mirror)
+          - registry.yarnpkg.com
+          - registry.npmjs.org
+          # Yarn releases, used by `yarn set version` and corepack
+          - repo.yarnpkg.com
+
+  # Commands to run inside the sandbox.
+  - type: com.docker.sandbox/lifecycle@1
+    config:
+      # Run once, when the sandbox is created.
+      install:
+        - description: micromamba binary
+          # Pick the build that matches the CPU (Apple Silicon = aarch64),
+          # download to a file so a failed download fails the step,
+          # then check that micromamba actually runs.
+          # The root prefix (where environments live) is owned by the agent user.
+          command: >-
+            case "$(uname -m)" in
+            x86_64) arch=64 ;;
+            aarch64|arm64) arch=aarch64 ;;
+            *) echo "unsupported CPU: $(uname -m)" >&2; exit 1 ;;
+            esac
+            && curl -fLsS -o /usr/local/bin/micromamba
+            "https://github.com/mamba-org/micromamba-releases/releases/latest/download/micromamba-linux-$arch"
+            && chmod 755 /usr/local/bin/micromamba
+            && /usr/local/bin/micromamba --version
+            && mkdir -p /opt/micromamba
+            && chown 1000:1000 /opt/micromamba
+          user: "0"  # root
+          env: [HTTP_PROXY, HTTPS_PROXY]
+
+        - description: node24 environment (same packages as the README)
+          # Runs as the agent user, so the environment belongs to it.
+          # Yarn 4, matching "packageManager" in package.json and CI.
+          # The yarn launcher looks up `node` on PATH, and this step runs
+          # with a clean PATH, so put the environment's bin first for the checks.
+          command: >-
+            /usr/local/bin/micromamba create -y
+            --root-prefix /opt/micromamba
+            -n node24 -c conda-forge --override-channels
+            "python==3.13.*" "nodejs==24.*" "yarn==4.*"
+            && export PATH="/opt/micromamba/envs/node24/bin:$PATH"
+            && node --version
+            && yarn --version
+          user: "1000"
+          env: [HTTP_PROXY, HTTPS_PROXY]
+
+        - description: Put node24 on PATH in every shell
+          # /etc/sandbox-persistent.sh is sourced before every shell command,
+          # so node, yarn and python from node24 work without `activate`.
+          # Guarded so running it twice, or sourcing the file twice,
+          # does not add duplicate lines or PATH entries.
+          # No `micromamba shell init` here: shell hooks don't belong in this file.
+          command: >-
+            grep -q '# micromamba kit' /etc/sandbox-persistent.sh 2>/dev/null
+            || printf '%s\n'
+            '# micromamba kit'
+            'export MAMBA_ROOT_PREFIX=/opt/micromamba'
+            'case ":$PATH:" in *":/opt/micromamba/envs/node24/bin:"*) ;; *) export PATH="/opt/micromamba/envs/node24/bin:$PATH" ;; esac'
+            >> /etc/sandbox-persistent.sh
+          user: "0"

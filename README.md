@@ -9,11 +9,11 @@ This repository holds HUNT Cloud Documentation source.
 #### Prerequisites
 
 - [Node.js v24.x:](https://nodejs.org)
-- [Yarn](https://yarnpkg.com)
+- [Yarn 4](https://yarnpkg.com)
 
 
 ```bash
-mamba create -n node24 -c conda-forge -y "python==3.13.*" "nodejs==24.*" "yarn"
+mamba create -n node24 -c conda-forge -y "python==3.13.*" "nodejs==24.*" "yarn==4.*"
 
 mamba activate node24
 

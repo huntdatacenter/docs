@@ -1,0 +1,30 @@
+schemaVersion: "1"
+
+# One sandbox per agent: `sbx env run` (claude) or
+# `sbx env run --env-arg agent=opencode`.
+args:
+  agent:
+    default: claude
+    description: Agent to run in the sandbox
+    enum: [opencode, claude]
+
+agent: ${{ env.args.agent }}
+
+workspace: .
+
+kits:
+  - ./kits/deps
+  - ./kits/micromamba
+
+sandboxOptions:
+  cpus: 2
+  memory: 4g
+
+lifecycle:
+  initialize:
+    - name: Sync shared skills (host-side clone, uses host SSH keys)
+      command: >-
+        sbx skills add git@gitlab.hdc.ntnu.no:agentic-friendly/skills.git
+        --force --no-input
+      timeout: 2m
+
