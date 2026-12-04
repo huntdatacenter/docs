@@ -115,4 +115,4 @@ capabilities:
               "model": "ntnu/deepseek-ai/DeepSeek-V4.1-Flash-1017"
             }
             EOF
-            chown -R 1000:1000 "$dir"
+            chown -fR 1000:1000 "$dir" || true
