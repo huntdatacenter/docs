@@ -32,6 +32,10 @@ capabilities:
       # Open while Claude is working.
       runtime:
         allow:
+          # HUNT Cloud
+          - docs.hdc.ntnu.no
+          - about.hdc.ntnu.no
+          - assets.hdc.ntnu.no
           # GitHub
           - github.com
           - release-assets.githubusercontent.com
