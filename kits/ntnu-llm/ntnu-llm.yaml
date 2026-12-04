@@ -1,0 +1,118 @@
+schemaVersion: "3"
+kind: mixin
+displayName: NTNU LLM
+description: OpenCode uses the NTNU IDUN inference endpoint (llm.hpc.ntnu.no) by default.
+version: "1.0.0"
+
+# Only OpenCode reads the config this kit writes. In a Claude Code sandbox it
+# is inert: an unused ~/.config/opencode/opencode.json and one allowed host.
+#
+# API key (stored on the host; the sandbox only sees a placeholder that the
+# proxy swaps for the key on requests to llm.hpc.ntnu.no):
+#   sbx secret set-custom --host llm.hpc.ntnu.no --env NTNU_API_KEY
+# It prompts for the key with hidden input. Sandboxes created afterwards get
+# NTNU_API_KEY set to the placeholder; recreate older ones (sbx env rm).
+
+capabilities:
+  - type: com.docker.sandbox/network-policy@1
+    config:
+      # Open while the agent works: OpenCode calls the endpoint directly.
+      runtime:
+        allow:
+          - llm.hpc.ntnu.no
+
+  - type: com.docker.sandbox/lifecycle@1
+    config:
+      install:
+        - description: OpenCode user config with the ntnu provider as default
+          # User-level config, so a project opencode.json can still override it.
+          # Uses the provider/npm/options shape that OpenCode 1.19 reads.
+          # NTNU_API_KEY is empty unless set with `sbx secret set-custom`.
+          # Runs as root: in the Claude Code image ~/.config is not writable by
+          # the agent user, so a uid-1000 mkdir fails. The file is written to the
+          # agent user's home and handed back to uid 1000.
+          user: "0"
+          command: |
+            set -e
+            home="$(getent passwd 1000 | cut -d: -f6)"
+            dir="${home:-/home/agent}/.config/opencode"
+            mkdir -p "$dir"
+            cat > "$dir/opencode.json" <<'EOF'
+            {
+              "$schema": "https://opencode.ai/config.json",
+              "provider": {
+                "ntnu": {
+                  "npm": "@ai-sdk/openai-compatible",
+                  "name": "NTNU IDUN",
+                  "options": {
+                    "baseURL": "https://llm.hpc.ntnu.no/v1",
+                    "apiKey": "{env:NTNU_API_KEY}"
+                  },
+                  "models": {
+                    "zai-org/GLM-5.3-Flash": {
+                      "name": "GLM 5.3 Flash",
+                      "capabilities": {
+                        "input": ["text", "image"]
+                      },
+                      "limit": {
+                        "context": 699050,
+                        "output": 349525
+                      }
+                    },
+                    "Qwen/Qwen3.8-27B-FP8": {
+                      "name": "Qwen3.8 27B FP8",
+                      "capabilities": {
+                        "input": ["text", "image"]
+                      },
+                      "limit": {
+                        "context": 174762,
+                        "output": 87381
+                      }
+                    },
+                    "Inferact/GLM-5.3-NVFP4": {
+                      "name": "GLM 5.3 NVFP4",
+                      "capabilities": {
+                        "input": ["text"]
+                      },
+                      "limit": {
+                        "context": 400000,
+                        "output": 200000
+                      }
+                    },
+                    "mistralai/Mistral-Medium-3.5-128B": {
+                      "name": "Mistral Medium 3.5 128B",
+                      "capabilities": {
+                        "input": ["text", "image"]
+                      },
+                      "limit": {
+                        "context": 174762,
+                        "output": 87381
+                      }
+                    },
+                    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+                      "name": "DeepSeek V4.1 Flash",
+                      "capabilities": {
+                        "input": ["text", "image"]
+                      },
+                      "limit": {
+                        "context": 699050,
+                        "output": 349525
+                      }
+                    },
+                    "moonshotai/Kimi-K2.6": {
+                      "name": "Kimi K2.6",
+                      "capabilities": {
+                        "input": ["text", "image"]
+                      },
+                      "limit": {
+                        "context": 174762,
+                        "output": 87381
+                      }
+                    }
+                  }
+                }
+              },
+              "model": "ntnu/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+            }
+            EOF
+            chown -R 1000:1000 "$dir"
