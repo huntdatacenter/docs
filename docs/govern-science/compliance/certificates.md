@@ -24,7 +24,7 @@ Our ISO 9001 and ISO/IEC 27001 certificates have been issued since 2017, while t
 
 :::
 
-Our compliance with the international standard in quality management «ISO 9001» is certified by DNV, Norway. The certificate was issues as part of HUNT Research Centre's main certificate from 2017 to 2025, and as a stand-along certificate for HUNT Cloud from 2025.
+Our compliance with the international standard in quality management «ISO 9001» is certified by SBcert, Sweden. The certificate was issues as part of HUNT Research Centre's main certificate from 2017 to 2025, and as a stand-along certificate for HUNT Cloud from 2025.
 
 ::: details List of issued certificates
 
@@ -80,7 +80,7 @@ This certificate is transferred from DNV to SBcert in fall of 2026. The renewal 
 
 :::
 
-Our compliance with the international standard in information security management «[ISO/IEC 27001](https://www.iso.org/isoiec-27001-information-security.html)» is certified in accordance with our Statement of Applicability (SoA) by DNV, Norway. The certificate includes controls from ISO/IEC 27017, security for cloud services, and ISO/IEC 27018, privacy for cloud services.
+Our compliance with the international standard in information security management «[ISO/IEC 27001](https://www.iso.org/isoiec-27001-information-security.html)» is certified in accordance with our Statement of Applicability (SoA) by SBcert, Sweden. The certificate includes controls from ISO/IEC 27017, security for cloud services, and ISO/IEC 27018, privacy for cloud services.
 
 ::: details List of issued certificates
 
@@ -130,7 +130,7 @@ This certificate is transferred from DNV to SBcert in fall of 2026. The renewal 
 
 :::
 
-Our compliance with the international standard for privacy information management «[ISO/IEC 27701](https://www.iso.org/standard/27701)» is certified in accordance with our Statement of Applicability (SoA) by DNV, Norway.
+Our compliance with the international standard for privacy information management «[ISO/IEC 27701](https://www.iso.org/standard/27701)» is certified in accordance with our Statement of Applicability (SoA) by SBcert, Sweden.
 
 ::: details List of issued certificates
 
