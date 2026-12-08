@@ -1,0 +1,59 @@
+schemaVersion: "3"
+kind: mixin
+displayName: Headless browser
+description: >-
+  Installs Debian's Chromium, fonts and the Playwright CLI, so the agent can
+  screenshot and click through the site while doing frontend work.
+  Needs the micromamba kit (for npm).
+version: "1.0.0"
+
+# npm comes from the micromamba kit, so that one must be installed first.
+requires: ["micromamba-node24"]
+
+capabilities:
+  # Which hosts the sandbox may reach.
+  - type: com.docker.sandbox/network-policy@1
+    config:
+      # Open only while the install commands below run.
+      # Nothing extra is needed at runtime: the dev server is on localhost.
+      install:
+        allow:
+          # Debian mirrors (deb.debian.org also serves debian-security)
+          - deb.debian.org
+          # The base image's own apt repository (Docker Hardened Images)
+          - dhi.io
+          # npm package for the Playwright CLI
+          - registry.npmjs.org
+
+  # Commands to run inside the sandbox.
+  - type: com.docker.sandbox/lifecycle@1
+    config:
+      # Run once, when the sandbox is created.
+      install:
+        - description: Chromium and fonts
+          command: >-
+            apt-get update
+            && apt-get install -y --no-install-recommends
+            chromium fonts-dejavu-core fonts-liberation fonts-noto-color-emoji
+            && chromium --version
+          user: "0"  # root
+
+        - description: Playwright CLI
+          # Uses npm from the micromamba kit's node24 environment.
+          # Drives the Chromium above, so no browser download is needed.
+          command: >-
+            export PATH="/opt/micromamba/envs/node24/bin:$PATH"
+            && npm install -g --prefix /home/agent/.local --ignore-scripts
+            @playwright/cli@0.1.25
+            && /home/agent/.local/bin/playwright-cli --version
+          user: "1000"
+          env: [HTTP_PROXY, HTTPS_PROXY]
+
+        - description: Point the Playwright CLI at Chromium
+          command: >-
+            grep -q '# browser kit' /etc/sandbox-persistent.sh 2>/dev/null
+            || printf '%s\n'
+            '# browser kit'
+            'export PLAYWRIGHT_MCP_EXECUTABLE_PATH=/usr/bin/chromium'
+            >> /etc/sandbox-persistent.sh
+          user: "0"

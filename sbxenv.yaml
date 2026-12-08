@@ -15,6 +15,7 @@ workspace: .
 kits:
   - ./kits/deps
   - ./kits/micromamba
+  - ./kits/playwright
   - ./kits/ntnu-llm
 
 sandboxOptions:

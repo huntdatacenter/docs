@@ -54,3 +54,6 @@ basement_dist
 *.msi
 *.msm
 *.msp
+
+# Playwright CLI snapshots and logs
+.playwright-cli/
