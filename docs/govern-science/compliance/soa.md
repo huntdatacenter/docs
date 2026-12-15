@@ -3,7 +3,7 @@ title: Statement of applicability
 category: HUNT Cloud
 permalink: /govern-science/compliance/soa
 outline: 1
-description: This page list the Statement of Applicability (SoA) for HUNT Cloud.
+description: This page lists the Statement of Applicability (SoA) for HUNT Cloud.
 ---
 
 # Statement of Applicability

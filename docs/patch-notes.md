@@ -64,7 +64,7 @@ We have made many visual and practical changes. Cost prediction is now more accu
 
 **Statement of Applicability (SoA) updates**
 
-- We have updated our [Statement of Applicability](/govern-science/compliance/certificates#statement-of-applicability-soa) to include ISO/IEC 27701:2025 controls (v.5.2).
+- We have updated our [Statement of Applicability](/govern-science/compliance/soa) to include ISO/IEC 27701:2025 controls (v.5.2).
 
 **Policies updates**
 
@@ -192,7 +192,7 @@ The ownership of our [Security and privacy management policy](/govern-science/po
 
 **New quality policy**
 
-We have established a new [Quality policy](/govern-science/policies/#quality-policy) independent from HUNT Research Centre as part of the effort towards our own ISO/IEC 9001 certificate in Quality management. The document outlines the quality measures that we strive towards for our services.
+We have established a new [Quality policy](/govern-science/policies/#quality-policy) independent from HUNT Research Centre as part of the effort towards our own ISO 9001 certificate in Quality management. The document outlines the quality measures that we strive towards for our services.
 
 
 <h3>Minor changes</h3>
@@ -331,7 +331,7 @@ Community messages in Slack is from 2024-01-01 stored for 1Y only. Older message
 
 **Updated Statement of applicability**
 
-[Statement of Applicability (SoA)](/govern-science/compliance/certificates#statement-of-applicability-soa) is the document where we state which ISO control objectves we have applied in our certificate. We have updated the document with new roles and comments for our privacy controls.
+[Statement of Applicability (SoA)](/govern-science/compliance/soa) is the document where we state which ISO control objectves we have applied in our certificate. We have updated the document with new roles and comments for our privacy controls.
 
 **Agreement updates**
 
@@ -628,7 +628,7 @@ Our new [Security and privacy policies](https://docs.hdc.ntnu.no/govern-science/
 
 **Updated Statement of applicability (SoA)**
 
-[The new SoA](/govern-science/compliance/certificates#statement-of-applicability-soa) includes 85 additional control objectives from ISO/IEC 27701:2019. New objectives are included as 'Planned, not implemented', and objectives that are merged with existing ISO/IEC 27002:2013 controls are adjusted from 'Fully implemented ' to 'Partly implemented' pending internal audits.
+[The new SoA](/govern-science/compliance/soa) includes 85 additional control objectives from ISO/IEC 27701:2019. New objectives are included as 'Planned, not implemented', and objectives that are merged with existing ISO/IEC 27002:2013 controls are adjusted from 'Fully implemented ' to 'Partly implemented' pending internal audits.
 
 <h3>Upcoming features</h3>
 

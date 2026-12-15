@@ -17,7 +17,7 @@ description: This page list risk management resources for HUNT Cloud.
 These are the documents that we build our security and privacy framework on. "Security and privacy policies" provides a list of individual security controls that should be implemented in HUNT Cloud.
 
 
-### [Statement of applicability (SoA)](/govern-science/compliance/certificates)
+### [Statement of applicability (SoA)](/govern-science/compliance/soa)
 
 This is the document that states the implementation status of the individual security and privacy controls specified in our policy documents. In other words, the SoA is what we state we have implemented, and such a good reference points for your audits to check if our implementation meet your expectations. 
 

@@ -17,7 +17,7 @@ buttons:
     href: "/govern-science/compliance/certificates#iso-iec-27001-certificate"
     icon: "mdi-file-certificate"
   - title: "ISO/IEC 27701"
-    subtitle: "ISO certificate for information privacy."
+    subtitle: "ISO certificate for privacy information management."
     href: "/govern-science/compliance/certificates#iso-iec-27701-certificate"
     icon: "mdi-file-certificate"
   - title: "ISO/IEC 27017"
@@ -30,7 +30,7 @@ buttons:
     icon: "mdi-file-certificate-outline"
   - title: "ISO 9001"
     subtitle: "ISO certificate for quality."
-    href: "/govern-science/compliance/certificates#iso-iec-9001-certificate"
+    href: "/govern-science/compliance/certificates#iso-9001-certificate"
     icon: "mdi-file-certificate"
   - title: "Subcontractors"
     subtitle: "List of internal and external subcontractors."
@@ -54,7 +54,7 @@ buttons:
 
 **We are proud to work with data controllers that expect strict independent compliance verifications.**
 
-HUNT Cloud comply with three international standards: IEC/ISO 27001 for information security management, IEC/ISO 27701 for information privacy management, and IEC/ISO 9001 for quality management.
+HUNT Cloud complies with three international standards: ISO/IEC 27001 for information security management, ISO/IEC 27701 for privacy information management, and ISO 9001 for quality management.
 
 ### Partner audits
 

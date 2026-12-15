@@ -111,7 +111,7 @@ DPIA templates and data-application forms tend to ask the same questions. To hel
 | - | - |
 | Where data is processed/stored (and whether outside the EU/EEA) | [Where your data lives](#where-your-data-lives) — NTNU data centers in Norway. |
 | Data processor and processor agreement | [Legal framework](#norwegian-legal-framework-and-terminology); the [data processor agreement](/govern-science/organizational-access/data-processor-agreement). |
-| Technical and organizational security measures (Art. 32) | [Access security](#access-security-and-two-factor-login), the [services specifications](/administer-science/services/specifications) and the [SoA](/govern-science/compliance/certificates#statement-of-applicability-soa). |
+| Technical and organizational security measures (Art. 32) | [Access security](#access-security-and-two-factor-login), the [services specifications](/administer-science/services/specifications) and the [SoA](/govern-science/compliance/soa). |
 | Access control and authentication | [Access security and two-factor login](#access-security-and-two-factor-login). |
 | Certificates / independent assurance | [ISO certificates](#iso-certificates). |
 | Sub-processors / subcontractors | [Subcontractors](/govern-science/compliance/subcontractors). |
@@ -127,7 +127,7 @@ These are the public documents that we are happy for you to reference directly i
 | Document | Use it to show… |
 | - | - |
 | [ISO certificates](/govern-science/compliance/certificates) | Independent verification of our security, privacy and quality management. |
-| [Statement of Applicability (SoA)](/govern-science/compliance/certificates#statement-of-applicability-soa) | Which specific ISO controls are implemented. |
+| [Statement of Applicability (SoA)](/govern-science/compliance/soa) | Which specific ISO controls are implemented. |
 | [Security and privacy policies](/govern-science/policies/) | The framework of individual controls we commit to. |
 | [Services specifications](/administer-science/services/specifications) | Responsibilities and security/privacy measures per service. |
 | [Privacy statement](/administer-science/privacy-statement) | How HUNT Cloud handles personal data. |
