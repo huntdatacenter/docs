@@ -76,7 +76,7 @@ This certificate is transferred from DNV to SBcert in fall of 2026. The renewal 
 
 ::: tip Current version
 
-[ISO 27001:2022 Certificate](https://assets.hdc.ntnu.no/assets/certificates/hunt-cloud-certificate-iso27001-2027.pdf) (PDF)
+[ISO/IEC 27001:2022 Certificate](https://assets.hdc.ntnu.no/assets/certificates/hunt-cloud-certificate-iso27001-2027.pdf) (PDF)
 
 :::
 
@@ -124,7 +124,7 @@ This certificate is transferred from DNV to SBcert in fall of 2026. The renewal 
 
 ::: tip Current version
 
-[ISO 27701:2025 Certificate](https://assets.hdc.ntnu.no/assets/certificates/hunt-cloud-certificate-iso27701-2027.pdf) (PDF)
+[ISO/IEC 27701:2025 Certificate](https://assets.hdc.ntnu.no/assets/certificates/hunt-cloud-certificate-iso27701-2027.pdf) (PDF)
 
 :::
 
