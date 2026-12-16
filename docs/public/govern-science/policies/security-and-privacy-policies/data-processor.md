@@ -13,7 +13,7 @@ chapter: "data-processor"
 
 # Privacy policies as Data processor
 
-**This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/data-processor) version of this text.**
+This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/data-processor) version of this text.
 
 ## Contents
 

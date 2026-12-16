@@ -13,7 +13,7 @@ chapter: "physical-policies"
 
 # Physical policies
 
-**This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/physical-policies) version of this text.**
+This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/physical-policies) version of this text.
 
 ## Contents
 
