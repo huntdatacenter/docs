@@ -99,7 +99,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 - When reassigning storage space, personally identifiable information previously residing on that storage space must be securely erased or otherwise rendered inaccessible before reuse (PIMS.3.21).
 
 - For disposal or re-use of media, equipment containing data that can possibly contain personally identifiable information must be treated as though it does (PIMS.3.21, PII.7.14).
-
----
-
-**Previous:** [People policies](people-policies.md) · **Next:** [Technological policies](technological-policies.md)

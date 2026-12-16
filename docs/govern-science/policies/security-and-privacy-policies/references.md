@@ -68,7 +68,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 - REGULATION (EU) 2016/679 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation, GDPR).
 
 - REGULATION (EU) 2025/327 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 11 February 2025 on the European Health Data Space and amending Directive 2011/24/EU and Regulation (EU) 2024/2847 (European Health Data Space, EHDS).
-
----
-
-**Previous:** [Extended policies as public cloud Data processor](/govern-science/policies/security-and-privacy-policies/public-cloud-data-processor) · **Next:** [Document index](/govern-science/policies/security-and-privacy-policies/)

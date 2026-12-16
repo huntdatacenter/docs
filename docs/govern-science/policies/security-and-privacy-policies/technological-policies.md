@@ -244,7 +244,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 - Audit requirements and activities involving checks on operational systems must be planned and approved to minimize disruption to business processes to prevent compliance checking activities from causing unplanned disruptions to operational information systems.
 
 - Access to system audit tools must be controlled to prevent misuse or compromise to minimize the risk to information and information systems from inappropriate use of audit tools.
-
----
-
-**Previous:** [Physical policies](/govern-science/policies/security-and-privacy-policies/physical-policies) · **Next:** [Cloud policies as Cloud service provider](/govern-science/policies/security-and-privacy-policies/cloud-service-provider)

@@ -107,7 +107,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 - Cloud service customers *should* have the capability to monitor specified aspects of the operation of the cloud services that the Cloud service customers uses (CLD.A.12.4.5).
 
 - Virtual network must be configured in accordance with this security and privacy policy to ensure consistency of information security and privacy controls between virtual and physical networks (CLD.A.13.1.4).
-
----
-
-**Previous:** [Technological policies](technological-policies.md) · **Next:** [Cloud policies as Cloud service customer](cloud-service-customer.md)
