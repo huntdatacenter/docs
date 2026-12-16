@@ -30,7 +30,7 @@ This pages are auto-generated from the policy source.
 
 Revision 6.7 from 2026-11-27 contains 362 policies: 299 must-statements and 50 should-statements, mapped to ISO/IEC 27002, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701 and GDPR.
 
-## Chapters
+## Policy chapters
 
 - [Context](/govern-science/policies/security-and-privacy-policies/context) - Scope, roles, terms and abbreviations. [.md](/govern-science/policies/security-and-privacy-policies/context.md){download}
 - [Organizational policies](/govern-science/policies/security-and-privacy-policies/organizational-policies) - 87 policies (70 must, 5 should) [.md](/govern-science/policies/security-and-privacy-policies/organizational-policies.md){download}
