@@ -13,7 +13,7 @@ chapter: "physical-policies"
 
 # Physical policies
 
-> Part of the [Security and privacy policies](index.md) · [PDF (authoritative)](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) · [HTML](/govern-science/policies/security-and-privacy-policies/physical-policies)
+> This page is part of the agent friendly [Security and privacy policies](index.md) from HUNT Cloud. · [PDF (authoritative)](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) · [HTML](/govern-science/policies/security-and-privacy-policies/physical-policies)
 
 ## Contents
 
