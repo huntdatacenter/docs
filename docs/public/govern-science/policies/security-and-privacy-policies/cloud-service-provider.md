@@ -13,7 +13,7 @@ chapter: "cloud-service-provider"
 
 # Cloud policies as Cloud service provider
 
-> This page is part of the agent friendly [Security and privacy policies](index.md) from HUNT Cloud. · [PDF (authoritative)](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) · [HTML](/govern-science/policies/security-and-privacy-policies/cloud-service-provider)
+> This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/cloud-service-provider)
 
 *The following policies are applicable where HUNT Cloud operates as a Cloud service provider, such as when HUNT Cloud provides digital lab environments to Cloud service customers (scientists).*
 
