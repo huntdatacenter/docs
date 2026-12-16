@@ -42,3 +42,5 @@ This document outlines our individual information security and privacy policies.
 
 :::
 
+The full policy is also available as [agent-friendly web pages](/govern-science/policies/security-and-privacy-policies/).
+

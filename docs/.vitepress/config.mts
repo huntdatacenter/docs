@@ -40,6 +40,9 @@ export default defineConfig({
   description: "HUNT Cloud Documentation",
   lang: "en-US",
 
+  // Copy raw Markdown from public/ as files instead of rendering it as pages.
+  srcExclude: ["public/**"],
+
   // base: "",
   outDir: "../build",
   appearance: false,
@@ -1107,6 +1110,10 @@ function sidebarGovernScience() {
         {
           text: "Introduction",
           link: "/govern-science/policies/",
+        },
+        {
+          text: "Security and privacy policies",
+          link: "/govern-science/policies/security-and-privacy-policies/",
         },
         {
           text: "FAQ",

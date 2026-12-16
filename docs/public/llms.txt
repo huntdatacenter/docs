@@ -1,0 +1,15 @@
+# HUNT Cloud documentation
+
+> Documentation for HUNT Cloud, a platform for sensitive research data at NTNU. Pages are static HTML; every page also has a raw Markdown twin where linked.
+
+## Policies
+
+- [Security and privacy policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/): full text of HCC-DOC2 revision 6.7 (2026-11-27), 362 policies in 11 chapters. HTML index with links to one page and one Markdown file per chapter.
+  - [Markdown index](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/index.md): raw Markdown index of the same document.
+  - [PDF](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf): authoritative rendition, for print and human reading.
+- [Policies overview](https://docs.hdc.ntnu.no/govern-science/policies/): quality, security and privacy policies in HUNT Cloud.
+
+## Documentation
+
+- [HUNT Cloud documentation](https://docs.hdc.ntnu.no/): start page with entry points for doing, administering and governing science.
+- [Govern science](https://docs.hdc.ntnu.no/govern-science/): policies, compliance, organizational access, tingweek and risk management.
