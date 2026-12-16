@@ -14,7 +14,7 @@ head:
 
 # Privacy policies as Data controller
 
-> Part of the [Security and privacy policies](/govern-science/policies/security-and-privacy-policies/) · [PDF (authoritative)](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) · [Markdown](/govern-science/policies/security-and-privacy-policies/data-controller.md){download}
+> This page is part of the agent friendly [Security and privacy policies](/govern-science/policies/security-and-privacy-policies/) from HUNT Cloud. · [PDF (authoritative)](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) · [Markdown](/govern-science/policies/security-and-privacy-policies/data-controller.md){download}
 
 ## Contents
 
