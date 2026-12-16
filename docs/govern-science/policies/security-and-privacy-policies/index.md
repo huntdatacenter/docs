@@ -24,7 +24,7 @@ head:
 
 [HUNT Cloud Security And Privacy Policies](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) (PDF)
 
-This pages are auto-generated from the PDF source.
+These pages are auto-generated from the PDF source.
 
 :::
 
