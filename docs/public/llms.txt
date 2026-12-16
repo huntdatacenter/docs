@@ -4,9 +4,9 @@
 
 ## Policies
 
-- [Security and privacy policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/): full text of HCC-DOC2 revision 6.7 (2026-11-27), 362 policies in 11 chapters. HTML index with links to one page and one Markdown file per chapter.
+- [Security and privacy policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/): full text of HCC-DOC2 revision 6.8 (2026-12-16), 362 policies in 11 chapters. HTML index with links to one page and one Markdown file per chapter.
   - [Markdown index](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/index.md): raw Markdown index of the same document.
-  - [PDF](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf): authoritative rendition, for print and human reading.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/hunt-cloud-security-and-privacy-policies.pdf): authoritative rendition, for print and human reading.
 - [Policies overview](https://docs.hdc.ntnu.no/govern-science/policies/): quality, security and privacy policies in HUNT Cloud.
 
 ## Documentation
