@@ -18,7 +18,7 @@ head:
 
 # Security and privacy policies
 
-The HUNT Cloud security and privacy policies define the individual information security and privacy policies that protect technologies and data in HUNT Cloud.
+**The HUNT Cloud security and privacy policies define the individual information security and privacy policies that protect technologies and data in HUNT Cloud.**
 
 Revision 6.7 contains 362 policies: 299 must-statements and 50 should-statements, mapped to ISO/IEC 27002, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701 and GDPR.
 
