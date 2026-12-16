@@ -14,7 +14,7 @@ head:
 
 # Privacy policies as Data processor
 
-> This page is part of the agent friendly [Security and privacy policies](/govern-science/policies/security-and-privacy-policies/) from HUNT Cloud. · [PDF (authoritative)](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) · [Markdown](/govern-science/policies/security-and-privacy-policies/data-processor.md){download}
+> This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](/govern-science/policies/security-and-privacy-policies/). [Markdown](/govern-science/policies/security-and-privacy-policies/data-processor.md){download}
 
 ## Contents
 
