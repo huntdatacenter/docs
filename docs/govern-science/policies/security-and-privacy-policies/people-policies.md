@@ -14,7 +14,7 @@ head:
 
 # People policies
 
-> This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](/govern-science/policies/security-and-privacy-policies/). [Markdown](/govern-science/policies/security-and-privacy-policies/people-policies.md){download}
+**This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](/govern-science/policies/security-and-privacy-policies/). [Markdown](/govern-science/policies/security-and-privacy-policies/people-policies.md){download} version of this text.**
 
 ## Contents
 

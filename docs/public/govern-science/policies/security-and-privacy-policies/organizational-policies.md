@@ -13,7 +13,7 @@ chapter: "organizational-policies"
 
 # Organizational policies
 
-> This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/organizational-policies)
+**This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/organizational-policies) version of this text.**
 
 ## Contents
 

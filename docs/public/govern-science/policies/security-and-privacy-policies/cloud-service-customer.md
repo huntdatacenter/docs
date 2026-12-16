@@ -13,7 +13,7 @@ chapter: "cloud-service-customer"
 
 # Cloud policies as Cloud service customer
 
-> This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/cloud-service-customer)
+**This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/cloud-service-customer) version of this text.**
 
 *The following policies are applicable where HUNT Cloud operates as a Cloud service customer.*
 
