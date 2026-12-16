@@ -38,7 +38,7 @@ This document outlines our individual information security and privacy policies.
 
 ::: tip Current version
 
-[HUNT Cloud Security And Privacy Policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/hunt-cloud-security-and-privacy-policies.pdf)(PDF)
+[HUNT Cloud Security And Privacy Policies](/govern-science/policies/security-and-privacy-policies/hunt-cloud-security-and-privacy-policies.pdf)(PDF)
 
 :::
 
