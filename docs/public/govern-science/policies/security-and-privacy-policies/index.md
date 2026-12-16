@@ -27,17 +27,17 @@ This pages are auto-generated from the policy source.
 
 ## Chapters
 
-- [Context](context.md) — Scope, roles, terms and abbreviations. · 9.4 KB
-- [Organizational policies](organizational-policies.md) — 37 topics · 87 policies (70 must, 5 should) · 22.8 KB
-- [People policies](people-policies.md) — 8 topics · 11 policies (11 must, 0 should) · 4.0 KB
-- [Physical policies](physical-policies.md) — 14 topics · 20 policies (18 must, 2 should) · 5.4 KB
-- [Technological policies](technological-policies.md) — 34 topics · 62 policies (49 must, 13 should) · 14.9 KB
-- [Cloud policies as Cloud service provider](cloud-service-provider.md) — 46 policies (37 must, 8 should) · 9.1 KB
-- [Cloud policies as Cloud service customer](cloud-service-customer.md) — 45 policies (29 must, 16 should) · 7.4 KB
-- [Privacy policies as Data controller](data-controller.md) — 4 topics · 45 policies (40 must, 5 should) · 9.9 KB
-- [Privacy policies as Data processor](data-processor.md) — 4 topics · 24 policies (23 must, 1 should) · 5.6 KB
-- [Extended policies as public cloud Data processor](public-cloud-data-processor.md) — 8 topics · 22 policies (22 must, 0 should) · 5.8 KB
-- [References](references.md) — Internal and external references. · 3.7 KB
+- [Context](context.md) - Scope, roles, terms and abbreviations.
+- [Organizational policies](organizational-policies.md) - 87 policies (70 must, 5 should)
+- [People policies](people-policies.md) - 11 policies (11 must, 0 should)
+- [Physical policies](physical-policies.md) - 20 policies (18 must, 2 should)
+- [Technological policies](technological-policies.md) - 62 policies (49 must, 13 should)
+- [Cloud policies as Cloud service provider](cloud-service-provider.md) - 46 policies (37 must, 8 should)
+- [Cloud policies as Cloud service customer](cloud-service-customer.md) - 45 policies (29 must, 16 should)
+- [Privacy policies as Data controller](data-controller.md) - 45 policies (40 must, 5 should)
+- [Privacy policies as Data processor](data-processor.md) - 24 policies (23 must, 1 should)
+- [Extended policies as public cloud Data processor](public-cloud-data-processor.md) - 22 policies (22 must, 0 should)
+- [References](references.md) - Internal and external references.
 
 ## Formats
 
