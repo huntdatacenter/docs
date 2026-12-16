@@ -13,7 +13,7 @@ chapter: "context"
 
 # Context
 
-> This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/context)
+**This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/context) version of this text.**
 
 ## Contents
 

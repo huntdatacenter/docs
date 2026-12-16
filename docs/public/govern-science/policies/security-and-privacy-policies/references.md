@@ -13,7 +13,7 @@ chapter: "references"
 
 # References
 
-> This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/references)
+**This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/references) version of this text.**
 
 ## Contents
 
