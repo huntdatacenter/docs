@@ -127,7 +127,3 @@ Individual policies are referenced to control objectives from ISO/IEC and law ar
 ### General Data Protection Regulation - GDPR.
 
 *"GDPR."* is used for Articles in the Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free Movement of such data. To illustrate, reference *"GDPR.28.3"* is derived from Article 28 (3).
-
----
-
-**Previous:** [Document index](index.md) · **Next:** [Organizational policies](organizational-policies.md)

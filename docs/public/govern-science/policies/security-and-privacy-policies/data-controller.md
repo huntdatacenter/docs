@@ -120,7 +120,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 - Disclosures of personally identifiable information to third parties, including what information has been disclosed, to whom and at what time, must be recorded (PIMS.1.5.5).
 
 - Recordings of disclosures arising from lawful investigations or external audits *should* include the source of the disclosure and the source of the authority to make the disclosure (PIMS.1.5.5).
-
----
-
-**Previous:** [Cloud policies as Cloud service customer](cloud-service-customer.md) · **Next:** [Privacy policies as Data processor](data-processor.md)

@@ -80,7 +80,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 - Contracts with subprocessors that process personally identifiable information on behalf of HUNT Cloud *should* require subcontractors to implement appropriate controls similar to those specified in ISO/IEC 27701 or to justify their exclusions (PIMS.2.5.8).
 
 - Where a general written authorization for change is given to add or change subcontractors, HUNT Cloud must inform Data controllers of any such intentions in advance so as to enable Data controllers an opportunity to object to the change (PIMS.2.5.9).
-
----
-
-**Previous:** [Privacy policies as Data controller](/govern-science/policies/security-and-privacy-policies/data-controller) · **Next:** [Extended policies as public cloud Data processor](/govern-science/policies/security-and-privacy-policies/public-cloud-data-processor)

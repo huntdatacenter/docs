@@ -301,7 +301,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 ## Documented operating procedures
 
 - Operating procedures and responsibilities for information systems and information processing facilities must be authorized, documented, and maintained to ensure correct operations (ISMS.5.37).
-
----
-
-**Previous:** [Context](context.md) · **Next:** [People policies](people-policies.md)

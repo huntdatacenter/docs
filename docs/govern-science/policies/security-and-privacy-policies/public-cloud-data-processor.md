@@ -88,7 +88,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 - Agreements with Data controllers must document the countries and jurisdictions in which personally identifiable information can be stored if the information are to be located outside Norway (PII.A.12.1).
 
 - Transfers of personally identifiable information must be transferred in a way that have controls designed to ensure that the information reaches its intended destination (PII.A.12.2).
-
----
-
-**Previous:** [Privacy policies as Data processor](/govern-science/policies/security-and-privacy-policies/data-processor) · **Next:** [References](/govern-science/policies/security-and-privacy-policies/references)

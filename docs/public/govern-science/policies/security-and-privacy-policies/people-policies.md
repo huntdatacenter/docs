@@ -63,7 +63,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 - Information security and privacy events involving suspected or confirmed breach of identifiable information from Data controllers must be reported to the respective Data controllers as quickly as possible to enable prompt response (ISMS.6.8, PIMS.3.12, GDPR.33.2).
 
 - Employees using the organization's information systems must note and report any observed or suspected security or privacy weaknesses in those systems to assist in maintaining the security and privacy of information systems (ISMS.6.8).
-
----
-
-**Previous:** [Organizational policies](organizational-policies.md) · **Next:** [Physical policies](physical-policies.md)

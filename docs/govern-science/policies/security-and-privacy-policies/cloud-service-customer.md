@@ -106,7 +106,3 @@ This page is part of the agent friendly version of HUNT Cloud's [Security and pr
 - Procedures for critical operations where a failure can cause unrecoverable damage to assets in cloud computing environments *must* be documented, including handling of virtual devices, termination procedures, backup and restoration (CLD.A.12.1.5).
 
 - Available monitoring capabilities *should* be requested from Cloud service providers (CLD.A.12.4.5).
-
----
-
-**Previous:** [Cloud policies as Cloud service provider](/govern-science/policies/security-and-privacy-policies/cloud-service-provider) · **Next:** [Privacy policies as Data controller](/govern-science/policies/security-and-privacy-policies/data-controller)
