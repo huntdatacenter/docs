@@ -20,25 +20,21 @@ head:
 
 The HUNT Cloud security and privacy policies define the individual information security and privacy policies that protect technologies and data in HUNT Cloud. Revision 6.7 contains 362 policies: 299 must-statements and 50 should-statements, mapped to ISO/IEC 27002, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701 and GDPR.
 
-> **HCC-DOC2** · Revision **6.7** · 2026-11-27
->
-> Owner: HUNT CLOUD CISO · Review: YEARLY
->
 > The [PDF](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) is the authoritative rendition. These pages are generated from the policy source.
 
 ## Chapters
 
 - [Context](/govern-science/policies/security-and-privacy-policies/context) — Scope, roles, terms and abbreviations. · [MD](/govern-science/policies/security-and-privacy-policies/context.md){download} (9.4 KB)
-- [Organizational policies](/govern-science/policies/security-and-privacy-policies/organizational-policies) — 37 topics · 87 policies (70 must, 5 should) · [MD](/govern-science/policies/security-and-privacy-policies/organizational-policies.md){download} (22.9 KB)
+- [Organizational policies](/govern-science/policies/security-and-privacy-policies/organizational-policies) — 37 topics · 87 policies (70 must, 5 should) · [MD](/govern-science/policies/security-and-privacy-policies/organizational-policies.md){download} (22.8 KB)
 - [People policies](/govern-science/policies/security-and-privacy-policies/people-policies) — 8 topics · 11 policies (11 must, 0 should) · [MD](/govern-science/policies/security-and-privacy-policies/people-policies.md){download} (4.0 KB)
-- [Physical policies](/govern-science/policies/security-and-privacy-policies/physical-policies) — 14 topics · 20 policies (18 must, 2 should) · [MD](/govern-science/policies/security-and-privacy-policies/physical-policies.md){download} (5.5 KB)
+- [Physical policies](/govern-science/policies/security-and-privacy-policies/physical-policies) — 14 topics · 20 policies (18 must, 2 should) · [MD](/govern-science/policies/security-and-privacy-policies/physical-policies.md){download} (5.4 KB)
 - [Technological policies](/govern-science/policies/security-and-privacy-policies/technological-policies) — 34 topics · 62 policies (49 must, 13 should) · [MD](/govern-science/policies/security-and-privacy-policies/technological-policies.md){download} (14.9 KB)
 - [Cloud policies as Cloud service provider](/govern-science/policies/security-and-privacy-policies/cloud-service-provider) — 46 policies (37 must, 8 should) · [MD](/govern-science/policies/security-and-privacy-policies/cloud-service-provider.md){download} (9.1 KB)
-- [Cloud policies as Cloud service customer](/govern-science/policies/security-and-privacy-policies/cloud-service-customer) — 45 policies (29 must, 16 should) · [MD](/govern-science/policies/security-and-privacy-policies/cloud-service-customer.md){download} (7.5 KB)
-- [Privacy policies as Data controller](/govern-science/policies/security-and-privacy-policies/data-controller) — 4 topics · 45 policies (40 must, 5 should) · [MD](/govern-science/policies/security-and-privacy-policies/data-controller.md){download} (10.0 KB)
-- [Privacy policies as Data processor](/govern-science/policies/security-and-privacy-policies/data-processor) — 4 topics · 24 policies (23 must, 1 should) · [MD](/govern-science/policies/security-and-privacy-policies/data-processor.md){download} (5.7 KB)
+- [Cloud policies as Cloud service customer](/govern-science/policies/security-and-privacy-policies/cloud-service-customer) — 45 policies (29 must, 16 should) · [MD](/govern-science/policies/security-and-privacy-policies/cloud-service-customer.md){download} (7.4 KB)
+- [Privacy policies as Data controller](/govern-science/policies/security-and-privacy-policies/data-controller) — 4 topics · 45 policies (40 must, 5 should) · [MD](/govern-science/policies/security-and-privacy-policies/data-controller.md){download} (9.9 KB)
+- [Privacy policies as Data processor](/govern-science/policies/security-and-privacy-policies/data-processor) — 4 topics · 24 policies (23 must, 1 should) · [MD](/govern-science/policies/security-and-privacy-policies/data-processor.md){download} (5.6 KB)
 - [Extended policies as public cloud Data processor](/govern-science/policies/security-and-privacy-policies/public-cloud-data-processor) — 8 topics · 22 policies (22 must, 0 should) · [MD](/govern-science/policies/security-and-privacy-policies/public-cloud-data-processor.md){download} (5.8 KB)
-- [References](/govern-science/policies/security-and-privacy-policies/references) — Internal and external references. · [MD](/govern-science/policies/security-and-privacy-policies/references.md){download} (3.8 KB)
+- [References](/govern-science/policies/security-and-privacy-policies/references) — Internal and external references. · [MD](/govern-science/policies/security-and-privacy-policies/references.md){download} (3.7 KB)
 
 ## Formats
 
@@ -48,12 +44,10 @@ The HUNT Cloud security and privacy policies define the individual information s
 | Markdown | One `.md` file per chapter (links above) | Canonical machine representation; no site chrome. |
 | PDF | [HUNT Cloud Security and Privacy Policies](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) (196.2 KB) | Authoritative rendition. |
 
+<!--
+
 ## Source and updates
 
 These pages are generated from the HUNT Cloud security and privacy policy source for **HCC-DOC2 revision 6.7 (2026-11-27)**. Do not edit them by hand. The PDF is the authoritative rendition; report discrepancies against the PDF.
 
-## Related
-
-- [Quality policy](/govern-science/policies/#quality-policy)
-- [Security and privacy management policy](/govern-science/policies/#security-and-privacy-management-policy)
-- [Policies FAQ](/govern-science/policies/faq)
+-->

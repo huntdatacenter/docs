@@ -13,8 +13,6 @@ chapter: "context"
 
 # Context
 
-> **HCC-DOC2** · Revision **6.7** · 2026-11-27
->
 > Part of the [Security and privacy policies](index.md) · [PDF (authoritative)](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) · [HTML](/govern-science/policies/security-and-privacy-policies/context)
 
 ## Contents

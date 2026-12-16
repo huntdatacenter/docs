@@ -14,8 +14,6 @@ head:
 
 # Physical policies
 
-> **HCC-DOC2** · Revision **6.7** · 2026-11-27
->
 > Part of the [Security and privacy policies](/govern-science/policies/security-and-privacy-policies/) · [PDF (authoritative)](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-policies.pdf) · [Markdown](/govern-science/policies/security-and-privacy-policies/physical-policies.md){download}
 
 ## Contents
