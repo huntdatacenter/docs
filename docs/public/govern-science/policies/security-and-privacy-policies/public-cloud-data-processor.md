@@ -13,7 +13,7 @@ chapter: "public-cloud-data-processor"
 
 # Extended policies as public cloud Data processor
 
-**This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/public-cloud-data-processor) version of this text.**
+This page is part of the agent friendly version of HUNT Cloud's [Security and privacy policies](index.md). [HTML](/govern-science/policies/security-and-privacy-policies/public-cloud-data-processor) version of this text.
 
 ## Contents
 
