@@ -1,6 +1,6 @@
 ---
 title: "Security and privacy policies"
-description: "Full text of the HUNT Cloud security and privacy policies (HCC-DOC2, revision 6.8)."
+description: "Full text of the HUNT Cloud Security and privacy policies (HCC-DOC2, revision 6.8)."
 category: Govern science
 outline: 0
 head:
@@ -22,11 +22,11 @@ head:
 
 ::: tip Authoritative version
 
-[HUNT Cloud security and privacy policies](hunt-cloud-security-and-privacy-policies.pdf) (PDF)
+[HUNT Cloud Security and privacy policies](hunt-cloud-security-and-privacy-policies.pdf) (PDF)
 
 :::
 
-This is revision 6.8 of the agent-friendly version of the HUNT Cloud security and privacy policies from 2026-12-16. These pages contain 362 policies, 299 must-statements and 50 should-statements, mapped to ISO/IEC 27002, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701 and GDPR.
+This is revision 6.8 of the agent-friendly version of the HUNT Cloud Security and privacy policies from 2026-12-16. These pages contain 362 policies, 299 must-statements and 50 should-statements, mapped to ISO/IEC 27002, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701 and GDPR.
 
 ## Policy chapters
 
@@ -48,7 +48,7 @@ This is revision 6.8 of the agent-friendly version of the HUNT Cloud security an
 | --- | --- | --- |
 | HTML | This page and the chapter pages | Server-rendered; default for browsers and HTML-reading agents. |
 | Markdown | One `.md` file per chapter (links above) | Canonical machine representation; no site chrome. |
-| PDF | [HUNT Cloud security and privacy policies](hunt-cloud-security-and-privacy-policies.pdf) (196.4 KB) | Authoritative rendition. |
+| PDF | [HUNT Cloud Security and privacy policies](hunt-cloud-security-and-privacy-policies.pdf) (196.4 KB) | Authoritative rendition. |
 
 <!--
 
