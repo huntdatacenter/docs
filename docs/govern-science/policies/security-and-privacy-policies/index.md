@@ -18,7 +18,7 @@ head:
 
 # Security and privacy policies
 
-**The HUNT Cloud security and privacy policies define the individual information security and privacy policies that protect technologies and data in HUNT Cloud.**
+**The HUNT Cloud Security and privacy policies define the individual information security and privacy policies that protect technologies and data in HUNT Cloud.**
 
 ::: tip Authoritative version
 
@@ -54,6 +54,6 @@ This is revision 6.8 of the agent-friendly version of the HUNT Cloud Security an
 
 ## Source and updates
 
-These pages are generated from the HUNT Cloud security and privacy policy source for **HCC-DOC2 revision 6.8 (2026-12-16)**. Do not edit them by hand. The PDF is the authoritative rendition; report discrepancies against the PDF.
+These pages are generated from the HUNT Cloud Security and privacy policy source for **HCC-DOC2 revision 6.8 (2026-12-16)**. Do not edit them by hand. The PDF is the authoritative rendition; report discrepancies against the PDF.
 
 -->
