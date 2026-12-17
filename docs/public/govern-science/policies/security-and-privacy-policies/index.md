@@ -21,7 +21,7 @@ chapter: "index"
 
 :::
 
-This is revision 6.8 of the agent-friendly version of the HUNT Cloud Security and privacy policies from 2026-12-16 that contains 362 policies: 299 must-statements and 50 should-statements, mapped to ISO/IEC 27002, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701 and GDPR.
+This is revision 6.8 of the agent-friendly version of the HUNT Cloud security and privacy policies from 2026-12-16. These pages contain 362 policies, 299 must-statements and 50 should-statements, mapped to ISO/IEC 27002, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701 and GDPR.
 
 ## Policy chapters
 
