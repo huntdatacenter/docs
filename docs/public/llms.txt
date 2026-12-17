@@ -61,6 +61,18 @@
 - [Risk resources](https://docs.hdc.ntnu.no/govern-science/risk-management/resources): public security and privacy resources that support risk assessments.
 - [Govern science FAQ](https://docs.hdc.ntnu.no/govern-science/faq/): frequently asked questions on tingweek, policies and compliance.
 
+## Quality policy (HCC-DOC175)
+
+- [Quality policy](https://docs.hdc.ntnu.no/govern-science/policies/quality-policy/): full text of HCC-DOC175 revision 1.6 (2026-05-08).
+  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/policies/quality-policy/index.md): raw Markdown twin of the policy page.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/policies/quality-policy/hunt-cloud-quality-policy.pdf): authoritative print rendition of HCC-DOC175 revision 1.6, for humans.
+
+## Security and privacy management policy (HCC-DOC1)
+
+- [Security and privacy management policy](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-management-policy/): full text of HCC-DOC1 revision 2.9 (2026-11-08).
+  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-management-policy/index.md): raw Markdown twin of the policy page.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-management-policy/hunt-cloud-security-and-privacy-management-policy.pdf): authoritative print rendition of HCC-DOC1 revision 2.9, for humans.
+
 ## Security and privacy policies (HCC-DOC2)
 
 - [Security and privacy policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/): full text of HCC-DOC2 revision 6.8 (2026-12-16), 362 policies in 11 chapters.

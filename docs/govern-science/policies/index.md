@@ -18,9 +18,11 @@ This document state our overarching quality management policy. We build our qual
 
 ::: tip Current version
 
-[HUNT Cloud Quality policy](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-quality-policy.pdf) (PDF)
+[HUNT Cloud Quality policy](/govern-science/policies/quality-policy/hunt-cloud-quality-policy.pdf) (PDF)
 
 :::
+
+The full policy is also available as [agent-friendly web pages](/govern-science/policies/quality-policy/).
 
 ## Security and privacy management policy
 
@@ -28,9 +30,11 @@ This document state our overarching information security and privacy management 
 
 ::: tip Current version
 
-[HUNT Cloud Security and privacy management policy](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-management-policy.pdf) (PDF)
+[HUNT Cloud Security and privacy management policy](/govern-science/policies/security-and-privacy-management-policy/hunt-cloud-security-and-privacy-management-policy.pdf) (PDF)
 
 :::
+
+The full policy is also available as [agent-friendly web pages](/govern-science/policies/security-and-privacy-management-policy/).
 
 ## Security and privacy policies
 

@@ -1112,6 +1112,14 @@ function sidebarGovernScience() {
           link: "/govern-science/policies/",
         },
         {
+          text: "Quality policy",
+          link: "/govern-science/policies/quality-policy/",
+        },
+        {
+          text: "Security and privacy management policy",
+          link: "/govern-science/policies/security-and-privacy-management-policy/",
+        },
+        {
           text: "Security and privacy policies",
           link: "/govern-science/policies/security-and-privacy-policies/",
         },
