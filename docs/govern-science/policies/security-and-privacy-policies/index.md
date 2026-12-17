@@ -22,7 +22,7 @@ head:
 
 ::: tip Authoritative version
 
-[HUNT Cloud Security And Privacy Policies](hunt-cloud-security-and-privacy-policies.pdf) (PDF)
+[HUNT Cloud security and privacy policies](hunt-cloud-security-and-privacy-policies.pdf) (PDF)
 
 :::
 
@@ -48,7 +48,7 @@ This is revision 6.8 of the agent-friendly version of the HUNT Cloud Security an
 | --- | --- | --- |
 | HTML | This page and the chapter pages | Server-rendered; default for browsers and HTML-reading agents. |
 | Markdown | One `.md` file per chapter (links above) | Canonical machine representation; no site chrome. |
-| PDF | [HUNT Cloud Security and Privacy Policies](hunt-cloud-security-and-privacy-policies.pdf) (196.4 KB) | Authoritative rendition. |
+| PDF | [HUNT Cloud security and privacy policies](hunt-cloud-security-and-privacy-policies.pdf) (196.4 KB) | Authoritative rendition. |
 
 <!--
 
