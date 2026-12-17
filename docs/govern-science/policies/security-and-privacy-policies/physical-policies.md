@@ -1,6 +1,6 @@
 ---
 title: "Physical policies"
-description: "Physical policies in the HUNT Cloud security and privacy policies (HCC-DOC2, revision 6.8)."
+description: "Physical policies in the HUNT Cloud Security and privacy policies (HCC-DOC2, revision 6.8)."
 category: Govern science
 outline: 0
 head:

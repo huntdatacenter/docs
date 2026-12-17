@@ -52,7 +52,7 @@ describe("security and privacy policies web rendition", () => {
   it("uses the local PDF link on the generated index page", () => {
     const index = read(join(pageDir, "index.md"))
 
-    expect(index).toContain(`[HUNT Cloud Security And Privacy Policies](${pdfFilename})`)
+    expect(index).toContain(`[HUNT Cloud Security and privacy policies](${pdfFilename})`)
     expect(index).toContain(`href: ${pdfFilename}`)
   })
 
@@ -69,7 +69,7 @@ describe("security and privacy policies web rendition", () => {
 
   it("keeps the llms.txt entry in sync with the generated revision sentence", () => {
     const index = read(join(pageDir, "index.md"))
-    const sentence = index.match(/^This is revision (\d+\.\d+) of the agent-friendly version .*? from (\d{4}-\d{2}-\d{2}) that contains (\d+) policies:/m)
+    const sentence = index.match(/^This is revision (\d+\.\d+) of the agent-friendly version of the HUNT Cloud Security and privacy policies from (\d{4}-\d{2}-\d{2})\. These pages contain (\d+) policies,/m)
 
     expect(sentence).not.toBeNull()
     const [, revision, revisionDate, policyCount] = sentence as RegExpMatchArray

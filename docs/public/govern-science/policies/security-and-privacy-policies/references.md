@@ -1,6 +1,6 @@
 ---
 title: "References"
-description: "Internal and external references for the HUNT Cloud security and privacy policies (HCC-DOC2, revision 6.8)."
+description: "Internal and external references for the HUNT Cloud Security and privacy policies (HCC-DOC2, revision 6.8)."
 document_id: "HCC-DOC2"
 revision: "6.8"
 revision_date: "2026-12-16"

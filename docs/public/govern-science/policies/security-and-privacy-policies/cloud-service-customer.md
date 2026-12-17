@@ -1,6 +1,6 @@
 ---
 title: "Cloud policies as Cloud service customer"
-description: "Cloud policies as Cloud service customer in the HUNT Cloud security and privacy policies (HCC-DOC2, revision 6.8)."
+description: "Cloud policies as Cloud service customer in the HUNT Cloud Security and privacy policies (HCC-DOC2, revision 6.8)."
 document_id: "HCC-DOC2"
 revision: "6.8"
 revision_date: "2026-12-16"
