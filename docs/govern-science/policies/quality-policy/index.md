@@ -18,15 +18,9 @@ head:
 
 # Quality policy
 
-**The quality management system at HUNT Cloud shall ensure trustworthy scientific cloud services that advance data explorations from sensitive data towards knowledge for a better world.**
-
-::: tip Authoritative version
-
-[HUNT Cloud Quality policy](hunt-cloud-quality-policy.pdf) (PDF)
-
-:::
-
 This is revision 1.6 of the agent-friendly version of the HUNT Cloud Quality policy from 2026-05-08.
+
+**The quality management system at HUNT Cloud shall ensure trustworthy scientific cloud services that advance data explorations from sensitive data towards knowledge for a better world.**
 
 HUNT Cloud is subject to NTNU's central quality policies. The purpose of HUNT Cloud's own quality policy is to emphasize the commitment to consistently providing products and services that meet the needs and expectations of scientific organizations, their scientists and other interested parties.
 
@@ -71,7 +65,7 @@ Norwegian University of Science and Technology (NTNU), Norway.
 | Format | Entry point | Notes |
 | --- | --- | --- |
 | HTML | This page | Server-rendered; default for browsers and HTML-reading agents. |
-| Markdown | One `.md` file for this page | Canonical machine representation; no site chrome. |
+| Markdown | [This page as Markdown](/govern-science/policies/quality-policy/index.md){download} | Canonical machine representation; no site chrome. |
 | PDF | [HUNT Cloud Quality policy](hunt-cloud-quality-policy.pdf) (79.8 KB) | Authoritative rendition. |
 
 <!--
