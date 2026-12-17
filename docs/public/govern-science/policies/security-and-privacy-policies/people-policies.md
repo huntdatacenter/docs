@@ -1,6 +1,6 @@
 ---
 title: "People policies"
-description: "People policies in the HUNT Cloud security and privacy policies (HCC-DOC2, revision 6.8)."
+description: "People policies in the HUNT Cloud Security and privacy policies (HCC-DOC2, revision 6.8)."
 document_id: "HCC-DOC2"
 revision: "6.8"
 revision_date: "2026-12-16"
