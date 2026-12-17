@@ -30,9 +30,11 @@ This document state our overarching information security and privacy management 
 
 ::: tip Current version
 
-[HUNT Cloud Security and privacy management policy](https://assets.hdc.ntnu.no/assets/policies/hunt-cloud-security-and-privacy-management-policy.pdf) (PDF)
+[HUNT Cloud Security and privacy management policy](/govern-science/policies/security-and-privacy-management-policy/hunt-cloud-security-and-privacy-management-policy.pdf) (PDF)
 
 :::
+
+The full policy is also available as [agent-friendly web pages](/govern-science/policies/security-and-privacy-management-policy/).
 
 ## Security and privacy policies
 
