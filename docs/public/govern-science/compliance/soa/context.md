@@ -13,7 +13,13 @@ chapter: "context"
 
 # Context
 
+
+::: tip Agent-friendly version
+
 This page is part of the agent friendly version of HUNT Cloud's [Statement of applicability](index.md). [HTML](/govern-science/compliance/soa/context) version of this text.
+
+:::
+
 
 ## Contents
 

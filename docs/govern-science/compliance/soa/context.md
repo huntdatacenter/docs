@@ -14,7 +14,13 @@ head:
 
 # Context
 
+
+::: tip Agent-friendly version
+
 This page is part of the agent friendly version of HUNT Cloud's [Statement of applicability](/govern-science/compliance/soa/). The current version is revision 5.6 from 2026-11-07. [Markdown](/govern-science/compliance/soa/context.md){download} version of this page.
+
+:::
+
 
 ## Contents
 

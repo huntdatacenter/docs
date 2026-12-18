@@ -14,7 +14,13 @@ head:
 
 # Privacy controls applicable as Data processor
 
+
+::: tip Agent-friendly version
+
 This page is part of the agent friendly version of HUNT Cloud's [Statement of applicability](/govern-science/compliance/soa/). The current version is revision 5.6 from 2026-11-07. [Markdown](/govern-science/compliance/soa/privacy-controls-data-processor.md){download} version of this page.
+
+:::
+
 
 ## Contents
 
@@ -27,68 +33,62 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 
 *PIMS.B.8.2, PIMS.C.2.2. Objective: To determine and document that processing is lawful, with legal basis as per applicable jurisdictions, and with clearly defined and legitimate purposes.*
 
-### Customer agreement {#customer-agreement}
-
-**ISO:** PIMS.B.8.2.1, PIMS.C.2.2.2
+**Customer agreement**
 
 The organization shall ensure, where relevant, that the contract to process PII addresses the organization's role in providing assistance with the customer's obligations.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.2.1, PIMS.C.2.2.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-### Organization's purposes {#organization-s-purposes}
-
-**ISO:** PIMS.B.8.2.2, PIMS.C.2.2.3
+**Organization's purposes**
 
 The organization shall ensure that PII processed on behalf of a customer are only processed for the purposes expressed in the documented instructions of the customer.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.2.2, PIMS.C.2.2.3
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-### Marketing and advertising use {#marketing-and-advertising-use}
-
-**ISO:** PIMS.B.8.2.3, PIMS.C.2.2.4
+**Marketing and advertising use**
 
 The organization shall not use PII processed under a contract for the purposes of marketing and advertising without establishing that prior consent was obtained from the appropriate PII principal. The organization shall not make providing such consent a condition for receiving the service.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.2.3, PIMS.C.2.2.4
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Process is defined in privacy statement.
 
-### Infringing instruction {#infringing-instruction}
-
-**ISO:** PIMS.B.8.2.4, PIMS.C.2.2.5
+**Infringing instruction**
 
 The organization shall inform the customer if, in its opinion, a processing instruction infringes applicable legislation and/or regulation.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.2.4, PIMS.C.2.2.5
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-### Customer obligations {#customer-obligations}
-
-**ISO:** PIMS.B.8.2.5, PIMS.C.2.2.6
+**Customer obligations**
 
 The organization shall provide the customer with the appropriate information such that the customer can demonstrate compliance with their obligations.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.2.5, PIMS.C.2.2.6
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-### Records related to processing PII {#records-related-to-processing-pii}
-
-**ISO:** PIMS.B.8.2.6, PIMS.C.2.2.7
+**Records related to processing PII**
 
 The organization shall determine and maintain the necessary records in support of demonstrating compliance with its obligations (as specified in the applicable contract) for the processing of PII carried out on behalf of customer.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.2.6, PIMS.C.2.2.7
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Records is preserved to demonstrate compliance.
@@ -98,13 +98,12 @@ The organization shall determine and maintain the necessary records in support o
 
 *PIMS.B.8.3, PIMS.C.2.3. Objective: to ensure that PII principals are provided with the appropriate information about the processing of their PII, and to meet any other applicable obligations to PII principals related to the processing of their PII.*
 
-### Obligations to PII principals {#obligations-to-pii-principals-1}
-
-**ISO:** PIMS.B.8.3.1, PIMS.C.2.3.2
+**Obligations to PII principals**
 
 The organization shall provide the customer with the means to comply with its obligations related to PII principals.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.3.1, PIMS.C.2.3.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
@@ -114,35 +113,32 @@ The organization shall provide the customer with the means to comply with its ob
 
 *PIMS.B.8.4, PIMS.C.2.4. Objective: To ensure that processes and systems are designed such that the collection and processing of PII (including use, disclosure, retention, transmission and disposal) are limited to what is necessary for the identified purpose.*
 
-### Temporary files {#temporary-files}
-
-**ISO:** PIMS.B.8.4.1, PIMS.C.2.4.2
+**Temporary files**
 
 The organization shall ensure that temporary files created as a result of the processing of PII are disposed of (e.g. erased or destroyed) following documented procedures within a specified, documented period.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.4.1, PIMS.C.2.4.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Temporary PII files are controller and deleted on defined intervals.
 
-### Return, transfer or disposal of PII {#return-transfer-or-disposal-of-pii}
-
-**ISO:** PIMS.B.8.4.2, PIMS.C.2.4.3
+**Return, transfer or disposal of PII**
 
 The organization shall provide the ability to return, transfer and/or disposal of PII in a secure manner. It shall also make its policy available to the customer.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.4.2, PIMS.C.2.4.3
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-### PII transmission controls {#pii-transmission-controls}
-
-**ISO:** PIMS.B.8.4.3, PIMS.C.2.4.4
+**PII transmission controls**
 
 The organization shall subject PII transmitted over a data-transmission network to appropriate controls designed to ensure that the data reaches its intended destination.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.4.3, PIMS.C.2.4.4
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Described in Kista services description.
@@ -152,90 +148,82 @@ The organization shall subject PII transmitted over a data-transmission network 
 
 *PIMS.B.8.5, PIMS.C.2.5. Objective: To determine whether and document when PII is shared, transferred to other jurisdictions or third parties and/or disclosed in accordance with applicable obligations.*
 
-### Basis for PII transfer between jurisdictions {#basis-for-pii-transfer-between-jurisdictions}
-
-**ISO:** PIMS.B.8.5.1, PIMS.C.2.5.2
+**Basis for PII transfer between jurisdictions**
 
 The organization shall inform the customer in a timely manner of the basis for PII transfers between jurisdictions and of any intended changes in this regard, so that the customer has the ability to object to such changes or to terminate the contract.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.5.1, PIMS.C.2.5.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers. Parts of services are delivered by subcontractors.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list. 90 days advanced notice on changes.
 
-### Countries and international organization to which PII can be transferred {#countries-and-international-organization-to-which-pii-can-be-transferred}
-
-**ISO:** PIMS.B.8.5.2, PIMS.C.2.5.3
+**Countries and international organization to which PII can be transferred**
 
 The organization shall specify and document the countries and international organization to which PII can possibly be transferred.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.5.2, PIMS.C.2.5.3
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list.
 
-### Records of PII disclosure to third parties {#records-of-pii-disclosure-to-third-parties}
-
-**ISO:** PIMS.B.8.5.3, PIMS.C.2.5.4
+**Records of PII disclosure to third parties**
 
 The organization shall record disclosures of PII to third parties, including what PII has been disclosed, to whom and when.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.5.3, PIMS.C.2.5.4
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list.
 
-### Notification of PII disclosure requests {#notification-of-pii-disclosure-requests}
-
-**ISO:** PIMS.B.8.5.4, PIMS.C.2.5.5
+**Notification of PII disclosure requests**
 
 The organization shall notify the customer of any legally binding requests for disclosure of PII
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.5.4, PIMS.C.2.5.5
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement. To the extend possible by law.
 
-### Legally binding PII disclosure {#legally-binding-pii-disclosure}
-
-**ISO:** PIMS.B.8.5.5, PIMS.C.2.5.6
+**Legally binding PII disclosure**
 
 The organization shall reject any requests for PII disclosures that are not legally binding, consult the corresponding customer before making any PII disclosures and accepting any contractually agreed requests for PII disclosures that are authorized by the corresponding customer.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.5.5, PIMS.C.2.5.6
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-### Disclosure of subcontracts used to process PII {#disclosure-of-subcontracts-used-to-process-pii}
-
-**ISO:** PIMS.B.8.5.6, PIMS.C.2.5.7
+**Disclosure of subcontracts used to process PII**
 
 The organization shall disclose any use of subcontractors to process PII to the customer before use.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.5.6, PIMS.C.2.5.7
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers. Parts of the processing are conducted by subcontractors.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list.
 
-### Engagement of a subcontractors to process PII {#engagement-of-a-subcontractors-to-process-pii}
-
-**ISO:** PIMS.B.8.5.7, PIMS.C.2.5.8
+**Engagement of a subcontractors to process PII**
 
 The organization shall only engage a subcontractors to process PII according to the customer contract
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.5.7, PIMS.C.2.5.8
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers. Parts of the processing are conducted by subcontractors.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list.
 
-### Change of subcontractor to process PII {#change-of-subcontractor-to-process-pii}
-
-**ISO:** PIMS.B.8.5.8, PIMS.C.2.5.9
+**Change of subcontractor to process PII**
 
 The organization shall, in the case of having general written authorization, inform the customer of any intended changes concerning the addition or replacement of subcontractors to process PII, thereby giving the customer the opportunity to object to such changes.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** PIMS.B.8.5.8, PIMS.C.2.5.9
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII on behalf of cloud service customers. Parts of the processing are conducted by subcontractors.
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement. 90 days advanced notice on changes.

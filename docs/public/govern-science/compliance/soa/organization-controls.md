@@ -13,411 +13,380 @@ chapter: "organization-controls"
 
 # Organization controls
 
+
+::: tip Agent-friendly version
+
 This page is part of the agent friendly version of HUNT Cloud's [Statement of applicability](index.md). [HTML](/govern-science/compliance/soa/organization-controls) version of this text.
 
-### Policies for information security and privacy. {#policies-for-information-security-and-privacy}
+:::
 
-**ISO:** ISMS.5.1, PIMS.5.1.1, PIMS.C.3.3, CLD.5.1.1, PII.5.1
+
+**Policies for information security and privacy.**
 
 Information security policy and topic-specific policies shall be defined, approved by management, published, communicated to and acknowledged by relevant personnel and relevant interested parties, and reviewed at planned intervals and if significant changes occur
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.1, PIMS.5.1.1, PIMS.C.3.3, CLD.5.1.1, PII.5.1
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process and store sensitive information. HUNT Cloud change, threats and vulnerabilities change, user needs change. We need to ensure that these changes are reflected in our policy.
 - **Status:** Fully implemented
 - **Comment:** Policies are regularly reviewed for ISO/IEC 27001 and ISO/IEC 27701. Publicly available on web for comments and suggestions.
 
-### Information security roles and responsibilities {#information-security-roles-and-responsibilities}
-
-**ISO:** ISMS.5.2, PIMS.C.3.4, PIMS.6.1.1, CLD.6.1.1, PII.5.2
+**Information security roles and responsibilities**
 
 Information security roles and responsibilities shall be defined and allocated according to the organization needs.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.2, PIMS.C.3.4, PIMS.6.1.1, CLD.6.1.1, PII.5.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that security responsibilities persist when employees change. This is controlled through roles.
 - **Status:** Fully implemented
 - **Comment:** Roles are defined in Code of practice for information security and privacy policy. Asset ownerships defined.
 
-### Segregation of duties {#segregation-of-duties}
-
-**ISO:** ISMS.5.3
+**Segregation of duties**
 
 Conflicting duties and conflicting areas of responsibility shall be segregated.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.3
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud holds a limited team size where duties needs to be segregated.
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy. Please note that our principles are applied to the extent possible given our small organizational size.
 
-### Management responsibilities. {#management-responsibilities}
-
-**ISO:** ISMS.5.4
+**Management responsibilities.**
 
 Management shall require all personnel to apply information security and privacy in accordance with the established information security and privacy policy, topic-specific Policies and procedures of the organization.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.4
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that all employees and contractors apply information security to protect our assets.
 - **Status:** Fully implemented
 - **Comment:** Management responsibilities are outlined in Code of practice for information security and privacy.
 
-### Contact with authorities {#contact-with-authorities}
-
-**ISO:** ISMS.5.5, CLD.6.1.3
+**Contact with authorities**
 
 The organization shall establish and maintain contact with relevant authorities.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.5, CLD.6.1.3
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** Breach of data privacy must be reported to the Norwegian Data Protection Authority within 72 hours.
 - **Status:** Fully implemented
 - **Comment:** Contact with authorities via the NTNU Data protection officer for privacy and NTNU SOC for security. CISO as local point of contact.
 
-### Contact with special interest groups. {#contact-with-special-interest-groups}
-
-**ISO:** ISMS.5.6
+**Contact with special interest groups.**
 
 the organization shall establish and maintain contact with special interest groups or other specialist security forums and professional associations.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.6
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** There are few people in the organization, input from others are important.
 - **Status:** Fully implemented
 - **Comment:** NTNU SOC for information security sharing and NTNU Data protection officer for privacy sharing. National and international Secure Processing Environments contacts.
 
-### Threat intelligence {#threat-intelligence}
-
-**ISO:** ISMS.5.7
+**Threat intelligence**
 
 Information relating to information security and privacy threats shall be collected and analyzed to produce threat intelligence.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.7
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** Threats are dynamic and will change over time. Both sciences, systems, society and employees changes.
 - **Status:** Fully implemented
 - **Comment:** Threats are monitored, including updates from NTNU SOC.
 
-### Information security in project management {#information-security-in-project-management}
-
-**ISO:** ISMS.5.8, CLD.14.1.1
+**Information security in project management**
 
 Information security shall be integrated into project management.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.8, CLD.14.1.1
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud evolves and adjusts activities over time. HUNT Cloud needs to ensure that information security and privacy is integrated in system development.
 - **Status:** Fully implemented
 - **Comment:** Risk assessment, evaluation and acceptance is an integrated part of project management. Implementation described in Code of practice for information security and privacy.
 
-### Inventory of information and other associated assets {#inventory-of-information-and-other-associated-assets}
-
-**ISO:** ISMS.5.9, CLD.8.1.1
+**Inventory of information and other associated assets**
 
 An inventory of information and other associated assets, including owners, shall be developed and maintained.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.9, CLD.8.1.1
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** We need to know what we are protecting. We need to know who's responsible for the information security and privacy.
 - **Status:** Fully implemented
 - **Comment:** Asset inventory identified and updated. Practice stated in Code of practice for information security and privacy. Asset inventory include ownership.
 
-### Acceptable use of information and other associated assets {#acceptable-use-of-information-and-other-associated-assets}
-
-**ISO:** ISMS.5.10
+**Acceptable use of information and other associated assets**
 
 Rules for the acceptable use and procedures for handling information and other associated assets shall be identified, documented and implemented.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.10
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** We need to know how to use the various assets. We need to handle assets in accordance with the classification. This include data transfer.
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy, also in asset list. Defined in Code of practice for information security and privacy. Data transfer is described in separate procedure.
 
-### Return of assets {#return-of-assets}
-
-**ISO:** ISMS.5.11
+**Return of assets**
 
 Personnel and other interested parties as appropriate shall return all the organization’s assets in their possession upon change or termination of their employment, contract or agreement.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.11
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** Employees do take responsibility for assets off premises, e.g. for mobile devices necessary for teleworking.
 - **Status:** Fully implemented
 - **Comment:** Described in the off boarding employees procedure.
 
-### Classification of information {#classification-of-information}
-
-**ISO:** ISMS.5.12,, PIMS.C.3.5
+**Classification of information**
 
 Information shall be classified according to the information security and privacy needs of the organization based on confidentiality, integrity, availability and relevant interested party requirements.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.12,, PIMS.C.3.5
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** We handle information with sensitive, internal and public information classifications.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy.
 
-### Labeling of information {#labeling-of-information}
-
-**ISO:** ISMS.5.13, PIMS.C.3.6, CLD.8.2.2
+**Labeling of information**
 
 An appropriate set of procedures for information labeling shall be developed and implemented in accordance with the information classification scheme adopted by the organization.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.13, PIMS.C.3.6, CLD.8.2.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** We handle information with sensitive, internal and public information classifications. The groups need to be clearly defined.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy, also labeled in the asset list. Assets are not physically labeled.
 
-### Information transfer {#information-transfer}
-
-**ISO:** ISMS.5.14, PIMS.C.3.7, PIMS.13.2.1, PII.5.14
+**Information transfer**
 
 Information transfer rules, procedures, or agreements shall be in place for all types of transfer facilities within the organization and between the organization and other parties.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.14, PIMS.C.3.7, PIMS.13.2.1, PII.5.14
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to protect information in motion, from data center to cloud customer movements. HUNT Cloud needs to ensure compliance during transfer. HUNT Cloud needs to ensure the protection of electronic messaging.
 - **Status:** Fully implemented
 - **Comment:** Procedure in place for encrypted transfers. Regular transfers are regulated in the DPA and sub-process agreements. Transport services are described in Services center agreements. Controls described in Code of practice for information security and privacy.
 
-### Access control {#access-control}
-
-**ISO:** ISMS.5.15, CLD.9.1.2
+**Access control**
 
 Rules to control physical and logical access to information and other associated assets shall be established and implemented based on business and information security and privacy requirements.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.15, CLD.9.1.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** We need to control access to our systems. We need to restrict access to our systems.
 - **Status:** Fully implemented
 - **Comment:** Included in our main policies document. Defined in Code of practice for information security and privacy. IP access-list, virtual private network with keys and one-time passwords or hardware tokens.
 
-### Identity management {#identity-management}
-
-**ISO:** ISMS.5.16, PIMS.C.3.8, PIMS.9.2.1, CLD.9.2.1, PII.5.16
+**Identity management**
 
 The full life cycle of identities shall be managed.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.16, PIMS.C.3.8, PIMS.9.2.1, CLD.9.2.1, PII.5.16
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that registration and de-registration of users happen in a compliant manner.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy. Procedures for onboarding and off-boarding employees and Lab users.
 
-### Authentication information {#authentication-information}
-
-**ISO:** ISMS.5.17, CLD.9.2.4
+**Authentication information**
 
 Allocation and management of authentication information shall be controlled by a management process, including advising personnel on the appropriate handling of authentication information.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.17, CLD.9.2.4
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that secure authentication information are controlled. HUNT Cloud needs to ensure that authentication information stays secret.
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy for permanent secure, temporary secrets and default secret changes. Defined in our confidentiality agreement.
 
-### Access rights {#access-rights}
-
-**ISO:** ISMS.5.18, PIMS.C.3.9, PIMS.9.2.2, CLD.9.2.2
+**Access rights**
 
 Access rights to information and other associated assets shall be provisioned, reviewed, modified and removed in accordance with the organization’s topic-specific policy on and rules for access control.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.18, PIMS.C.3.9, PIMS.9.2.2, CLD.9.2.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that to assign and revoke access rights for all user types. HUNT Cloud needs to ensure that all asset owners know whom are able to access their data. HUNT Cloud needs to ensure that access is revoked when uses have no need to the information.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Code documented in repositories. Defined in Code of practice for information security and privacy. Assessed quarterly for privileged users, and biannually for Lab users. Defined in Code of practice for information security and privacy Inactive accounts are disabled after approximately 180 days.
 
-### Information security in supplier relationships {#information-security-in-supplier-relationships}
-
-**ISO:** ISMS.5.19, CLD.15.1.1
+**Information security in supplier relationships**
 
 Processes and procedures shall be defined and implemented to manage the information security and privacy risks associated with the use of supplier’s products or services.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.19, CLD.15.1.1
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that information security and privacy requirements with its suppliers are documented and agreed.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Regulated in agreements with suppliers.
 
-### Addressing information security and privacy within supplier agreements {#addressing-information-security-and-privacy-within-supplier-agreements}
-
-**ISO:** ISMS.5.20, PIMS.C.3.10, PIMS.15.1.2, CLD.15.1.2
+**Addressing information security and privacy within supplier agreements**
 
 Relevant information security and privacy requirements shall be established and agreed with each supplier based on the type of supplier relationship.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.20, PIMS.C.3.10, PIMS.15.1.2, CLD.15.1.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that appropriate information security and privacy requirements are established and agreed with suppliers that may handle its information or provide infrastructure components.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Regulated in agreements with suppliers.
 
-### Managing information security and privacy in the ICT supply chain {#managing-information-security-and-privacy-in-the-ict-supply-chain}
-
-**ISO:** ISMS.5.21, CLD.15.1.3
+**Managing information security and privacy in the ICT supply chain**
 
 Processes and procedures shall be defined and implemented to manage the information security and privacy risks associated with the ICT products and services supply chain.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.21, CLD.15.1.3
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to include requirements for its suppliers to address the information security and privacy risks associated with information and communications technology services and product supply chain.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Regulated in agreements with suppliers.
 
-### Monitoring, review and change management of supplier services {#monitoring-review-and-change-management-of-supplier-services}
-
-**ISO:** ISMS.5.22
+**Monitoring, review and change management of supplier services**
 
 The organization shall regularly monitor, review, evaluate and manage change in supplier information security and privacy practices and service delivery.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.22
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure regularly monitoring, review and audit of supplier service deliveries. HUNT Cloud needs to ensure that existing information security and privacy policies, procedures and controls are managed during changes to the provision of services by suppliers.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy. Regulated in agreements with suppliers.
 
-### Information security for use of cloud services {#information-security-for-use-of-cloud-services}
-
-**ISO:** ISMS.5.23
+**Information security for use of cloud services**
 
 Processes for acquisition, use, management and exit from cloud services shall be established in accordance with the organization’s information security and privacy requirements.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.23
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud utilizes cloud services for some of account and messages data from cloud service customers.
 - **Status:** Fully implemented
 - **Comment:** Processes established for life-cycle management of cloud data.
 
-### Information security incident management planning and preparation {#information-security-incident-management-planning-and-preparation}
-
-**ISO:** ISMS.5.24, PIMS.C.3.11, PIMS.16.1.1, CLD.16.1.1
+**Information security incident management planning and preparation**
 
 The organization shall plan and prepare for managing information security and privacy incidents by defining, establishing and communicating information security and privacy incident management processes, roles and responsibilities.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.24, PIMS.C.3.11, PIMS.16.1.1, CLD.16.1.1
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that management responsibilities and procedures are established to ensure a quick, effective and orderly response to information security and privacy incidents.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan and adverse event procedure.
 
-### Assessment and decision on information security and privacy events {#assessment-and-decision-on-information-security-and-privacy-events}
-
-**ISO:** ISMS.5.25
+**Assessment and decision on information security and privacy events**
 
 The organization shall assess information security and privacy events and decide if they are to be categorized as information security and privacy incidents.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.25
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that information security and privacy events are assessed and classified as information security and privacy incidents when appropriate.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan and adverse event procedure.
 
-### Response to information security and privacy incidents {#response-to-information-security-and-privacy-incidents}
-
-**ISO:** ISMS.5.26, PIMS.C.3.12, PIMS.16.1.5, PII.5.26
+**Response to information security and privacy incidents**
 
 Information security incidents shall be responded to in accordance with the documented procedures.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.26, PIMS.C.3.12, PIMS.16.1.5, PII.5.26
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that information security and privacy incidents are responded to in accordance with the documented procedures.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan (emergencies) and adverse event procedure (non-emergencies).
 
-### Learning from information security and privacy incidents {#learning-from-information-security-and-privacy-incidents}
-
-**ISO:** ISMS.5.27
+**Learning from information security and privacy incidents**
 
 Knowledge gained from information security and privacy incidents shall be used to strengthen and improve the information security and privacy controls.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.27
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to gain knowledge from information security and privacy incidents to reduce the likelihood or impact of future incidents.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan and adverse event procedure.
 
-### Collection of evidence {#collection-of-evidence}
-
-**ISO:** ISMS.5.28, CLD.16.1.7
+**Collection of evidence**
 
 The organization shall establish and implement procedures for the identification, collection, acquisition and preservation of evidence related to information security and privacy events.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.28, CLD.16.1.7
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to define and apply procedures for the identification, collection, acquisition and preservation of information which can serve as evidence.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan and adverse event procedure. Expertise from NTNU Security. Regulated in agreement.
 
-### Information security during disruption {#information-security-during-disruption}
-
-**ISO:** ISMS.5.29
+**Information security during disruption**
 
 The organization shall plan how to maintain information security and privacy at an appropriate level during disruption.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.29
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to determine its requirements for information security and privacy and the continuity of information security and privacy information management in adverse situations. HUNT Cloud needs to ensure the required level of continuity for information security and privacy during an adverse situation.
 - **Status:** Fully implemented
 - **Comment:** Covered in business impact analysis and business continuity plan. Described in Code of practice for information security and privacy. Described in Code of practice for information security and privacy and business continuity plan. Structured identification and training on reliability measures are described.
 
-### ICT readiness for business continuity {#ict-readiness-for-business-continuity}
-
-**ISO:** ISMS.5.30
+**ICT readiness for business continuity**
 
 ICT readiness shall be planned, implemented, maintained and tested based on business continuity objectives and ICT continuity requirements.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.30
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud aims to deliver reliable services.
 - **Status:** Fully implemented
 - **Comment:** Business impact analysis is part of the yearly risk assessment.
 
-### Legal, statutory, regulatory and contractual requirements {#legal-statutory-regulatory-and-contractual-requirements}
-
-**ISO:** ISMS.5.31, PIMS.C.3.13, CLD.18.1.1, CLD.18.1.5
+**Legal, statutory, regulatory and contractual requirements**
 
 Legal, statutory, regulatory and contractual requirements relevant to information security and privacy and the organization’s approach to meet these requirements shall be identified, documented and kept up to date.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.31, PIMS.C.3.13, CLD.18.1.1, CLD.18.1.5
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that the information it handle are compliant with legislative and contractual requirements. HUNT Cloud needs to ensure that the use of cryptographic controls are in compliance with all relevant agreements, legislation and regulations.
 - **Status:** Fully implemented
 - **Comment:** Described in scoping documents and Code of practice for information security and privacy. Compliant cryptographic controls described in Code of practice for information security and privacy.
 
-### Intellectual property rights {#intellectual-property-rights}
-
-**ISO:** ISMS.5.32, PIMS.18.1.2, CLD.18.1.2
+**Intellectual property rights**
 
 The organization shall implement appropriate procedures to protect intellectual property rights.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.32, PIMS.18.1.2, CLD.18.1.2
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that the use of software are compliant with legislative, regulatory and contractual requirements.
 - **Status:** Fully implemented
 - **Comment:** Open licenses for software we write. Preference for open-source software for the programs we use. Describe in Code of practice for information security and privacy for proprietary code.
 
-### Protection of records {#protection-of-records}
-
-**ISO:** ISMS.5.33, PIMS.C.3.14, PIMS.18.1.3, CLD.18.1.3
+**Protection of records**
 
 Records shall be protected from loss, destruction, falsification, unauthorized access and unauthorized release.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.33, PIMS.C.3.14, PIMS.18.1.3, CLD.18.1.3
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that records are protected in accordance with legislatory, regulatory, contractual and organizational requirements.
 - **Status:** Fully implemented
 - **Comment:** Protection and retention described in Code of practice for information security and privacy. 5Y retention for government documents and system configurations.
 
-### Privacy and protection of PII {#privacy-and-protection-of-pii}
-
-**ISO:** ISMS.5.34
+**Privacy and protection of PII**
 
 The organization shall identify and meet the requirements regarding the preservation of privacy and protection of PII according to applicable laws and regulations and contractual requirements.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.34
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to protect the privacy of direct and indirect personally identifiable information as required by relevant legislation and by Data controllers.
 - **Status:** Fully implemented
 - **Comment:** This is our core mission. All controls have this in mind. Described in Code of practice for information security and privacy.
 
-### Independent review of information security and privacy {#independent-review-of-information-security-and-privacy}
-
-**ISO:** ISMS.5.35, PIMS.C.3.15, CLD.18.2.1, PII.5.35
+**Independent review of information security and privacy**
 
 The organization's approach to managing information security and privacy and its implementation including people, processes and technologies shall be reviewed independently at planned intervals, or when significant changes occur.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.35, PIMS.C.3.15, CLD.18.2.1, PII.5.35
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure the suitability, adequacy and effectiveness of its policies and procedures.
 - **Status:** Fully implemented
 - **Comment:** A structured review program is in operation. Reviews are carried out by individuals independent of area under review.
 
-### Compliance with policies, rules and standards for information security and privacy {#compliance-with-policies-rules-and-standards-for-information-security-and-privacy}
-
-**ISO:** ISMS.5.36, PIMS.C.3.16, PIMS.18.2.3
+**Compliance with policies, rules and standards for information security and privacy**
 
 Compliance with the organization’s information security and privacy policy, topic-specific policies, rules and standards shall be regularly reviewed.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.36, PIMS.C.3.16, PIMS.18.2.3
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud's managers need to ensure that the compliance of information processes and procedures are within the security policy, including technical security.
 - **Status:** Fully implemented
 - **Comment:** Managers review services and products under their control. Non-compliance and unexpected events are self-reported and followed up as 'Adverse events'.
 
-### Documented operating procedures {#documented-operating-procedures}
-
-**ISO:** ISMS.5.37
+**Documented operating procedures**
 
 Operating procedures for information processing facilities shall be documented and made available to personnel who need them.
 
-- **Roles:** SysAdm: X, SysOpr: X, SysUsr: X
+- **ISO:** ISMS.5.37
+- **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that security and privacy aspects in operation procedure are addressed.
 - **Status:** Fully implemented
 - **Comment:** Separate 'operations' procedure and Code of practice for information security and privacy documentation. Audit trails documented in issue tracker.
