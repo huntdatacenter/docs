@@ -28,21 +28,25 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 - [Roles](#roles)
 - [Document dynamics](#document-dynamics)
 - [Implementation](#implementation)
+  - [Implemented](#implemented)
+  - [Partly implemented](#partly-implemented)
+  - [Not implemented](#not-implemented)
+  - [Not implemented](#not-implemented-1)
 - [ISO references](#iso-references)
-- [ISO/IEC 27002](#iso-iec-27002)
-- [ISO/IEC 27017](#iso-iec-27017)
-- [ISO/IEC 27018](#iso-iec-27018)
-- [ISO/IEC 27701](#iso-iec-27701)
+  - [ISO/IEC 27002](#iso-iec-27002)
+  - [ISO/IEC 27017](#iso-iec-27017)
+  - [ISO/IEC 27018](#iso-iec-27018)
+  - [ISO/IEC 27701](#iso-iec-27701)
 - [Control abbreviations](#control-abbreviations)
-- [ISMS. - ISO/IEC 27002:2022](#isms-iso-iec-27002-2022)
-- [CLD. - ISO/IEC 27017:2015](#cld-iso-iec-27017-2015)
-- [PII. - ISO/IEC 27018:2025](#pii-iso-iec-27018-2025)
-- [PIMS. - ISO/IEC 27701:2019](#pims-iso-iec-27701-2019)
-- [PIMS.C. - ISO/IEC 27701:2025](#pims-c-iso-iec-27701-2025)
+  - [ISMS. - ISO/IEC 27002:2022](#isms-iso-iec-27002-2022)
+  - [CLD. - ISO/IEC 27017:2015](#cld-iso-iec-27017-2015)
+  - [PII. - ISO/IEC 27018:2025](#pii-iso-iec-27018-2025)
+  - [PIMS. - ISO/IEC 27701:2019](#pims-iso-iec-27701-2019)
+  - [PIMS.C. - ISO/IEC 27701:2025](#pims-c-iso-iec-27701-2025)
 - [Applicability abbreviations](#applicability-abbreviations)
-- [SysAdm - System administrators](#sysadm-system-administrators)
-- [SysOpr - System operators](#sysopr-system-operators)
-- [SysUsr - System users](#sysusr-system-users)
+  - [SysAdm - System administrators](#sysadm-system-administrators)
+  - [SysOpr - System operators](#sysopr-system-operators)
+  - [SysUsr - System users](#sysusr-system-users)
 - [Additional abbreviations](#additional-abbreviations)
 
 This document states the implementation status for applicable information security and privacy controls from the ISO/IEC 27001-family as seen by HUNT Cloud.
@@ -67,7 +71,21 @@ This is a dynamic document. Individual controls are expected to change between "
 
 The implementation status for individual controls objectives are stated on a four level implementation scale in the "Status" column.
 
-- **Implemented** - Full effect can be expected.- **Partly implemented** - Full effect cannot be expected.- **Not implemented** - Planned.- **Not implemented** - Status in the "Comment" column.
+### Implemented
+
+Full effect can be expected.
+
+### Partly implemented
+
+Full effect cannot be expected.
+
+### Not implemented
+
+Planned.
+
+### Not implemented
+
+Status in the "Comment" column.
 
 New controls may be listed as "Not implemented - Planned" before implementation. Non-conformities found in internal or external audits may be temporarily listed as "Not implemented - Status described in Comment."
 
