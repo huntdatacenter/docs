@@ -108,6 +108,21 @@
   - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors/index.md): raw Markdown twin of the subcontractors page.
   - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors/hunt-cloud-subcontractors.pdf): authoritative print rendition of HCC-DOC131 revision 2.5, for humans.
 
+## Statement of applicability (HCC-DOC9)
+
+- [Statement of applicability](https://docs.hdc.ntnu.no/govern-science/compliance/soa/): full text of HCC-DOC9 revision 5.6 (2026-11-07), 174 controls in 9 chapters.
+  - [Markdown index](https://docs.hdc.ntnu.no/govern-science/compliance/soa/index.md): raw Markdown index of the document with links to one file per chapter.
+  - [Context](https://docs.hdc.ntnu.no/govern-science/compliance/soa/context.md): scope, roles, implementation scale and abbreviations.
+  - [Organization controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/organization-controls.md): 37 controls on governance, assets, access, suppliers and incidents.
+  - [People controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/people-controls.md): 8 controls on screening, terms of employment and awareness.
+  - [Physical controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/physical-controls.md): 14 controls on secure areas, equipment and media.
+  - [Technological controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/technological-controls.md): 34 controls on access control, cryptography, operations and development.
+  - [Cloud controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/cloud-controls.md): 7 controls for HUNT Cloud as a cloud service provider.
+  - [Privacy controls applicable as Data controller](https://docs.hdc.ntnu.no/govern-science/compliance/soa/privacy-controls-data-controller.md): 31 privacy controls for HUNT Cloud as data controller.
+  - [Privacy controls applicable as Data processor](https://docs.hdc.ntnu.no/govern-science/compliance/soa/privacy-controls-data-processor.md): 18 privacy controls for HUNT Cloud as data processor.
+  - [Extended policies as public cloud Data processor](https://docs.hdc.ntnu.no/govern-science/compliance/soa/extended-policies-public-cloud-data-processor.md): 25 extended controls for public cloud data processing.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/soa/hunt-cloud-soa-iso27001-and-iso27701.pdf): authoritative print rendition of HCC-DOC9 revision 5.6, for humans.
+
 ## About HUNT Cloud
 
 - [About HUNT Cloud](https://docs.hdc.ntnu.no/about/): who we are and the thinking behind the platform.
