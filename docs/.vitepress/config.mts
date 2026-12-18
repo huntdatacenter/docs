@@ -1152,7 +1152,7 @@ function sidebarGovernScience() {
         },
         {
           text: "Subcontractors",
-          link: "/govern-science/compliance/subcontractors",
+          link: "/govern-science/compliance/subcontractors/",
         },
         {
           text: "Accountability",

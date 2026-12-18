@@ -34,7 +34,7 @@ buttons:
     icon: "mdi-file-certificate"
   - title: "Subcontractors"
     subtitle: "List of internal and external subcontractors."
-    href: "/govern-science/compliance/subcontractors"
+    href: "/govern-science/compliance/subcontractors/"
     icon: "mdi-account-hard-hat"
   - title: "FAQ"
     subtitle: "Frequently asked questions."
