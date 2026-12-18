@@ -22,7 +22,7 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 :::
 
 
-**User endpoint devices**
+## User endpoint devices
 
 Information stored on, processed by or accessible via user endpoint devices shall be protected.
 
@@ -32,7 +32,7 @@ Information stored on, processed by or accessible via user endpoint devices shal
 - **Status:** Fully implemented
 - **Comment:** Sub-policy specified in Code of practice for information security and privacy. Protected logon and screen savers. Disk encryption are to be used.
 
-**Privileged access rights**
+## Privileged access rights
 
 The allocation and use of privileged access rights shall be restricted and managed.
 
@@ -42,7 +42,7 @@ The allocation and use of privileged access rights shall be restricted and manag
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy.
 
-**Information access restriction**
+## Information access restriction
 
 Access to information and other associated assets shall be restricted in accordance with the established topic-specific policy on access control.
 
@@ -52,7 +52,7 @@ Access to information and other associated assets shall be restricted in accorda
 - **Status:** Fully implemented
 - **Comment:** Internal access based on need-to-know and need-to-do.
 
-**Access to source code**
+## Access to source code
 
 Read and write access to source code, development tools and software libraries shall be appropriately managed.
 
@@ -62,7 +62,7 @@ Read and write access to source code, development tools and software libraries s
 - **Status:** Fully implemented
 - **Comment:** Kept in restricted repository Digitally signed source code for infrastructure software.
 
-**Secure authentication**
+## Secure authentication
 
 Secure authentication technologies and procedures shall be implemented based on information access restrictions and the topic-specific policy on access control.
 
@@ -72,7 +72,7 @@ Secure authentication technologies and procedures shall be implemented based on 
 - **Status:** Fully implemented
 - **Comment:** Linux-based log on with brute force control, logging of all attempts, session timer on virtual private network-level.
 
-**Capacity management**
+## Capacity management
 
 The use of resources shall be monitored and adjusted in line with current and expected capacity requirements.
 
@@ -82,7 +82,7 @@ The use of resources shall be monitored and adjusted in line with current and ex
 - **Status:** Fully implemented
 - **Comment:** Capacity is monitored with regular reviews. Long-term future projections in management meeting report.
 
-**Protection against malware**
+## Protection against malware
 
 Protection against malware shall be implemented and supported by appropriate user awareness.
 
@@ -92,7 +92,7 @@ Protection against malware shall be implemented and supported by appropriate use
 - **Status:** Fully implemented
 - **Comment:** We run a strict Linux environments. Focus is on network and operation system hardening rather than malware protection. Business continuity cover cryptoware restore situations.
 
-**Management of technical vulnerabilities**
+## Management of technical vulnerabilities
 
 Information about technical vulnerabilities of information systems in use shall be obtained, the organization’s exposure to such vulnerabilities shall be evaluated and appropriate measures shall be taken.
 
@@ -102,7 +102,7 @@ Information about technical vulnerabilities of information systems in use shall 
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Information from NTNU security. Defined in Code of practice for information security and privacy and audit plan. Internal audits effectuated at regular intervals.
 
-**Configuration management**
+## Configuration management
 
 Configurations, including security configurations, of hardware, software, services and networks shall be established, documented, implemented, monitored and reviewed.
 
@@ -112,7 +112,7 @@ Configurations, including security configurations, of hardware, software, servic
 - **Status:** Fully implemented
 - **Comment:** System configuration is documented in code and issue repositories.
 
-**Information deletion**
+## Information deletion
 
 Information stored in information systems, devices or in any other storage media shall be deleted when no longer required.
 
@@ -122,7 +122,7 @@ Information stored in information systems, devices or in any other storage media
 - **Status:** Fully implemented
 - **Comment:** Documented deletion procedures are in place for cloud customer data and internal system data.
 
-**Data masking**
+## Data masking
 
 Data masking shall be used in accordance with the organization’s topic-specific policy on access control and other related topic-specific policies, and business requirements, taking applicable legislation into consideration.
 
@@ -132,7 +132,7 @@ Data masking shall be used in accordance with the organization’s topic-specifi
 - **Status:** Fully implemented
 - **Comment:** Data masking is described in Code of practice for information security and privacy.
 
-**Data leakage prevention**
+## Data leakage prevention
 
 Data leakage prevention measures shall be applied to systems, networks and any other devices that process, store or transmit sensitive information.
 
@@ -142,7 +142,7 @@ Data leakage prevention measures shall be applied to systems, networks and any o
 - **Status:** Fully implemented
 - **Comment:** Data leakage prevention is described in Code of practice for information security and privacy.
 
-**Information backup**
+## Information backup
 
 Backup copies of information, software and systems shall be maintained and regularly tested in accordance with the agreed topic-specific policy on backup.
 
@@ -152,7 +152,7 @@ Backup copies of information, software and systems shall be maintained and regul
 - **Status:** Fully implemented
 - **Comment:** Some constraints due to one geolocation with manually offsite tapes only for selected objects.
 
-**Redundancy of information processing facilities**
+## Redundancy of information processing facilities
 
 Information processing facilities shall be implemented with redundancy sufficient to meet availability requirements.
 
@@ -162,7 +162,7 @@ Information processing facilities shall be implemented with redundancy sufficien
 - **Status:** Fully implemented
 - **Comment:** Availability specified in Services center agreement. Redundancy and high-availability is addressed in risk assessments and business impact analysis. Data centers are operated with dependencies. Non-redundant virtual private networks and firewalls.
 
-**Logging**
+## Logging
 
 Logs that record activities, exceptions, faults and other relevant events shall be produced, stored, protected and analyzed.
 
@@ -172,7 +172,7 @@ Logs that record activities, exceptions, faults and other relevant events shall 
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy. Centralized logging in place for SaaS and PaaS environments. Integrity, capacity, rationalization and structured deletion of logs are described in Code of practice.
 
-**Monitoring activities**
+## Monitoring activities
 
 Networks, systems and applications shall be monitored for anomalous behavior and appropriate actions taken to evaluate potential information security and privacy incidents.
 
@@ -182,7 +182,7 @@ Networks, systems and applications shall be monitored for anomalous behavior and
 - **Status:** Fully implemented
 - **Comment:** A portfolio of measures are implemented. These are to be described in Code of practice for information security and privacy.
 
-**Clock synchronization**
+## Clock synchronization
 
 The clocks of information processing systems used by the organization shall be synchronized to approved time sources.
 
@@ -192,7 +192,7 @@ The clocks of information processing systems used by the organization shall be s
 - **Status:** Fully implemented
 - **Comment:** Clocks are synchronized to allow for log aggregation. Described in Code of practice for information security and privacy.
 
-**Use of privileged utility programs**
+## Use of privileged utility programs
 
 The use of utility programs that can be capable of overriding system and application controls shall be restricted and tightly controlled.
 
@@ -202,7 +202,7 @@ The use of utility programs that can be capable of overriding system and applica
 - **Status:** Fully implemented
 - **Comment:** Limitation on use, segregation from application software, defined authorization levels.
 
-**Installation of software on operational systems**
+## Installation of software on operational systems
 
 Procedures and measures shall be implemented to securely manage software installation on operational systems.
 
@@ -212,7 +212,7 @@ Procedures and measures shall be implemented to securely manage software install
 - **Status:** Fully implemented
 - **Comment:** Controlled installation on attack surfaces and backbone. Lab users are allowed to install their own software inside their Lab. This ability can be restricted. Controlled for attack surfaces and backbone. Lab users controls software in their own Lab.
 
-**Network security**
+## Network security
 
 Networks and network devices shall be secured, managed and controlled to protect information in systems and applications.
 
@@ -222,7 +222,7 @@ Networks and network devices shall be secured, managed and controlled to protect
 - **Status:** Fully implemented
 - **Comment:** Implemented controls described in Code of practice for information security and privacy.
 
-**Security of network services**
+## Security of network services
 
 Security mechanisms, service levels and service requirements of network services shall be identified, implemented and monitored.
 
@@ -232,7 +232,7 @@ Security mechanisms, service levels and service requirements of network services
 - **Status:** Fully implemented
 - **Comment:** Implemented controls described in Code of practice for information security and privacy. NTNU IT as public Internet Service Provider.
 
-**Segregation of networks**
+## Segregation of networks
 
 Groups of information services, users and information systems shall be segregated in the organization’s networks.
 
@@ -242,7 +242,7 @@ Groups of information services, users and information systems shall be segregate
 - **Status:** Fully implemented
 - **Comment:** Logical and hardware segregation on system level, logical for Labs. Implemented controls described in Code of practice for information security and privacy.
 
-**Web filtering**
+## Web filtering
 
 Access to external websites shall be managed to reduce exposure to malicious content.
 
@@ -252,7 +252,7 @@ Access to external websites shall be managed to reduce exposure to malicious con
 - **Status:** Fully implemented
 - **Comment:** Controls are described in Code of practice for information security and privacy.
 
-**Use of cryptography**
+## Use of cryptography
 
 Rules for the effective use of cryptography, including cryptographic key management, shall be defined and implemented.
 
@@ -262,7 +262,7 @@ Rules for the effective use of cryptography, including cryptographic key managem
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy. Defined in Code of practice for information security and privacy.
 
-**Secure development life cycle**
+## Secure development life cycle
 
 Rules for the secure development of software and systems shall be established and applied.
 
@@ -272,7 +272,7 @@ Rules for the secure development of software and systems shall be established an
 - **Status:** Fully implemented
 - **Comment:** Sub-policy documented in Code of practice for information security and privacy.
 
-**Application security requirements**
+## Application security requirements
 
 Information security requirements shall be identified, specified and approved when developing or acquiring applications.
 
@@ -282,7 +282,7 @@ Information security requirements shall be identified, specified and approved wh
 - **Status:** Fully implemented
 - **Comment:** Implementation described in Code of practice for information security and privacy.
 
-**Secure system architecture and engineering principles**
+## Secure system architecture and engineering principles
 
 Principles for engineering secure systems shall be established, documented, maintained and applied to any information system development activities.
 
@@ -292,7 +292,7 @@ Principles for engineering secure systems shall be established, documented, main
 - **Status:** Fully implemented
 - **Comment:** Implementation documented in Code of practice for information security and privacy.
 
-**Secure coding**
+## Secure coding
 
 Secure coding principles shall be applied to software development.
 
@@ -302,7 +302,7 @@ Secure coding principles shall be applied to software development.
 - **Status:** Fully implemented
 - **Comment:** Secure coding principles are described in Code of practice for information security and privacy.
 
-**Security testing in development and acceptance**
+## Security testing in development and acceptance
 
 Security testing processes shall be defined and implemented in the development life cycle.
 
@@ -312,7 +312,7 @@ Security testing processes shall be defined and implemented in the development l
 - **Status:** Fully implemented
 - **Comment:** Implementation documented in Code of practice for information security and privacy.
 
-**Outsourced development**
+## Outsourced development
 
 The organization shall direct, monitor and review the activities related to outsourced system development.
 
@@ -322,7 +322,7 @@ The organization shall direct, monitor and review the activities related to outs
 - **Status:** Fully implemented
 - **Comment:** Outsourced development are limited. Documented in Code of practice for information security and privacy.
 
-**Separation of development, test and production environments**
+## Separation of development, test and production environments
 
 Development, testing and production environments shall be separated and secured.
 
@@ -332,7 +332,7 @@ Development, testing and production environments shall be separated and secured.
 - **Status:** Fully implemented
 - **Comment:** Segregation of development, test and operational environments. Dedicated development and test environments. Implementation documented in Code of practice for information security and privacy.
 
-**Change management**
+## Change management
 
 Changes to information processing facilities and information systems shall be subject to change management procedures.
 
@@ -342,7 +342,7 @@ Changes to information processing facilities and information systems shall be su
 - **Status:** Fully implemented
 - **Comment:** Template in issue tracker, authorization procedure in Code of practice for information security and privacy. Change procedure documented in Code of practice for information security and privacy. Implementation documented in Code of practice for information security and privacy.
 
-**Test information**
+## Test information
 
 Test information shall be appropriately selected, protected and managed.
 
@@ -352,7 +352,7 @@ Test information shall be appropriately selected, protected and managed.
 - **Status:** Fully implemented
 - **Comment:** Test data are handled in dedicated environments. Implementation documented in Code of practice for information security and privacy.
 
-**Protection of information systems during audit testing**
+## Protection of information systems during audit testing
 
 Audit tests and other assurance activities involving assessment of operational systems shall be planned and agreed between the tester and appropriate management.
 

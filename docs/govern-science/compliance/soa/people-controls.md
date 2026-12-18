@@ -22,7 +22,7 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 :::
 
 
-**Screening**
+## Screening
 
 Background verification checks on all candidates to become personnel shall be carried out prior to joining the organization and on an ongoing basis taking into consideration applicable laws, regulations and ethics and be proportional to the business requirements, the classification of the information to be accessed and the perceived risks.
 
@@ -32,7 +32,7 @@ Background verification checks on all candidates to become personnel shall be ca
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy. Applied within the limits of current laws: we are unable to request criminal and financial background checks.
 
-**Terms and conditions of employment**
+## Terms and conditions of employment
 
 The employment contractual agreements shall state the personnel's and the organizations responsibilities for information security and privacy.
 
@@ -42,7 +42,7 @@ The employment contractual agreements shall state the personnel's and the organi
 - **Status:** Fully implemented
 - **Comment:** Responsibilities for sensitive information included in confidentiality agreements.
 
-**Information security awareness, education and training**
+## Information security awareness, education and training
 
 Personnel of the organization and relevant interested parties shall receive appropriate information security and privacy awareness, education and training and regular updates of the organization's information security and privacy policy, topic-specific policies and procedures, as relevant for their job function.
 
@@ -52,7 +52,7 @@ Personnel of the organization and relevant interested parties shall receive appr
 - **Status:** Fully implemented
 - **Comment:** Internal and external program established and described in Code of practice for information security and privacy. This include ethical certification for cloud users.
 
-**Disciplinary process**
+## Disciplinary process
 
 A disciplinary process shall be formalized and communicated to take actions against personnel and other relevant interested parties who have committed an information security and privacy policy violation.
 
@@ -62,7 +62,7 @@ A disciplinary process shall be formalized and communicated to take actions agai
 - **Status:** Fully implemented
 - **Comment:** Norwegian law and NTNU’s general employment conditions apply (as for all the things we do). Violation of the terms and conditions of employment are subject to disciplinary action.
 
-**Responsibilities after termination or change of employment**
+## Responsibilities after termination or change of employment
 
 Information security responsibilities and duties that remain valid after termination or change of employment shall be defined, enforced and communicated to relevant personnel and other interested parties.
 
@@ -72,7 +72,7 @@ Information security responsibilities and duties that remain valid after termina
 - **Status:** Fully implemented
 - **Comment:** Responsibilities defined in our off boarding procedures for employees. This include reminder of post employment confidentiality responsibilities.
 
-**Confidentiality or non-disclosure agreements**
+## Confidentiality or non-disclosure agreements
 
 Confidentiality or non-disclosure agreements reflecting the organization’s needs for the protection of information shall be identified, documented, regularly reviewed and signed by personnel and other relevant interested parties.
 
@@ -82,7 +82,7 @@ Confidentiality or non-disclosure agreements reflecting the organization’s nee
 - **Status:** Fully implemented
 - **Comment:** Regulated in confidentiality agreements for employees, visitors and contractors.
 
-**Remote working**
+## Remote working
 
 Security measures shall be implemented when personnel are working remotely to protect information accessed, processed or stored outside the organization's premises.
 
@@ -92,7 +92,7 @@ Security measures shall be implemented when personnel are working remotely to pr
 - **Status:** Fully implemented
 - **Comment:** Sub-policy specified in Code of practice for information security and privacy.
 
-**Information security event reporting**
+## Information security event reporting
 
 The organization shall provide a mechanism for personnel to report observed or suspected information security and privacy events through appropriate channels in a timely manner.
 

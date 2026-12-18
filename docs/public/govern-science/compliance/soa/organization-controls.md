@@ -21,7 +21,7 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 :::
 
 
-**Policies for information security and privacy.**
+## Policies for information security and privacy.
 
 Information security policy and topic-specific policies shall be defined, approved by management, published, communicated to and acknowledged by relevant personnel and relevant interested parties, and reviewed at planned intervals and if significant changes occur
 
@@ -31,7 +31,7 @@ Information security policy and topic-specific policies shall be defined, approv
 - **Status:** Fully implemented
 - **Comment:** Policies are regularly reviewed for ISO/IEC 27001 and ISO/IEC 27701. Publicly available on web for comments and suggestions.
 
-**Information security roles and responsibilities**
+## Information security roles and responsibilities
 
 Information security roles and responsibilities shall be defined and allocated according to the organization needs.
 
@@ -41,7 +41,7 @@ Information security roles and responsibilities shall be defined and allocated a
 - **Status:** Fully implemented
 - **Comment:** Roles are defined in Code of practice for information security and privacy policy. Asset ownerships defined.
 
-**Segregation of duties**
+## Segregation of duties
 
 Conflicting duties and conflicting areas of responsibility shall be segregated.
 
@@ -51,7 +51,7 @@ Conflicting duties and conflicting areas of responsibility shall be segregated.
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy. Please note that our principles are applied to the extent possible given our small organizational size.
 
-**Management responsibilities.**
+## Management responsibilities.
 
 Management shall require all personnel to apply information security and privacy in accordance with the established information security and privacy policy, topic-specific Policies and procedures of the organization.
 
@@ -61,7 +61,7 @@ Management shall require all personnel to apply information security and privacy
 - **Status:** Fully implemented
 - **Comment:** Management responsibilities are outlined in Code of practice for information security and privacy.
 
-**Contact with authorities**
+## Contact with authorities
 
 The organization shall establish and maintain contact with relevant authorities.
 
@@ -71,7 +71,7 @@ The organization shall establish and maintain contact with relevant authorities.
 - **Status:** Fully implemented
 - **Comment:** Contact with authorities via the NTNU Data protection officer for privacy and NTNU SOC for security. CISO as local point of contact.
 
-**Contact with special interest groups.**
+## Contact with special interest groups.
 
 the organization shall establish and maintain contact with special interest groups or other specialist security forums and professional associations.
 
@@ -81,7 +81,7 @@ the organization shall establish and maintain contact with special interest grou
 - **Status:** Fully implemented
 - **Comment:** NTNU SOC for information security sharing and NTNU Data protection officer for privacy sharing. National and international Secure Processing Environments contacts.
 
-**Threat intelligence**
+## Threat intelligence
 
 Information relating to information security and privacy threats shall be collected and analyzed to produce threat intelligence.
 
@@ -91,7 +91,7 @@ Information relating to information security and privacy threats shall be collec
 - **Status:** Fully implemented
 - **Comment:** Threats are monitored, including updates from NTNU SOC.
 
-**Information security in project management**
+## Information security in project management
 
 Information security shall be integrated into project management.
 
@@ -101,7 +101,7 @@ Information security shall be integrated into project management.
 - **Status:** Fully implemented
 - **Comment:** Risk assessment, evaluation and acceptance is an integrated part of project management. Implementation described in Code of practice for information security and privacy.
 
-**Inventory of information and other associated assets**
+## Inventory of information and other associated assets
 
 An inventory of information and other associated assets, including owners, shall be developed and maintained.
 
@@ -111,7 +111,7 @@ An inventory of information and other associated assets, including owners, shall
 - **Status:** Fully implemented
 - **Comment:** Asset inventory identified and updated. Practice stated in Code of practice for information security and privacy. Asset inventory include ownership.
 
-**Acceptable use of information and other associated assets**
+## Acceptable use of information and other associated assets
 
 Rules for the acceptable use and procedures for handling information and other associated assets shall be identified, documented and implemented.
 
@@ -121,7 +121,7 @@ Rules for the acceptable use and procedures for handling information and other a
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy, also in asset list. Defined in Code of practice for information security and privacy. Data transfer is described in separate procedure.
 
-**Return of assets**
+## Return of assets
 
 Personnel and other interested parties as appropriate shall return all the organization’s assets in their possession upon change or termination of their employment, contract or agreement.
 
@@ -131,7 +131,7 @@ Personnel and other interested parties as appropriate shall return all the organ
 - **Status:** Fully implemented
 - **Comment:** Described in the off boarding employees procedure.
 
-**Classification of information**
+## Classification of information
 
 Information shall be classified according to the information security and privacy needs of the organization based on confidentiality, integrity, availability and relevant interested party requirements.
 
@@ -141,7 +141,7 @@ Information shall be classified according to the information security and privac
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy.
 
-**Labeling of information**
+## Labeling of information
 
 An appropriate set of procedures for information labeling shall be developed and implemented in accordance with the information classification scheme adopted by the organization.
 
@@ -151,7 +151,7 @@ An appropriate set of procedures for information labeling shall be developed and
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy, also labeled in the asset list. Assets are not physically labeled.
 
-**Information transfer**
+## Information transfer
 
 Information transfer rules, procedures, or agreements shall be in place for all types of transfer facilities within the organization and between the organization and other parties.
 
@@ -161,7 +161,7 @@ Information transfer rules, procedures, or agreements shall be in place for all 
 - **Status:** Fully implemented
 - **Comment:** Procedure in place for encrypted transfers. Regular transfers are regulated in the DPA and sub-process agreements. Transport services are described in Services center agreements. Controls described in Code of practice for information security and privacy.
 
-**Access control**
+## Access control
 
 Rules to control physical and logical access to information and other associated assets shall be established and implemented based on business and information security and privacy requirements.
 
@@ -171,7 +171,7 @@ Rules to control physical and logical access to information and other associated
 - **Status:** Fully implemented
 - **Comment:** Included in our main policies document. Defined in Code of practice for information security and privacy. IP access-list, virtual private network with keys and one-time passwords or hardware tokens.
 
-**Identity management**
+## Identity management
 
 The full life cycle of identities shall be managed.
 
@@ -181,7 +181,7 @@ The full life cycle of identities shall be managed.
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy. Procedures for onboarding and off-boarding employees and Lab users.
 
-**Authentication information**
+## Authentication information
 
 Allocation and management of authentication information shall be controlled by a management process, including advising personnel on the appropriate handling of authentication information.
 
@@ -191,7 +191,7 @@ Allocation and management of authentication information shall be controlled by a
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy for permanent secure, temporary secrets and default secret changes. Defined in our confidentiality agreement.
 
-**Access rights**
+## Access rights
 
 Access rights to information and other associated assets shall be provisioned, reviewed, modified and removed in accordance with the organization’s topic-specific policy on and rules for access control.
 
@@ -201,7 +201,7 @@ Access rights to information and other associated assets shall be provisioned, r
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Code documented in repositories. Defined in Code of practice for information security and privacy. Assessed quarterly for privileged users, and biannually for Lab users. Defined in Code of practice for information security and privacy Inactive accounts are disabled after approximately 180 days.
 
-**Information security in supplier relationships**
+## Information security in supplier relationships
 
 Processes and procedures shall be defined and implemented to manage the information security and privacy risks associated with the use of supplier’s products or services.
 
@@ -211,7 +211,7 @@ Processes and procedures shall be defined and implemented to manage the informat
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Regulated in agreements with suppliers.
 
-**Addressing information security and privacy within supplier agreements**
+## Addressing information security and privacy within supplier agreements
 
 Relevant information security and privacy requirements shall be established and agreed with each supplier based on the type of supplier relationship.
 
@@ -221,7 +221,7 @@ Relevant information security and privacy requirements shall be established and 
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Regulated in agreements with suppliers.
 
-**Managing information security and privacy in the ICT supply chain**
+## Managing information security and privacy in the ICT supply chain
 
 Processes and procedures shall be defined and implemented to manage the information security and privacy risks associated with the ICT products and services supply chain.
 
@@ -231,7 +231,7 @@ Processes and procedures shall be defined and implemented to manage the informat
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Regulated in agreements with suppliers.
 
-**Monitoring, review and change management of supplier services**
+## Monitoring, review and change management of supplier services
 
 The organization shall regularly monitor, review, evaluate and manage change in supplier information security and privacy practices and service delivery.
 
@@ -241,7 +241,7 @@ The organization shall regularly monitor, review, evaluate and manage change in 
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy. Regulated in agreements with suppliers.
 
-**Information security for use of cloud services**
+## Information security for use of cloud services
 
 Processes for acquisition, use, management and exit from cloud services shall be established in accordance with the organization’s information security and privacy requirements.
 
@@ -251,7 +251,7 @@ Processes for acquisition, use, management and exit from cloud services shall be
 - **Status:** Fully implemented
 - **Comment:** Processes established for life-cycle management of cloud data.
 
-**Information security incident management planning and preparation**
+## Information security incident management planning and preparation
 
 The organization shall plan and prepare for managing information security and privacy incidents by defining, establishing and communicating information security and privacy incident management processes, roles and responsibilities.
 
@@ -261,7 +261,7 @@ The organization shall plan and prepare for managing information security and pr
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan and adverse event procedure.
 
-**Assessment and decision on information security and privacy events**
+## Assessment and decision on information security and privacy events
 
 The organization shall assess information security and privacy events and decide if they are to be categorized as information security and privacy incidents.
 
@@ -271,7 +271,7 @@ The organization shall assess information security and privacy events and decide
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan and adverse event procedure.
 
-**Response to information security and privacy incidents**
+## Response to information security and privacy incidents
 
 Information security incidents shall be responded to in accordance with the documented procedures.
 
@@ -281,7 +281,7 @@ Information security incidents shall be responded to in accordance with the docu
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan (emergencies) and adverse event procedure (non-emergencies).
 
-**Learning from information security and privacy incidents**
+## Learning from information security and privacy incidents
 
 Knowledge gained from information security and privacy incidents shall be used to strengthen and improve the information security and privacy controls.
 
@@ -291,7 +291,7 @@ Knowledge gained from information security and privacy incidents shall be used t
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan and adverse event procedure.
 
-**Collection of evidence**
+## Collection of evidence
 
 The organization shall establish and implement procedures for the identification, collection, acquisition and preservation of evidence related to information security and privacy events.
 
@@ -301,7 +301,7 @@ The organization shall establish and implement procedures for the identification
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy breach response plan and adverse event procedure. Expertise from NTNU Security. Regulated in agreement.
 
-**Information security during disruption**
+## Information security during disruption
 
 The organization shall plan how to maintain information security and privacy at an appropriate level during disruption.
 
@@ -311,7 +311,7 @@ The organization shall plan how to maintain information security and privacy at 
 - **Status:** Fully implemented
 - **Comment:** Covered in business impact analysis and business continuity plan. Described in Code of practice for information security and privacy. Described in Code of practice for information security and privacy and business continuity plan. Structured identification and training on reliability measures are described.
 
-**ICT readiness for business continuity**
+## ICT readiness for business continuity
 
 ICT readiness shall be planned, implemented, maintained and tested based on business continuity objectives and ICT continuity requirements.
 
@@ -321,7 +321,7 @@ ICT readiness shall be planned, implemented, maintained and tested based on busi
 - **Status:** Fully implemented
 - **Comment:** Business impact analysis is part of the yearly risk assessment.
 
-**Legal, statutory, regulatory and contractual requirements**
+## Legal, statutory, regulatory and contractual requirements
 
 Legal, statutory, regulatory and contractual requirements relevant to information security and privacy and the organization’s approach to meet these requirements shall be identified, documented and kept up to date.
 
@@ -331,7 +331,7 @@ Legal, statutory, regulatory and contractual requirements relevant to informatio
 - **Status:** Fully implemented
 - **Comment:** Described in scoping documents and Code of practice for information security and privacy. Compliant cryptographic controls described in Code of practice for information security and privacy.
 
-**Intellectual property rights**
+## Intellectual property rights
 
 The organization shall implement appropriate procedures to protect intellectual property rights.
 
@@ -341,7 +341,7 @@ The organization shall implement appropriate procedures to protect intellectual 
 - **Status:** Fully implemented
 - **Comment:** Open licenses for software we write. Preference for open-source software for the programs we use. Describe in Code of practice for information security and privacy for proprietary code.
 
-**Protection of records**
+## Protection of records
 
 Records shall be protected from loss, destruction, falsification, unauthorized access and unauthorized release.
 
@@ -351,7 +351,7 @@ Records shall be protected from loss, destruction, falsification, unauthorized a
 - **Status:** Fully implemented
 - **Comment:** Protection and retention described in Code of practice for information security and privacy. 5Y retention for government documents and system configurations.
 
-**Privacy and protection of PII**
+## Privacy and protection of PII
 
 The organization shall identify and meet the requirements regarding the preservation of privacy and protection of PII according to applicable laws and regulations and contractual requirements.
 
@@ -361,7 +361,7 @@ The organization shall identify and meet the requirements regarding the preserva
 - **Status:** Fully implemented
 - **Comment:** This is our core mission. All controls have this in mind. Described in Code of practice for information security and privacy.
 
-**Independent review of information security and privacy**
+## Independent review of information security and privacy
 
 The organization's approach to managing information security and privacy and its implementation including people, processes and technologies shall be reviewed independently at planned intervals, or when significant changes occur.
 
@@ -371,7 +371,7 @@ The organization's approach to managing information security and privacy and its
 - **Status:** Fully implemented
 - **Comment:** A structured review program is in operation. Reviews are carried out by individuals independent of area under review.
 
-**Compliance with policies, rules and standards for information security and privacy**
+## Compliance with policies, rules and standards for information security and privacy
 
 Compliance with the organization’s information security and privacy policy, topic-specific policies, rules and standards shall be regularly reviewed.
 
@@ -381,7 +381,7 @@ Compliance with the organization’s information security and privacy policy, to
 - **Status:** Fully implemented
 - **Comment:** Managers review services and products under their control. Non-compliance and unexpected events are self-reported and followed up as 'Adverse events'.
 
-**Documented operating procedures**
+## Documented operating procedures
 
 Operating procedures for information processing facilities shall be documented and made available to personnel who need them.
 

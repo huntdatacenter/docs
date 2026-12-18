@@ -32,7 +32,7 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 
 *PIMS.A.7.2, PIMS.C.1.2. Objective: To determine and document that processing is lawful, with legal basis as per applicable jurisdiction, and with clearly defined and legitimate purposes.*
 
-**Identify and document purpose**
+## Identify and document purpose
 
 The organization shall identify and document the specific purposes for which the PII will be processed
 
@@ -42,7 +42,7 @@ The organization shall identify and document the specific purposes for which the
 - **Status:** Fully implemented
 - **Comment:** Individual PII categories are described in Code of practice for privacy and PII categories overview.
 
-**Identify lawful basis**
+## Identify lawful basis
 
 The organization shall determine, document and comply with the relevant lawful basis for the processing of PII for the identified purposes
 
@@ -52,7 +52,7 @@ The organization shall determine, document and comply with the relevant lawful b
 - **Status:** Fully implemented
 - **Comment:** Described in Scoping document and Code of practice for privacy.
 
-**Determine when and how consent is to be obtained**
+## Determine when and how consent is to be obtained
 
 The organization shall determine and document a process by which it can demonstrate if, when and how consent for the processing of PII was obtained from PII principals.
 
@@ -62,7 +62,7 @@ The organization shall determine and document a process by which it can demonstr
 - **Status:** Fully implemented
 - **Comment:** Consent for cloud service customers communication data. Data controllers are responsible for consent from research participants data uploaded to labs.
 
-**Obtain and record consent**
+## Obtain and record consent
 
 The organization shall obtain and record consent from PII principals according to documented processes.
 
@@ -72,7 +72,7 @@ The organization shall obtain and record consent from PII principals according t
 - **Status:** Fully implemented
 - **Comment:** Consent for cloud service customer data. Data controllers are responsible for consent from research participants data uploaded to labs.
 
-**Privacy impact assessment**
+## Privacy impact assessment
 
 The organization shall assess the need for, and implement where appropriate, a privacy impact assessment whenever new processing of PII or changes to existing processing of PII is planned.
 
@@ -82,7 +82,7 @@ The organization shall assess the need for, and implement where appropriate, a p
 - **Status:** Fully implemented
 - **Comment:** Data privacy impact assessment (DPIA) available on request.
 
-**Contracts with PII processors**
+## Contracts with PII processors
 
 The organization shall have a written contract with any PII processor that it uses, and shall ensure that their contracts with PII Processors address the implementation of the appropriate controls in Annex B
 
@@ -92,7 +92,7 @@ The organization shall have a written contract with any PII processor that it us
 - **Status:** Fully implemented
 - **Comment:** A list of subcontracts are available in our web documentation.
 
-**Joint PII controller**
+## Joint PII controller
 
 The organization shall determine respective roles and responsibilities for the processing of PII (including PII protection and security requirements) with any joint PII controller)
 
@@ -102,7 +102,7 @@ The organization shall determine respective roles and responsibilities for the p
 - **Status:** Fully implemented
 - **Comment:** Shared responsibilities are documented in data processor agreements.
 
-**Records related to processing PII**
+## Records related to processing PII
 
 The organization shall determine and securely maintain the necessary records in support of its obligations for the processing of PII.
 
@@ -117,7 +117,7 @@ The organization shall determine and securely maintain the necessary records in 
 
 *PIMS.A.7.3, PIMS.C.1.3. Objective: To ensure that PII principals are provided with appropriate information about the processing of their PII and to meet any other applicable obligations to PII principals related to the processing of their PII*
 
-**Determining and fulfilling obligations to PII principals**
+## Determining and fulfilling obligations to PII principals
 
 The organization shall determine and document their legal, regulatory and business obligations to PII principals related to the processing of their PII and provide the means to meet these obligations.
 
@@ -127,7 +127,7 @@ The organization shall determine and document their legal, regulatory and busine
 - **Status:** Fully implemented
 - **Comment:** Described in Data processor and Services agreement templates.
 
-**Determining information for PII principals**
+## Determining information for PII principals
 
 The organization shall determine and document the information to be provided to PII principals regarding the processing of their PII and the timing of such a provision.
 
@@ -137,7 +137,7 @@ The organization shall determine and document the information to be provided to 
 - **Status:** Fully implemented
 - **Comment:** Privacy statement available on web pages.
 
-**Providing information to PII principals**
+## Providing information to PII principals
 
 The organization shall provide PII principals with clear and easily accessible information identifying the PII controller and describing the processing of their PII.
 
@@ -147,7 +147,7 @@ The organization shall provide PII principals with clear and easily accessible i
 - **Status:** Fully implemented
 - **Comment:** Privacy statement available on web pages.
 
-**Providing mechanism to modify or with draw consent**
+## Providing mechanism to modify or with draw consent
 
 The organization shall provide a mechanism for PII principals to modify or withdraw their consent
 
@@ -157,7 +157,7 @@ The organization shall provide a mechanism for PII principals to modify or withd
 - **Status:** Fully implemented
 - **Comment:** Consent withdrawal form is available via service desk.
 
-**Providing mechanism to object to PII processing**
+## Providing mechanism to object to PII processing
 
 The organization shall provide a mechanism for PII principals to object to the processing of their PII.
 
@@ -167,7 +167,7 @@ The organization shall provide a mechanism for PII principals to object to the p
 - **Status:** Fully implemented
 - **Comment:** Privacy statement available on web pages with information on process. Handling via service desk or mail.
 
-**Access, correction and/or erasure**
+## Access, correction and/or erasure
 
 The organization shall implement policies, procedures and/or mechanisms to meet their obligations to PII principals to access, Correct and/or erase their PII.
 
@@ -177,7 +177,7 @@ The organization shall implement policies, procedures and/or mechanisms to meet 
 - **Status:** Fully implemented
 - **Comment:** Privacy statement available on web pages with information on process. Handling via service desk or mail.
 
-**PII controllers obligations to inform third parties**
+## PII controllers obligations to inform third parties
 
 The organization shall inform third parties with whom PII has been shared of any modification, withdrawal or objections pertaining to the shared PII, and implement appropriate policies, procedures and/or mechanisms to do so.
 
@@ -187,7 +187,7 @@ The organization shall inform third parties with whom PII has been shared of any
 - **Status:** Fully implemented
 - **Comment:** Controlled in data processor agreements with suppliers.
 
-**Providing copy of PII processed**
+## Providing copy of PII processed
 
 The organization shall be able to provide a copy of PII that is processed when requested by the PII principal
 
@@ -197,7 +197,7 @@ The organization shall be able to provide a copy of PII that is processed when r
 - **Status:** Fully implemented
 - **Comment:** Process is defined in DPA with cloud service customers.
 
-**Handling requests**
+## Handling requests
 
 The organization shall define and document policies and procedures for handling and responding to legitimate requests from PII principals
 
@@ -207,7 +207,7 @@ The organization shall define and document policies and procedures for handling 
 - **Status:** Fully implemented
 - **Comment:** Process is defined in DPA with cloud service customers.
 
-**Automated decision making**
+## Automated decision making
 
 The organization shall identify and address obligations, including legal obligations, to the PII principals resulting from decisions made by the organization which are related to the PII principal based solely on automated processing of PII.
 
@@ -222,7 +222,7 @@ The organization shall identify and address obligations, including legal obligat
 
 *PIMS.A.7.4, PIMS.C.1.4. Objective: To ensure that processes and systems are designed such that the collection and processing (including use, disclosure, retention, transmission and disposal) are limited to what is necessary for the identified purpose.*
 
-**Limit collection**
+## Limit collection
 
 The organization shall limit the collection of PII to the minimum that is relevant, proportional and necessary for the identified purposes
 
@@ -232,7 +232,7 @@ The organization shall limit the collection of PII to the minimum that is releva
 - **Status:** Fully implemented
 - **Comment:** Collection is limited to identified purposes defined in the privacy statement.
 
-**Limit processing**
+## Limit processing
 
 The organization shall limit the processing of PII to that which is adequate, relevant and necessary for the identified purposes
 
@@ -242,7 +242,7 @@ The organization shall limit the processing of PII to that which is adequate, re
 - **Status:** Fully implemented
 - **Comment:** Processing is limited to identified and documented purposes.
 
-**Accuracy and quality**
+## Accuracy and quality
 
 The organization shall ensure and document that PII is as accurate, complete and up-to-date as is necessary for the purposes for which it is processed, through the life-cycle of the PII
 
@@ -252,7 +252,7 @@ The organization shall ensure and document that PII is as accurate, complete and
 - **Status:** Fully implemented
 - **Comment:** Collection is limited to identified purposes defined in the privacy statement.
 
-**PII minimization objectives**
+## PII minimization objectives
 
 The organization shall define and document data minimization objectives and what mechanisms (such as de-identification) are used to meet those objectives.
 
@@ -262,7 +262,7 @@ The organization shall define and document data minimization objectives and what
 - **Status:** Fully implemented
 - **Comment:** Data minimization are to be documented in Code of practice for privacy.
 
-**PII de-identification and deletion at the end of processing**
+## PII de-identification and deletion at the end of processing
 
 The organization shall either delete PII or render it in a form which does not permit identification or re-identification of PII principals, as soon as the original PII is no longer necessary for the identified purpose(s).
 
@@ -272,7 +272,7 @@ The organization shall either delete PII or render it in a form which does not p
 - **Status:** Fully implemented
 - **Comment:** PII is deleted after use unless otherwise specifically agreed in writing.
 
-**Temporary files**
+## Temporary files
 
 The organization shall ensure that temporary files created as a result of the processing of PII are disposed of (e.g. erased or destroyed) following documented procedures within a specified, documented period.
 
@@ -282,7 +282,7 @@ The organization shall ensure that temporary files created as a result of the pr
 - **Status:** Fully implemented
 - **Comment:** Temporary PII is stored in dedicated areas and removed at regular intervals.
 
-**Retention**
+## Retention
 
 The organization shall not retain PII for longer than is necessary for the purposes for which the PII is processed.
 
@@ -292,7 +292,7 @@ The organization shall not retain PII for longer than is necessary for the purpo
 - **Status:** Fully implemented
 - **Comment:** Data retention is defined in consent for collection or the privacy statement.
 
-**Disposal**
+## Disposal
 
 The organization shall have documented policies, procedures and/or mechanisms for the disposal of PII.
 
@@ -302,7 +302,7 @@ The organization shall have documented policies, procedures and/or mechanisms fo
 - **Status:** Fully implemented
 - **Comment:** Disposal of data is documented in Code of practice for information security and privacy.
 
-**PII transmission controls**
+## PII transmission controls
 
 The organization shall subject PII transmitted (e.g. sent to another organization) over a data-transmission network to appropriate controls designed to ensure that the data reaches its intended destination.
 
@@ -317,7 +317,7 @@ The organization shall subject PII transmitted (e.g. sent to another organizatio
 
 *PIMS.A.7.5, PIMS.C.1.5. Objective: To determine whether and document when PII is shared, transferred to other jurisdictions or third parties and/or disclosed in accordance with applicable obligations.*
 
-**Identify basis for PII transfer between jurisdictions**
+## Identify basis for PII transfer between jurisdictions
 
 The organization shall identify and document the relevant basis for transfers of PII between jurisdictions.
 
@@ -327,7 +327,7 @@ The organization shall identify and document the relevant basis for transfers of
 - **Status:** Fully implemented
 - **Comment:** Requirement included in DPAs with cloud customers.
 
-**Countries and international organizations to which PII can be transferred.**
+## Countries and international organizations to which PII can be transferred.
 
 The organization shall specify and document the countries and international organizations to which PII can possibly be transferred.
 
@@ -337,7 +337,7 @@ The organization shall specify and document the countries and international orga
 - **Status:** Fully implemented
 - **Comment:** Documented in subcontractor list.
 
-**Records of transfer of PII**
+## Records of transfer of PII
 
 The organization shall record transfers of PII to or from third parties and ensure cooperation with those parties to support future requests related to obligations to the PII principals.
 
@@ -347,7 +347,7 @@ The organization shall record transfers of PII to or from third parties and ensu
 - **Status:** Fully implemented
 - **Comment:** Documented in subcontractor list.
 
-**Records of PII disclosure to third parties**
+## Records of PII disclosure to third parties
 
 The organization shall record disclosure of PII to third parties, including what PII has been disclosed, to whom and at what time.
 

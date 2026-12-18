@@ -33,7 +33,7 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 
 *PIMS.B.8.2, PIMS.C.2.2. Objective: To determine and document that processing is lawful, with legal basis as per applicable jurisdictions, and with clearly defined and legitimate purposes.*
 
-**Customer agreement**
+## Customer agreement
 
 The organization shall ensure, where relevant, that the contract to process PII addresses the organization's role in providing assistance with the customer's obligations.
 
@@ -43,7 +43,7 @@ The organization shall ensure, where relevant, that the contract to process PII 
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-**Organization's purposes**
+## Organization's purposes
 
 The organization shall ensure that PII processed on behalf of a customer are only processed for the purposes expressed in the documented instructions of the customer.
 
@@ -53,7 +53,7 @@ The organization shall ensure that PII processed on behalf of a customer are onl
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-**Marketing and advertising use**
+## Marketing and advertising use
 
 The organization shall not use PII processed under a contract for the purposes of marketing and advertising without establishing that prior consent was obtained from the appropriate PII principal. The organization shall not make providing such consent a condition for receiving the service.
 
@@ -63,7 +63,7 @@ The organization shall not use PII processed under a contract for the purposes o
 - **Status:** Fully implemented
 - **Comment:** Process is defined in privacy statement.
 
-**Infringing instruction**
+## Infringing instruction
 
 The organization shall inform the customer if, in its opinion, a processing instruction infringes applicable legislation and/or regulation.
 
@@ -73,7 +73,7 @@ The organization shall inform the customer if, in its opinion, a processing inst
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-**Customer obligations**
+## Customer obligations
 
 The organization shall provide the customer with the appropriate information such that the customer can demonstrate compliance with their obligations.
 
@@ -83,7 +83,7 @@ The organization shall provide the customer with the appropriate information suc
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-**Records related to processing PII**
+## Records related to processing PII
 
 The organization shall determine and maintain the necessary records in support of demonstrating compliance with its obligations (as specified in the applicable contract) for the processing of PII carried out on behalf of customer.
 
@@ -98,7 +98,7 @@ The organization shall determine and maintain the necessary records in support o
 
 *PIMS.B.8.3, PIMS.C.2.3. Objective: to ensure that PII principals are provided with the appropriate information about the processing of their PII, and to meet any other applicable obligations to PII principals related to the processing of their PII.*
 
-**Obligations to PII principals**
+## Obligations to PII principals
 
 The organization shall provide the customer with the means to comply with its obligations related to PII principals.
 
@@ -113,7 +113,7 @@ The organization shall provide the customer with the means to comply with its ob
 
 *PIMS.B.8.4, PIMS.C.2.4. Objective: To ensure that processes and systems are designed such that the collection and processing of PII (including use, disclosure, retention, transmission and disposal) are limited to what is necessary for the identified purpose.*
 
-**Temporary files**
+## Temporary files
 
 The organization shall ensure that temporary files created as a result of the processing of PII are disposed of (e.g. erased or destroyed) following documented procedures within a specified, documented period.
 
@@ -123,7 +123,7 @@ The organization shall ensure that temporary files created as a result of the pr
 - **Status:** Fully implemented
 - **Comment:** Temporary PII files are controller and deleted on defined intervals.
 
-**Return, transfer or disposal of PII**
+## Return, transfer or disposal of PII
 
 The organization shall provide the ability to return, transfer and/or disposal of PII in a secure manner. It shall also make its policy available to the customer.
 
@@ -133,7 +133,7 @@ The organization shall provide the ability to return, transfer and/or disposal o
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-**PII transmission controls**
+## PII transmission controls
 
 The organization shall subject PII transmitted over a data-transmission network to appropriate controls designed to ensure that the data reaches its intended destination.
 
@@ -148,7 +148,7 @@ The organization shall subject PII transmitted over a data-transmission network 
 
 *PIMS.B.8.5, PIMS.C.2.5. Objective: To determine whether and document when PII is shared, transferred to other jurisdictions or third parties and/or disclosed in accordance with applicable obligations.*
 
-**Basis for PII transfer between jurisdictions**
+## Basis for PII transfer between jurisdictions
 
 The organization shall inform the customer in a timely manner of the basis for PII transfers between jurisdictions and of any intended changes in this regard, so that the customer has the ability to object to such changes or to terminate the contract.
 
@@ -158,7 +158,7 @@ The organization shall inform the customer in a timely manner of the basis for P
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list. 90 days advanced notice on changes.
 
-**Countries and international organization to which PII can be transferred**
+## Countries and international organization to which PII can be transferred
 
 The organization shall specify and document the countries and international organization to which PII can possibly be transferred.
 
@@ -168,7 +168,7 @@ The organization shall specify and document the countries and international orga
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list.
 
-**Records of PII disclosure to third parties**
+## Records of PII disclosure to third parties
 
 The organization shall record disclosures of PII to third parties, including what PII has been disclosed, to whom and when.
 
@@ -178,7 +178,7 @@ The organization shall record disclosures of PII to third parties, including wha
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list.
 
-**Notification of PII disclosure requests**
+## Notification of PII disclosure requests
 
 The organization shall notify the customer of any legally binding requests for disclosure of PII
 
@@ -188,7 +188,7 @@ The organization shall notify the customer of any legally binding requests for d
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement. To the extend possible by law.
 
-**Legally binding PII disclosure**
+## Legally binding PII disclosure
 
 The organization shall reject any requests for PII disclosures that are not legally binding, consult the corresponding customer before making any PII disclosures and accepting any contractually agreed requests for PII disclosures that are authorized by the corresponding customer.
 
@@ -198,7 +198,7 @@ The organization shall reject any requests for PII disclosures that are not lega
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement.
 
-**Disclosure of subcontracts used to process PII**
+## Disclosure of subcontracts used to process PII
 
 The organization shall disclose any use of subcontractors to process PII to the customer before use.
 
@@ -208,7 +208,7 @@ The organization shall disclose any use of subcontractors to process PII to the 
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list.
 
-**Engagement of a subcontractors to process PII**
+## Engagement of a subcontractors to process PII
 
 The organization shall only engage a subcontractors to process PII according to the customer contract
 
@@ -218,7 +218,7 @@ The organization shall only engage a subcontractors to process PII according to 
 - **Status:** Fully implemented
 - **Comment:** Documented in Data processor agreement and Subcontractor list.
 
-**Change of subcontractor to process PII**
+## Change of subcontractor to process PII
 
 The organization shall, in the case of having general written authorization, inform the customer of any intended changes concerning the addition or replacement of subcontractors to process PII, thereby giving the customer the opportunity to object to such changes.
 

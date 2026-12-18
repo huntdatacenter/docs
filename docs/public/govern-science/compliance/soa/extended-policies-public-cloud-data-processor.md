@@ -21,7 +21,7 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 :::
 
 
-**Obligation to co-operate regarding PII principals rights**
+## Obligation to co-operate regarding PII principals rights
 
 The public cloud PII processor should enable the cloud service customer to fulfil their obligations, by providing them with the means to facilitate the exercise of the PII principals' rights to access, correct and erase PII pertaining to them.
 
@@ -31,7 +31,7 @@ The public cloud PII processor should enable the cloud service customer to fulfi
 - **Status:** Fully implemented
 - **Comment:** This is specified and regulated in the DPA
 
-**Public cloud PII processor’s purpose**
+## Public cloud PII processor’s purpose
 
 PII to be processed under a contract should not be processed for any purpose independent of the instructions of the cloud service customer.
 
@@ -41,7 +41,7 @@ PII to be processed under a contract should not be processed for any purpose ind
 - **Status:** Fully implemented
 - **Comment:** The purpose is generally specified and regulated in the DPA with the option to specify individual processing in Lab agreements.
 
-**Public cloud PII processor’s commercial use**
+## Public cloud PII processor’s commercial use
 
 PII processed under a contract should not be used by the public cloud PII processor for the purposes of marketing and advertising without express consent. Such consent should not be a condition of receiving the service.
 
@@ -51,7 +51,7 @@ PII processed under a contract should not be used by the public cloud PII proces
 - **Status:** Fully implemented
 - **Comment:** This is specified and regulated in the DPA. Use of customer metrics and usage data is specified and regulated in the Services center agreements.
 
-**Secure erasure of temporary files**
+## Secure erasure of temporary files
 
 Temporary files and documents should be erased or destroyed within a specified, documented period.
 
@@ -61,7 +61,7 @@ Temporary files and documents should be erased or destroyed within a specified, 
 - **Status:** Fully implemented
 - **Comment:** This is controlled in the DPA. HUNT Cloud compartmentalize Data controller's temporary data objects within private Lab environments.
 
-**PII disclosure notification**
+## PII disclosure notification
 
 It is expected that the contract between the public cloud PII processor and the cloud service customer requires the public cloud PII processor to notify the cloud service customer, according to any procedure and time periods agreed in the contract, of any legally binding request for disclosure of PII by a law enforcement authority, unless such a disclosure is otherwise prohibited.
 
@@ -71,7 +71,7 @@ It is expected that the contract between the public cloud PII processor and the 
 - **Status:** Fully implemented
 - **Comment:** Disclosure and notifications are controlled in the DPA.
 
-**Recording of PII disclosures**
+## Recording of PII disclosures
 
 Disclosure of PII to third parties should be recorded, including what PII has been disclosed, the reason for disclosing the PII, to whom and at what time.
 
@@ -81,7 +81,7 @@ Disclosure of PII to third parties should be recorded, including what PII has be
 - **Status:** Fully implemented
 - **Comment:** This is controlled in the DPA via individual sub-contractor agreements.
 
-**Disclosure of sub-contracted PII processing**
+## Disclosure of sub-contracted PII processing
 
 If public cloud PII processors intend to use sub-contractors to process PII, this should be disclosed to the relevant cloud service customers in advance.
 
@@ -91,7 +91,7 @@ If public cloud PII processors intend to use sub-contractors to process PII, thi
 - **Status:** Fully implemented
 - **Comment:** Location of data objects in individual sub-contractor agreements attached to the DPA, including conditions for new sub-contracts.
 
-**Notification of a data breach involving PII**
+## Notification of a data breach involving PII
 
 The public cloud PII processor should promptly notify the relevant cloud service customer in the event of any unauthorized access to PII or unauthorized access to processing equipment or facilities resulting in loss, disclosure or alteration of PII.
 
@@ -101,7 +101,7 @@ The public cloud PII processor should promptly notify the relevant cloud service
 - **Status:** Fully implemented
 - **Comment:** This is defined in the DPA and internally in our data breach response plan.
 
-**Retention period for administrative security and privacy policies and guidelines**
+## Retention period for administrative security and privacy policies and guidelines
 
 The existing copies of security policies and operating procedures that are updated should be retained for a specified, documented period of replacement.
 
@@ -111,7 +111,7 @@ The existing copies of security policies and operating procedures that are updat
 - **Status:** Fully implemented
 - **Comment:** Described in Code of practice for information security and privacy Retention of minimum six years.
 
-**PII return, transfer and disposal**
+## PII return, transfer and disposal
 
 The public cloud PII processor should have a policy in respect of these activities and should make this policy available to the cloud service customer.
 
@@ -121,7 +121,7 @@ The public cloud PII processor should have a policy in respect of these activiti
 - **Status:** Fully implemented
 - **Comment:** This is controlled in DPA, and defined in Code of practice for information security and privacy and data management procedure.
 
-**Confidentiality or non-disclosure agreements**
+## Confidentiality or non-disclosure agreements
 
 Individuals under the public cloud PII processor’s control with access to PII should be subject to a confidentiality obligation.
 
@@ -131,7 +131,7 @@ Individuals under the public cloud PII processor’s control with access to PII 
 - **Status:** Fully implemented
 - **Comment:** Confidentiality agreement in place, both for employees, visitors and contractors. Controlled in DPA
 
-**Restriction of the creation of hard copy material**
+## Restriction of the creation of hard copy material
 
 The creation of hard copy material displaying PII should be restricted.
 
@@ -141,7 +141,7 @@ The creation of hard copy material displaying PII should be restricted.
 - **Status:** Fully implemented
 - **Comment:** Restrictions for print in place. In-office paper shredding in place.
 
-**Control and logging of data restoration**
+## Control and logging of data restoration
 
 There should be a procedure for, and a log of, data restoration efforts.
 
@@ -151,7 +151,7 @@ There should be a procedure for, and a log of, data restoration efforts.
 - **Status:** Fully implemented
 - **Comment:** Procedures for data restoration in place.
 
-**Protecting data on storage media leaving the premises**
+## Protecting data on storage media leaving the premises
 
 PII on media leaving the organization’s premises should be subject to an authorization procedure and should not be accessible to anyone other than authorized personnel (e.g. by encrypting the data concerned).
 
@@ -161,7 +161,7 @@ PII on media leaving the organization’s premises should be subject to an autho
 - **Status:** Fully implemented
 - **Comment:** Storage media leaving premises, e.g. tape for offsite preservation, follow documented chain of custody.
 
-**Use of unencrypted portable storage media and devices**
+## Use of unencrypted portable storage media and devices
 
 Portable physical media and portable devices that do not permit encryption should not be used except where it is unavoidable, and any use of such portable media and devices should be documented.
 
@@ -171,7 +171,7 @@ Portable physical media and portable devices that do not permit encryption shoul
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy and media disposable procedure.
 
-**Encryption of PII transmitted over public data-transmission networks**
+## Encryption of PII transmitted over public data-transmission networks
 
 PII that is transmitted over public data - transmission networks should be encrypted prior to transmission.
 
@@ -181,7 +181,7 @@ PII that is transmitted over public data - transmission networks should be encry
 - **Status:** Fully implemented
 - **Comment:** Defined in Code of practice for information security and privacy All public transfers are to be encrypted, including traffic between data centers.
 
-**Secure disposal of hard copy materials**
+## Secure disposal of hard copy materials
 
 Where hard copy materials are destroyed, they should be destroyed securely using mechanisms such as cross-cutting, shredding, incinerating, pulping, etc.
 
@@ -191,7 +191,7 @@ Where hard copy materials are destroyed, they should be destroyed securely using
 - **Status:** Fully implemented
 - **Comment:** Disposal of physical PII media follow recommended shredding procedures to ensure safe destruction.
 
-**Unique use of user IDs**
+## Unique use of user IDs
 
 If more than one individual has access to stored PII, then they should each have a distinct user ID for identification, authentication and authorization purposes.
 
@@ -201,7 +201,7 @@ If more than one individual has access to stored PII, then they should each have
 - **Status:** Fully implemented
 - **Comment:** All users holds unique ids for login and activities on home machines. Data processors may initiate unmanaged machines that hold a default user inside their private Labs. Note limitation on unmanaged machines.
 
-**User ID management**
+## User ID management
 
 De-activated or expired user IDs should not be granted to other individuals.
 
@@ -211,7 +211,7 @@ De-activated or expired user IDs should not be granted to other individuals.
 - **Status:** Fully implemented
 - **Comment:** All users get assigned unique ids.
 
-**Records of authorized users**
+## Records of authorized users
 
 An up-to-date record of the users or profiles of users who have authorized access to the information system should be maintained.
 
@@ -221,7 +221,7 @@ An up-to-date record of the users or profiles of users who have authorized acces
 - **Status:** Fully implemented
 - **Comment:** This is controlled by individual User agreements and an internal user management system.
 
-**Contract measures**
+## Contract measures
 
 Contracts between the cloud service customer and the public cloud PII processor should specify minimum technical and organizational measures to ensure that the contracted security arrangements are in place and that data are not processed for any purpose independent of the instructions of the controller. Such measures should not be subject to unilateral reduction by the public cloud PII processor.
 
@@ -231,7 +231,7 @@ Contracts between the cloud service customer and the public cloud PII processor 
 - **Status:** Fully implemented
 - **Comment:** Controlled in security amendment to the DPA and in services specifications amendment to Services center agreements.
 
-**Sub-contracted PII processing**
+## Sub-contracted PII processing
 
 Contracts between the public cloud PII processor and any sub-contractors that process PII should specify minimum technical and organizational measures that meet the information security and PII protection obligations of the public cloud PII processor. Such measures should not be subject to unilateral reduction by the sub-contractor.
 
@@ -241,7 +241,7 @@ Contracts between the public cloud PII processor and any sub-contractors that pr
 - **Status:** Fully implemented
 - **Comment:** Controlled in DPA and individual sub-processor agreements.
 
-**Access to data on pre-used data storage space**
+## Access to data on pre-used data storage space
 
 The public cloud PII processor should ensure that whenever data storage space is assigned to a Cloud service customer, any data previously residing on that storage space is not visible to that Cloud service customer.
 
@@ -251,7 +251,7 @@ The public cloud PII processor should ensure that whenever data storage space is
 - **Status:** Fully implemented
 - **Comment:** Central storage utilized for logical storage allocations. These are reallocated without previously residing PII.
 
-**Geographical location of PII**
+## Geographical location of PII
 
 The public cloud PII processor should specify and document the countries in which PII can possibly be stored.
 
@@ -261,7 +261,7 @@ The public cloud PII processor should specify and document the countries in whic
 - **Status:** Fully implemented
 - **Comment:** Specified and regulated in DPA. PII are to be processed in Norway unless explicitly stated in the DPA Sub-processor amendments.
 
-**Intended destination of PII**
+## Intended destination of PII
 
 PII transmitted using a data-transmission network should be subject to appropriate controls designed to ensure that data reaches its intended destination.
 

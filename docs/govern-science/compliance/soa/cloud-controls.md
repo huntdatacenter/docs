@@ -22,7 +22,7 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 :::
 
 
-**Shared roles and responsibilities within a cloud computing environment**
+## Shared roles and responsibilities within a cloud computing environment
 
 Responsibilities for shared information security and privacy roles in the use of the cloud service shall be allocated to identified parties, documented, communicated and implemented by both the Cloud service customer and the cloud service provider.
 
@@ -32,7 +32,7 @@ Responsibilities for shared information security and privacy roles in the use of
 - **Status:** Fully implemented
 - **Comment:** Responsibilities are specified in DPAs and Services agreements.
 
-**Removal of Cloud service customer assets**
+## Removal of Cloud service customer assets
 
 Assets of the Cloud service customer that are on the cloud service provider's premises shall be removed, and returned if necessary, in a timely manner upon termination of the cloud service agreement.
 
@@ -42,7 +42,7 @@ Assets of the Cloud service customer that are on the cloud service provider's pr
 - **Status:** Fully implemented
 - **Comment:** Specified in DPAs and Services agreements.
 
-**Segregation in virtual computing environments**
+## Segregation in virtual computing environments
 
 A Cloud service customer's virtual environment running on a cloud service shall be protected from other Cloud service customers and unauthorized persons.
 
@@ -52,7 +52,7 @@ A Cloud service customer's virtual environment running on a cloud service shall 
 - **Status:** Fully implemented
 - **Comment:** Individual Labs are deployed in dedicated logical subnets with dedicated logical storage.
 
-**Virtual machine hardening**
+## Virtual machine hardening
 
 Virtual machines in a cloud computing environment shall be hardened to meet business needs.
 
@@ -62,7 +62,7 @@ Virtual machines in a cloud computing environment shall be hardened to meet busi
 - **Status:** Fully implemented
 - **Comment:** Attack surfaces are hardened with network restrictions, and against brute force attacks for the role Cloud service provider.
 
-**Administrator's operational security**
+## Administrator's operational security
 
 Procedures for administrative operations of a cloud computing environment shall be defined, documented and monitored.
 
@@ -72,7 +72,7 @@ Procedures for administrative operations of a cloud computing environment shall 
 - **Status:** Fully implemented
 - **Comment:** Practiced as in ISMS.8.32. Currently not open for self-deployment by cloud customers.
 
-**Monitoring of Cloud Services**
+## Monitoring of Cloud Services
 
 The Cloud service customer shall have the capability to monitor specified aspects of the operation of the cloud services that the Cloud service customer uses.
 
@@ -82,7 +82,7 @@ The Cloud service customer shall have the capability to monitor specified aspect
 - **Status:** Fully implemented
 - **Comment:** Logs for activities within Labs are available on request for Data controllers and Data space and Lab leaders. Described in Code of practice for information security and privacy.
 
-**Alignment of security management for virtual and physical networks**
+## Alignment of security management for virtual and physical networks
 
 Upon configuration of virtual networks, consistency of configurations between virtual and physical networks shall be verified based on the cloud service provider's network security policy.
 

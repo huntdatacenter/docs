@@ -21,7 +21,7 @@ This page is part of the agent friendly version of HUNT Cloud's [Statement of ap
 :::
 
 
-**Physical security perimeters**
+## Physical security perimeters
 
 Security perimeters shall be defined and used to protect areas that contain information and other associated assets.
 
@@ -31,7 +31,7 @@ Security perimeters shall be defined and used to protect areas that contain info
 - **Status:** Fully implemented
 - **Comment:** Layered security zones. 24/7 video surveillance of building, room and equipment. Equipment in physical segregated sensitive zone.
 
-**Physical entry**
+## Physical entry
 
 Secure areas shall be protected by appropriate entry controls and access points.
 
@@ -41,7 +41,7 @@ Secure areas shall be protected by appropriate entry controls and access points.
 - **Status:** Fully implemented
 - **Comment:** Smart cards with pin, digital logs for facility visits, external parties are escorted. Dedicated smart card zone for our equipment. Procurements are to be delivered to NTNU IT in protected areas. Regulated in agreement.
 
-**Securing offices, rooms and facilities**
+## Securing offices, rooms and facilities
 
 Physical security for offices, rooms and facilities shall be designed and implemented.
 
@@ -51,7 +51,7 @@ Physical security for offices, rooms and facilities shall be designed and implem
 - **Status:** Fully implemented
 - **Comment:** Smart cards, video, no logo on equipment. Alarms to 24/7 security personnel Segregated equipment where collocation in rooms.
 
-**Physical security monitoring**
+## Physical security monitoring
 
 Premises shall be continuously monitored for unauthorized physical access.
 
@@ -61,7 +61,7 @@ Premises shall be continuously monitored for unauthorized physical access.
 - **Status:** Fully implemented
 - **Comment:** Monitoring is regulated in supplier agreements with NTNU IT.
 
-**Protecting against physical and environmental threats**
+## Protecting against physical and environmental threats
 
 Protection against physical and environmental threats, such as natural disasters and other intentional or unintentional physical threats to infrastructure shall be designed and implemented.
 
@@ -71,7 +71,7 @@ Protection against physical and environmental threats, such as natural disasters
 - **Status:** Fully implemented
 - **Comment:** Rooms are located in concrete buildings.
 
-**Working in secure areas**
+## Working in secure areas
 
 Security measures for working in secure areas shall be designed and implemented.
 
@@ -81,7 +81,7 @@ Security measures for working in secure areas shall be designed and implemented.
 - **Status:** Fully implemented
 - **Comment:** Described in separate procedure. Need-to-know basis, two employees together at server room, no media unless authorized. Non-disclosure agreement for visitors.
 
-**Clear desk and clear screen**
+## Clear desk and clear screen
 
 Clear desk rules for papers and removable storage media and clear screen rules for information processing facilities shall be defined and appropriately enforced.
 
@@ -91,7 +91,7 @@ Clear desk rules for papers and removable storage media and clear screen rules f
 - **Status:** Fully implemented
 - **Comment:** Sub-policy on work space and work habit are defined in Code of practice for information security and privacy.
 
-**Equipment siting and protection**
+## Equipment siting and protection
 
 Equipment shall be sited securely and protected.
 
@@ -101,7 +101,7 @@ Equipment shall be sited securely and protected.
 - **Status:** Fully implemented
 - **Comment:** Sited in secured room, raisers protect from water, fire alarms and fog sprinklers, temperature protection with redundant coolers. The room hold environmental sensors.
 
-**Security of assets off-premises**
+## Security of assets off-premises
 
 Off-site assets shall be protected.
 
@@ -111,7 +111,7 @@ Off-site assets shall be protected.
 - **Status:** Fully implemented
 - **Comment:** Attended in public places, hardening of laptops, laptops, password on hardware tokens. Clear desk principle for home-working.
 
-**Storage media**
+## Storage media
 
 Storage media shall be managed through their life cycle of acquisition, use, transportation and disposal in accordance with the organization’s classification scheme and handling requirements.
 
@@ -121,7 +121,7 @@ Storage media shall be managed through their life cycle of acquisition, use, tra
 - **Status:** Fully implemented
 - **Comment:** Handling defined in Code of practice for information security and privacy in accordance with their information classification.
 
-**Supporting utilities**
+## Supporting utilities
 
 Information processing facilities shall be protected from power failures and other disruptions caused by failures in supporting utilities.
 
@@ -131,7 +131,7 @@ Information processing facilities shall be protected from power failures and oth
 - **Status:** Fully implemented
 - **Comment:** Redundant coolers and power. Redundant communication lines from one provider into the room. Single network stream to our equipment.
 
-**Cabling security**
+## Cabling security
 
 Cables carrying power, data or supporting information services shall be protected from interception, interference or damage.
 
@@ -141,7 +141,7 @@ Cables carrying power, data or supporting information services shall be protecte
 - **Status:** Fully implemented
 - **Comment:** All communication within the processing facility are held within our racks with regular inspections. Outbound streams are seen as public internet.
 
-**Equipment maintenance**
+## Equipment maintenance
 
 Equipment shall be maintained correctly to ensure availability, integrity and confidentiality of information.
 
@@ -151,7 +151,7 @@ Equipment shall be maintained correctly to ensure availability, integrity and co
 - **Status:** Fully implemented
 - **Comment:** Maintenance by authorized personnel. External maintenance onsite for equipment with storage media escorted by data center employees described in procedure. Non-disclosure agreement for visitors.
 
-**Secure disposal or re-use of equipment**
+## Secure disposal or re-use of equipment
 
 Items of equipment containing storage media shall be verified to ensure that any sensitive data and licensed software has been removed or securely overwritten prior to disposal or re-use.
 
