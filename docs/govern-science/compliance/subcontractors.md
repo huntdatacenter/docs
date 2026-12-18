@@ -12,9 +12,11 @@ description: HUNT Cloud uses the following subcontractors.
 
 ::: tip Current version
 
-[HUNT Cloud Subcontractors](https://assets.hdc.ntnu.no/assets/governance/hunt-cloud-subcontractors.pdf) (PDF)
+[HUNT Cloud Subcontractors](hunt-cloud-subcontractors.pdf) (PDF)
 
 :::
+
+The full document is also available as an [agent-friendly web page](/govern-science/compliance/subcontractors/).
 
 This subcontractor document is incorporated as an appendix to our data processor agreements. The list will be updated from time to time in accordance with terms specified in the data processor agreements.
 
