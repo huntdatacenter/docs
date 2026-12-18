@@ -25,11 +25,13 @@ This document describe the scope of HUNT Cloud's quality management system that 
 
 ## Security and privacy scope
 
-This document describes the scope of our information security and privacy management system.
+This document describe the scope of HUNT Cloud's information security and privacy management system.
 
 ::: tip Current version
 
-[Security and privacy scope](https://assets.hdc.ntnu.no/assets/certificates/hunt-cloud-security-and-privacy-scope.pdf) (PDF)
+[HUNT Cloud Security and privacy scope](/govern-science/compliance/security-and-privacy-scope/hunt-cloud-security-and-privacy-scope.pdf) (PDF)
 
 :::
+
+The full document is also available as an [agent-friendly web page](/govern-science/compliance/security-and-privacy-scope/).
 
