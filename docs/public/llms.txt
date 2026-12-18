@@ -90,6 +90,12 @@
   - [References](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/references.md): internal and external references.
   - [PDF](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/hunt-cloud-security-and-privacy-policies.pdf): authoritative print rendition of HCC-DOC2 revision 6.8, for humans.
 
+## Security and privacy scope (HCC-DOC16)
+
+- [Security and privacy scope](https://docs.hdc.ntnu.no/govern-science/compliance/security-and-privacy-scope/): full text of HCC-DOC16 revision 3.8 (2026-04-13).
+  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/compliance/security-and-privacy-scope/index.md): raw Markdown twin of the scope page.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/security-and-privacy-scope/hunt-cloud-security-and-privacy-scope.pdf): authoritative print rendition of HCC-DOC16 revision 3.8, for humans.
+
 ## About HUNT Cloud
 
 - [About HUNT Cloud](https://docs.hdc.ntnu.no/about/): who we are and the thinking behind the platform.

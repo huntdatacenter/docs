@@ -1147,6 +1147,10 @@ function sidebarGovernScience() {
           link: "/govern-science/compliance/scoping-documents",
         },
         {
+          text: "Security and privacy scope",
+          link: "/govern-science/compliance/security-and-privacy-scope/",
+        },
+        {
           text: "Statement of applicability",
           link: "/govern-science/compliance/soa",
         },
