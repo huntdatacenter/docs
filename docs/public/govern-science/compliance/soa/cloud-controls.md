@@ -28,7 +28,7 @@ Responsibilities for shared information security and privacy roles in the use of
 - **ISO:** CLD.A.6.3.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** Information security and privacy responsibilities are shared both where HUNT Cloud act as a Cloud service provider and Cloud service customer.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Responsibilities are specified in DPAs and Services agreements.
 
 ## Removal of Cloud service customer assets
@@ -38,7 +38,7 @@ Assets of the Cloud service customer that are on the cloud service provider's pr
 - **ISO:** CLD.A.8.1.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure removal both for the role Cloud service provider and the role Cloud service customer after service terminations.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Specified in DPAs and Services agreements.
 
 ## Segregation in virtual computing environments
@@ -48,7 +48,7 @@ A Cloud service customer's virtual environment running on a cloud service shall 
 - **ISO:** CLD.A.9.5.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure segregation of virtual environments both for the role Cloud service provider and Cloud service customer.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Individual Labs are deployed in dedicated logical subnets with dedicated logical storage.
 
 ## Virtual machine hardening
@@ -58,7 +58,7 @@ Virtual machines in a cloud computing environment shall be hardened to meet busi
 - **ISO:** CLD.A.9.5.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that virtual machines are protected against malicious attacks both for the role Cloud service customer and Cloud service provider.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Attack surfaces are hardened with network restrictions, and against brute force attacks for the role Cloud service provider.
 
 ## Administrator's operational security
@@ -68,7 +68,7 @@ Procedures for administrative operations of a cloud computing environment shall 
 - **ISO:** CLD.A.12.1.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** Administrating computing environment as a Cloud service provider and Cloud service customer is a major part of HUNT Cloud's day-to-day operations.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Practiced as in ISMS.8.32. Currently not open for self-deployment by cloud customers.
 
 ## Monitoring of Cloud Services
@@ -78,7 +78,7 @@ The Cloud service customer shall have the capability to monitor specified aspect
 - **ISO:** CLD.A.12.4.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** Cloud users need to monitor resources and some information security and privacy aspects of their activity where HUNT Cloud holds the role Cloud service provider. Services where HUNT Cloud act as Cloud service customer needs monitoring.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Logs for activities within Labs are available on request for Data controllers and Data space and Lab leaders. Described in Code of practice for information security and privacy.
 
 ## Alignment of security management for virtual and physical networks
@@ -88,5 +88,5 @@ Upon configuration of virtual networks, consistency of configurations between vi
 - **ISO:** CLD.A.13.1.4
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud utilizes both virtual and physical networks under the role Cloud service provider and Cloud service customer with a need to ensure constituency between virtual and physical network configurations.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Integrated physical and virtual network management implemented. Implemented controls described in Code of practice for information security and privacy.

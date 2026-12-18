@@ -39,7 +39,7 @@ The organization shall identify and document the specific purposes for which the
 - **ISO:** PIMS.A.7.2.1, PIMS.C.1.2.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud processes PII for different purposes.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Individual PII categories are described in Code of practice for privacy and PII categories overview.
 
 ## Identify lawful basis
@@ -49,7 +49,7 @@ The organization shall determine, document and comply with the relevant lawful b
 - **ISO:** PIMS.A.7.2.2, PIMS.C.1.2.3
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** PII processing are regulated under Norwegian laws.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Described in Scoping document and Code of practice for privacy.
 
 ## Determine when and how consent is to be obtained
@@ -59,7 +59,7 @@ The organization shall determine and document a process by which it can demonstr
 - **ISO:** PIMS.A.7.2.3, PIMS.C.1.2.4
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud control PII from cloud service customers (scientists) and employees.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Consent for cloud service customers communication data. Data controllers are responsible for consent from research participants data uploaded to labs.
 
 ## Obtain and record consent
@@ -69,7 +69,7 @@ The organization shall obtain and record consent from PII principals according t
 - **ISO:** PIMS.A.7.2.4, PIMS.C.1.2.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud control PII from cloud service customers (scientists) and employees.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Consent for cloud service customer data. Data controllers are responsible for consent from research participants data uploaded to labs.
 
 ## Privacy impact assessment
@@ -79,7 +79,7 @@ The organization shall assess the need for, and implement where appropriate, a p
 - **ISO:** PIMS.A.7.2.5, PIMS.C.1.2.6
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Data privacy impact assessment (DPIA) available on request.
 
 ## Contracts with PII processors
@@ -89,7 +89,7 @@ The organization shall have a written contract with any PII processor that it us
 - **ISO:** PIMS.A.7.2.6, PIMS.C.1.2.7
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud used subcontractors for part of its cloud services.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** A list of subcontracts are available in our web documentation.
 
 ## Joint PII controller
@@ -99,7 +99,7 @@ The organization shall determine respective roles and responsibilities for the p
 - **ISO:** PIMS.A.7.2.7, PIMS.C.1.2.8
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud might become joint controller for PII.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Shared responsibilities are documented in data processor agreements.
 
 ## Records related to processing PII
@@ -109,7 +109,7 @@ The organization shall determine and securely maintain the necessary records in 
 - **ISO:** PIMS.A.7.2.8, PIMS.C.1.2.9
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud used subcontractors for part of its cloud services.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Documents preservation is described in Code of practice for information security and privacy.
 
 
@@ -124,7 +124,7 @@ The organization shall determine and document their legal, regulatory and busine
 - **ISO:** PIMS.A.7.3.1, PIMS.C.1.3.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Described in Data processor and Services agreement templates.
 
 ## Determining information for PII principals
@@ -134,7 +134,7 @@ The organization shall determine and document the information to be provided to 
 - **ISO:** PIMS.A.7.3.2, PIMS.C.1.3.3
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Privacy statement available on web pages.
 
 ## Providing information to PII principals
@@ -144,7 +144,7 @@ The organization shall provide PII principals with clear and easily accessible i
 - **ISO:** PIMS.A.7.3.3, PIMS.C.1.3.4
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Privacy statement available on web pages.
 
 ## Providing mechanism to modify or with draw consent
@@ -154,7 +154,7 @@ The organization shall provide a mechanism for PII principals to modify or withd
 - **ISO:** PIMS.A.7.3.4, PIMS.C.1.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Consent withdrawal form is available via service desk.
 
 ## Providing mechanism to object to PII processing
@@ -164,7 +164,7 @@ The organization shall provide a mechanism for PII principals to object to the p
 - **ISO:** PIMS.A.7.3.5, PIMS.C.1.3.6
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Privacy statement available on web pages with information on process. Handling via service desk or mail.
 
 ## Access, correction and/or erasure
@@ -174,7 +174,7 @@ The organization shall implement policies, procedures and/or mechanisms to meet 
 - **ISO:** PIMS.A.7.3.6, PIMS.C.1.3.7
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Privacy statement available on web pages with information on process. Handling via service desk or mail.
 
 ## PII controllers obligations to inform third parties
@@ -184,7 +184,7 @@ The organization shall inform third parties with whom PII has been shared of any
 - **ISO:** PIMS.A.7.3.7, PIMS.C.1.3.8
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Controlled in data processor agreements with suppliers.
 
 ## Providing copy of PII processed
@@ -194,7 +194,7 @@ The organization shall be able to provide a copy of PII that is processed when r
 - **ISO:** PIMS.A.7.3.8, PIMS.C.1.3.9
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Process is defined in DPA with cloud service customers.
 
 ## Handling requests
@@ -204,7 +204,7 @@ The organization shall define and document policies and procedures for handling 
 - **ISO:** PIMS.A.7.3.9, PIMS.C.1.3.10
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Process is defined in DPA with cloud service customers.
 
 ## Automated decision making
@@ -214,7 +214,7 @@ The organization shall identify and address obligations, including legal obligat
 - **ISO:** PIMS.A.7.3.10, PIMS.C.1.3.11
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers. No automatic processing is currently in place.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Status defined in privacy statement.
 
 
@@ -229,7 +229,7 @@ The organization shall limit the collection of PII to the minimum that is releva
 - **ISO:** PIMS.A.7.4.1, PIMS.C.1.4.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Collection is limited to identified purposes defined in the privacy statement.
 
 ## Limit processing
@@ -239,7 +239,7 @@ The organization shall limit the processing of PII to that which is adequate, re
 - **ISO:** PIMS.A.7.4.2, PIMS.C.1.4.3
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Processing is limited to identified and documented purposes.
 
 ## Accuracy and quality
@@ -249,7 +249,7 @@ The organization shall ensure and document that PII is as accurate, complete and
 - **ISO:** PIMS.A.7.4.3, PIMS.C.1.4.4
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Collection is limited to identified purposes defined in the privacy statement.
 
 ## PII minimization objectives
@@ -259,7 +259,7 @@ The organization shall define and document data minimization objectives and what
 - **ISO:** PIMS.A.7.4.4, PIMS.C.1.4.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Data minimization are to be documented in Code of practice for privacy.
 
 ## PII de-identification and deletion at the end of processing
@@ -269,7 +269,7 @@ The organization shall either delete PII or render it in a form which does not p
 - **ISO:** PIMS.A.7.4.5, PIMS.C.1.4.6
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** PII is deleted after use unless otherwise specifically agreed in writing.
 
 ## Temporary files
@@ -279,7 +279,7 @@ The organization shall ensure that temporary files created as a result of the pr
 - **ISO:** PIMS.A.7.4.6, PIMS.C.1.4.7
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Temporary PII is stored in dedicated areas and removed at regular intervals.
 
 ## Retention
@@ -289,7 +289,7 @@ The organization shall not retain PII for longer than is necessary for the purpo
 - **ISO:** PIMS.A.7.4.7, PIMS.C.1.4.8
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Data retention is defined in consent for collection or the privacy statement.
 
 ## Disposal
@@ -299,7 +299,7 @@ The organization shall have documented policies, procedures and/or mechanisms fo
 - **ISO:** PIMS.A.7.4.8, PIMS.C.1.4.9
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Disposal of data is documented in Code of practice for information security and privacy.
 
 ## PII transmission controls
@@ -309,7 +309,7 @@ The organization shall subject PII transmitted (e.g. sent to another organizatio
 - **ISO:** PIMS.A.7.4.9, PIMS.C.1.4.10
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Described in Code of practice for information security and privacy and in Kista service descriptions.
 
 
@@ -324,7 +324,7 @@ The organization shall identify and document the relevant basis for transfers of
 - **ISO:** PIMS.A.7.5.1, PIMS.C.1.5.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Requirement included in DPAs with cloud customers.
 
 ## Countries and international organizations to which PII can be transferred.
@@ -334,7 +334,7 @@ The organization shall specify and document the countries and international orga
 - **ISO:** PIMS.A.7.5.2, PIMS.C.1.5.3
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Documented in subcontractor list.
 
 ## Records of transfer of PII
@@ -344,7 +344,7 @@ The organization shall record transfers of PII to or from third parties and ensu
 - **ISO:** PIMS.A.7.5.3, PIMS.C.1.5.4
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Documented in subcontractor list.
 
 ## Records of PII disclosure to third parties
@@ -354,5 +354,5 @@ The organization shall record disclosure of PII to third parties, including what
 - **ISO:** PIMS.A.7.5.4, PIMS.C.1.5.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud controls PII from cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Documented in subcontractor list. Dedicate cloud customer service.

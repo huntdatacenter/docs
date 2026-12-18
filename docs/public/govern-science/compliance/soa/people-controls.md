@@ -28,7 +28,7 @@ Background verification checks on all candidates to become personnel shall be ca
 - **ISO:** ISMS.6.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** Employees will have privileged access to the data center. It is therefore important to ensure that employees are suited for the extra responsibility the extended privileges imply.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Defined in Code of practice for information security and privacy. Applied within the limits of current laws: we are unable to request criminal and financial background checks.
 
 ## Terms and conditions of employment
@@ -38,7 +38,7 @@ The employment contractual agreements shall state the personnel's and the organi
 - **ISO:** ISMS.6.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that responsibilities are clearly defined.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Responsibilities for sensitive information included in confidentiality agreements.
 
 ## Information security awareness, education and training
@@ -48,7 +48,7 @@ Personnel of the organization and relevant interested parties shall receive appr
 - **ISO:** ISMS.6.3, PIMS.C.3.17, PIMS.7.2.2, CLD.7.2.2, PII.6.3
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that both our employees and cloud users have appropriate information security awareness.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Internal and external program established and described in Code of practice for information security and privacy. This include ethical certification for cloud users.
 
 ## Disciplinary process
@@ -58,7 +58,7 @@ A disciplinary process shall be formalized and communicated to take actions agai
 - **ISO:** ISMS.6.4
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to follow Norwegian law and organizational regulations
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Norwegian law and NTNU’s general employment conditions apply (as for all the things we do). Violation of the terms and conditions of employment are subject to disciplinary action.
 
 ## Responsibilities after termination or change of employment
@@ -68,7 +68,7 @@ Information security responsibilities and duties that remain valid after termina
 - **ISO:** ISMS.6.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that security responsibilities remain valid after termination.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Responsibilities defined in our off boarding procedures for employees. This include reminder of post employment confidentiality responsibilities.
 
 ## Confidentiality or non-disclosure agreements
@@ -78,7 +78,7 @@ Confidentiality or non-disclosure agreements reflecting the organization’s nee
 - **ISO:** ISMS.6.6, PIMS.C.3.18, PIMS.13.2.4
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that information status confidential.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Regulated in confidentiality agreements for employees, visitors and contractors.
 
 ## Remote working
@@ -88,7 +88,7 @@ Security measures shall be implemented when personnel are working remotely to pr
 - **ISO:** ISMS.6.7
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** More or less all access to the data center is remote. Employees need to be able to work from home.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Sub-policy specified in Code of practice for information security and privacy.
 
 ## Information security event reporting
@@ -98,5 +98,5 @@ The organization shall provide a mechanism for personnel to report observed or s
 - **ISO:** ISMS.6.8, CLD.16.1.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that information security and privacy events are reported through appropriate management channels as quickly as possible. HUNT Cloud needs to ensure that employees and contractors report any observed or suspected information security and privacy weaknesses in systems or services.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Described in Code of practice for information security and privacy breach response plan and adverse event procedure. Escalation to management, response team NTNU SOC, the Data inspectorate and affected Data controllers. Responsibility defined in confidentiality and user agreements.

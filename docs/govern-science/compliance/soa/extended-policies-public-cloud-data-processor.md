@@ -29,7 +29,7 @@ The public cloud PII processor should enable the cloud service customer to fulfi
 - **ISO:** PII.A.2.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process PII on behalf of Data Controllers. We need to fulfill their requirements towards their Data donors and their regulations.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** This is specified and regulated in the DPA
 
 ## Public cloud PII processor’s purpose
@@ -39,7 +39,7 @@ PII to be processed under a contract should not be processed for any purpose ind
 - **ISO:** PII.A.3.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process PII on behalf of Data Controllers. The purpose of the processing needs to be controlled.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** The purpose is generally specified and regulated in the DPA with the option to specify individual processing in Lab agreements.
 
 ## Public cloud PII processor’s commercial use
@@ -49,7 +49,7 @@ PII processed under a contract should not be used by the public cloud PII proces
 - **ISO:** PII.A.3.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process PII on behalf of Data Controllers. This processing needs to be controlled.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** This is specified and regulated in the DPA. Use of customer metrics and usage data is specified and regulated in the Services center agreements.
 
 ## Secure erasure of temporary files
@@ -59,7 +59,7 @@ Temporary files and documents should be erased or destroyed within a specified, 
 - **ISO:** PII.A.5.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process PII on behalf of Data Controllers. Temporary data might hold PII.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** This is controlled in the DPA. HUNT Cloud compartmentalize Data controller's temporary data objects within private Lab environments.
 
 ## PII disclosure notification
@@ -69,7 +69,7 @@ It is expected that the contract between the public cloud PII processor and the 
 - **ISO:** PII.A.6.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process PII on behalf of Data Controllers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Disclosure and notifications are controlled in the DPA.
 
 ## Recording of PII disclosures
@@ -79,7 +79,7 @@ Disclosure of PII to third parties should be recorded, including what PII has be
 - **ISO:** PII.A.6.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process PII on behalf of Data Controllers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** This is controlled in the DPA via individual sub-contractor agreements.
 
 ## Disclosure of sub-contracted PII processing
@@ -89,7 +89,7 @@ If public cloud PII processors intend to use sub-contractors to process PII, thi
 - **ISO:** PII.A.8.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process PII on behalf of Data Controllers. HUNT Cloud do use sub-contracts.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Location of data objects in individual sub-contractor agreements attached to the DPA, including conditions for new sub-contracts.
 
 ## Notification of a data breach involving PII
@@ -99,7 +99,7 @@ The public cloud PII processor should promptly notify the relevant cloud service
 - **ISO:** PII.A.10.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process PII on behalf of Data Controllers. In addition to ISO 27018, the 72 hour deadline for reporting is specified in GDPR.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** This is defined in the DPA and internally in our data breach response plan.
 
 ## Retention period for administrative security and privacy policies and guidelines
@@ -109,7 +109,7 @@ The existing copies of security policies and operating procedures that are updat
 - **ISO:** PII.A.10.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to document historical settings in the case of disputes or retrospective security and privacy incidents.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Described in Code of practice for information security and privacy Retention of minimum six years.
 
 ## PII return, transfer and disposal
@@ -119,7 +119,7 @@ The public cloud PII processor should have a policy in respect of these activiti
 - **ISO:** PII.A.10.3
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud process PII on behalf of Data Controllers. Information needs to be returned, transferred or disposed after term of contract.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** This is controlled in DPA, and defined in Code of practice for information security and privacy and data management procedure.
 
 ## Confidentiality or non-disclosure agreements
@@ -129,7 +129,7 @@ Individuals under the public cloud PII processor’s control with access to PII 
 - **ISO:** PII.A.11.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that the employees with access to PII must be subject to a confidentiality obligation.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Confidentiality agreement in place, both for employees, visitors and contractors. Controlled in DPA
 
 ## Restriction of the creation of hard copy material
@@ -139,7 +139,7 @@ The creation of hard copy material displaying PII should be restricted.
 - **ISO:** PII.A.11.2, PIMS.11.2.9
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** There is a need to maintain high data integrity and control of all data objects under its possession, including restoration of data.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Restrictions for print in place. In-office paper shredding in place.
 
 ## Control and logging of data restoration
@@ -149,7 +149,7 @@ There should be a procedure for, and a log of, data restoration efforts.
 - **ISO:** PII.A.11.3, PIMS.12.3.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** There is a need to maintain high data integrity and control of all data objects under its possession, including restoration of data.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Procedures for data restoration in place.
 
 ## Protecting data on storage media leaving the premises
@@ -159,7 +159,7 @@ PII on media leaving the organization’s premises should be subject to an autho
 - **ISO:** PII.A.11.4, PIMS.8.3.3
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to control the entire life cycle of PII, also PII in transit between sensitive zones, including off-site tape duplicates.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Storage media leaving premises, e.g. tape for offsite preservation, follow documented chain of custody.
 
 ## Use of unencrypted portable storage media and devices
@@ -169,7 +169,7 @@ Portable physical media and portable devices that do not permit encryption shoul
 - **ISO:** PII.A.11.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to control the entire life cycle of PII, also PII in transit between sensitive zones. Unencrypted media do occur in sensitive zones.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Defined in Code of practice for information security and privacy and media disposable procedure.
 
 ## Encryption of PII transmitted over public data-transmission networks
@@ -179,7 +179,7 @@ PII that is transmitted over public data - transmission networks should be encry
 - **ISO:** PII.A.11.6
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that all PII, which are transmitted over public data-transmission networks, are encrypted prior to transmission.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Defined in Code of practice for information security and privacy All public transfers are to be encrypted, including traffic between data centers.
 
 ## Secure disposal of hard copy materials
@@ -189,7 +189,7 @@ Where hard copy materials are destroyed, they should be destroyed securely using
 - **ISO:** PII.A.11.7, PIMS.8.3.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to control the entire life cycle of PII, also the disposal of hard copy materials.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Disposal of physical PII media follow recommended shredding procedures to ensure safe destruction.
 
 ## Unique use of user IDs
@@ -199,7 +199,7 @@ If more than one individual has access to stored PII, then they should each have
 - **ISO:** PII.A.11.8
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that every individual has a distinct user ID for access.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** All users holds unique ids for login and activities on home machines. Data processors may initiate unmanaged machines that hold a default user inside their private Labs. Note limitation on unmanaged machines.
 
 ## User ID management
@@ -209,7 +209,7 @@ De-activated or expired user IDs should not be granted to other individuals.
 - **ISO:** PII.A.11.9, PIMS.9.2.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure unique entries in logs for retrospective analysis.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** All users get assigned unique ids.
 
 ## Records of authorized users
@@ -219,7 +219,7 @@ An up-to-date record of the users or profiles of users who have authorized acces
 - **ISO:** PII.A.11.10, PIMS.9.2.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to documented record of the users and whom have authorized access to the information system.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** This is controlled by individual User agreements and an internal user management system.
 
 ## Contract measures
@@ -229,7 +229,7 @@ Contracts between the cloud service customer and the public cloud PII processor 
 - **ISO:** PII.A.11.11
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to control the processing requirements in a contracts with Data controllers and Cloud service customers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Controlled in security amendment to the DPA and in services specifications amendment to Services center agreements.
 
 ## Sub-contracted PII processing
@@ -239,7 +239,7 @@ Contracts between the public cloud PII processor and any sub-contractors that pr
 - **ISO:** PII.A.11.12
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** When HUNT Cloud uses sub-processors, this processing must be in accordance with requirements from Data controllers.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Controlled in DPA and individual sub-processor agreements.
 
 ## Access to data on pre-used data storage space
@@ -249,7 +249,7 @@ The public cloud PII processor should ensure that whenever data storage space is
 - **ISO:** PII.A.11.13, PIMS.11.2.7
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud do reallocate logical storage from the same physical machines.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Central storage utilized for logical storage allocations. These are reallocated without previously residing PII.
 
 ## Geographical location of PII
@@ -259,7 +259,7 @@ The public cloud PII processor should specify and document the countries in whic
 - **ISO:** PII.A.12.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that processing occur in a countries that are approved by the Data processor.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Specified and regulated in DPA. PII are to be processed in Norway unless explicitly stated in the DPA Sub-processor amendments.
 
 ## Intended destination of PII
@@ -269,5 +269,5 @@ PII transmitted using a data-transmission network should be subject to appropria
 - **ISO:** PII.A.12.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure control of information that are transmitted on data-transmission networks if these are to be used.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Described in Code of practice for information security and privacy This is the responsibility of Cloud service customers for user data.

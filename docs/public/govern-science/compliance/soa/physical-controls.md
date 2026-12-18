@@ -28,7 +28,7 @@ Security perimeters shall be defined and used to protect areas that contain info
 - **ISO:** ISMS.7.1
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud has physical assets located in three areas containing sensitive information which need to be protected.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Layered security zones. 24/7 video surveillance of building, room and equipment. Equipment in physical segregated sensitive zone.
 
 ## Physical entry
@@ -38,7 +38,7 @@ Secure areas shall be protected by appropriate entry controls and access points.
 - **ISO:** ISMS.7.2
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that only authorized personnel can access our physical assets. HUNT Cloud needs to ensure that equipment are protected outside our secure zones.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Smart cards with pin, digital logs for facility visits, external parties are escorted. Dedicated smart card zone for our equipment. Procurements are to be delivered to NTNU IT in protected areas. Regulated in agreement.
 
 ## Securing offices, rooms and facilities
@@ -48,7 +48,7 @@ Physical security for offices, rooms and facilities shall be designed and implem
 - **ISO:** ISMS.7.3
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that rooms, offices and facilities are protected.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Smart cards, video, no logo on equipment. Alarms to 24/7 security personnel Segregated equipment where collocation in rooms.
 
 ## Physical security monitoring
@@ -58,7 +58,7 @@ Premises shall be continuously monitored for unauthorized physical access.
 - **ISO:** ISMS.7.4
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud holds equipment in two processing facilities.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Monitoring is regulated in supplier agreements with NTNU IT.
 
 ## Protecting against physical and environmental threats
@@ -68,7 +68,7 @@ Protection against physical and environmental threats, such as natural disasters
 - **ISO:** ISMS.7.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud has physical assets containing sensitive information that needs protection.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Rooms are located in concrete buildings.
 
 ## Working in secure areas
@@ -78,7 +78,7 @@ Security measures for working in secure areas shall be designed and implemented.
 - **ISO:** ISMS.7.6
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud employees work in secure areas that contains sensitive data.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Described in separate procedure. Need-to-know basis, two employees together at server room, no media unless authorized. Non-disclosure agreement for visitors.
 
 ## Clear desk and clear screen
@@ -88,7 +88,7 @@ Clear desk rules for papers and removable storage media and clear screen rules f
 - **ISO:** ISMS.7.7, PIMS.C.3.19, PIMS.11.2.9
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** The employees managing the HUNT Cloud is located in a open landscape office with no strict access control for people accessing the office space. It is therefore vital that the employees maintain a good security hygiene in the office space.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Sub-policy on work space and work habit are defined in Code of practice for information security and privacy.
 
 ## Equipment siting and protection
@@ -98,7 +98,7 @@ Equipment shall be sited securely and protected.
 - **ISO:** ISMS.7.8
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud holds a large set of equipment that need to be handle with care and protected.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Sited in secured room, raisers protect from water, fire alarms and fog sprinklers, temperature protection with redundant coolers. The room hold environmental sensors.
 
 ## Security of assets off-premises
@@ -108,7 +108,7 @@ Off-site assets shall be protected.
 - **ISO:** ISMS.7.9
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** The organization managing the HUNT Cloud is a small and mobile organization with a need to be able work from remote locations. Satisfying this need must be done in a secure way.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Attended in public places, hardening of laptops, laptops, password on hardware tokens. Clear desk principle for home-working.
 
 ## Storage media
@@ -118,7 +118,7 @@ Storage media shall be managed through their life cycle of acquisition, use, tra
 - **ISO:** ISMS.7.10, PIMS.C.3.20, PIMS.8.3.3, PIMS.11.2.5
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud handles removable media, including sensitive keys on USB devices and store data in clear text. It is vital with tight control of asset removals.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Handling defined in Code of practice for information security and privacy in accordance with their information classification.
 
 ## Supporting utilities
@@ -128,7 +128,7 @@ Information processing facilities shall be protected from power failures and oth
 - **ISO:** ISMS.7.11
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure a minimum of availability of information during failure in supporting utilities.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Redundant coolers and power. Redundant communication lines from one provider into the room. Single network stream to our equipment.
 
 ## Cabling security
@@ -138,7 +138,7 @@ Cables carrying power, data or supporting information services shall be protecte
 - **ISO:** ISMS.7.12
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** The primary access method to the HUNT Cloud is through a network connection. It is essential for the operation of the data center to have a working network connection
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** All communication within the processing facility are held within our racks with regular inspections. Outbound streams are seen as public internet.
 
 ## Equipment maintenance
@@ -148,7 +148,7 @@ Equipment shall be maintained correctly to ensure availability, integrity and co
 - **ISO:** ISMS.7.13
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud needs to ensure that its many parts receive regular maintenance and dysfunctional parts are replaced.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Maintenance by authorized personnel. External maintenance onsite for equipment with storage media escorted by data center employees described in procedure. Non-disclosure agreement for visitors.
 
 ## Secure disposal or re-use of equipment
@@ -158,5 +158,5 @@ Items of equipment containing storage media shall be verified to ensure that any
 - **ISO:** ISMS.7.14, PIMS.C.3.21, PIMS.11.2.7, CLD.11.2.7, PII.7.14
 - **Roles:** SysAdm, SysOpr, SysUsr
 - **Justification:** HUNT Cloud is built to keep sensitive information, when the storage media holding this sensitive data eventually need to be replaced it is vital to the security that disposal happens in a secure manner.
-- **Status:** Fully implemented
+- **Status:** Fully implemented.
 - **Comment:** Media disposal following procedure for controlled destruction.
