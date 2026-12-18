@@ -19,9 +19,11 @@ This document describe the scope of HUNT Cloud's quality management system that 
 
 ::: tip Current version
 
-[Quality scope](https://assets.hdc.ntnu.no/assets/certificates/hunt-cloud-quality-scope.pdf) (PDF)
+[HUNT Cloud Quality scope](/govern-science/compliance/quality-scope/hunt-cloud-quality-scope.pdf) (PDF)
 
 :::
+
+The full document is also available as an [agent-friendly web page](/govern-science/compliance/quality-scope/).
 
 ## Security and privacy scope
 
