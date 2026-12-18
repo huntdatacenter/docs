@@ -8,7 +8,7 @@ description: Statement of applicability for ISO 27001-family controls.
 
 # Statement of applicability
 
-**This document states the implementation status for applicable information security and privacy controls from the ISO/IEC 27001-family as seen by HUNT Cloud.**
+**This document states the implementation status for applicable information security and privacy controls from the ISO/IEC 27001-family as seen by HUNT Cloud. These pages contain 174 controls, of which 174 are fully implemented, 0 partly implemented, 0 planned and 0 not implemented.**
 
 [[toc]]
 
