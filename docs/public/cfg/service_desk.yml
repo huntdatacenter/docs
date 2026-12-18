@@ -1053,12 +1053,12 @@ request_machine_size_update:
 
       ---
       lab_name="{{ lab_name }}"  
-      machine_name="{{ vm_name }}"  
+      machine_name="{{ vm_name }}"
       current_machine_type="{{ source_machine_type }}"  
       machine_type="{{ target_machine_type }}"  
       ---
 
-      I am aware that the update will require a machine restart.
+      I am aware that the update will require a machine restart and that my costs will change based on the new machine size.
 
       Let us touch base in our Slack lab channel to schedule a time for the restart that fits our scientific activities.
 
@@ -1213,6 +1213,8 @@ request_new_cpu:
       subscription="{{ subscription }}"  
       ---
 
+      I am aware that my costs will change based on the new machine size and attached storage.
+
       I am looking forward to receive access information on my email when the machine is up and running.
 
 
@@ -1324,6 +1326,8 @@ request_new_gpu:
       storage_type="{{ storage_type }}"  
       subscription="{{ subscription }}"  
       ---
+
+      I am aware that my costs will change based on the new machine size, gpu type and attached storage.
 
       I am looking forward to receive access information on my email when the machine is up and running.
 
@@ -1723,7 +1727,7 @@ request_expand_existing_volume:
       new_size_tb="{{ target_size }}"  
       ---
 
-      I am aware that the expansion will require a machine restart.
+      I am aware that the update will require a machine restart and that my costs will change based on the new volume size.
 
       Let us touch base in our Slack lab channel to schedule a time for the restart that fits our scientific activities.
 
@@ -1823,7 +1827,7 @@ request_downsize_existing_volume:
       new_size_tb="{{ target_size }}"  
       ---
 
-      I am aware that the downsize will require a machine restart.
+      I am aware that the update will require a machine restart and that my costs will change based on the new volume size.
 
       Let us touch base in our Slack lab channel to schedule a time for the restart that fits our scientific activities.
 
@@ -1914,7 +1918,8 @@ request_new_storage_volume:
       enable_restore_option="{{ restore }}"  
       ---
 
-
+      I am aware that my costs will change based on the new volume size.
+      
       Best regards,
 
   fields:
