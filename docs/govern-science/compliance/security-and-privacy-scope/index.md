@@ -154,7 +154,7 @@ Activities: Storage, computation and communication of information.
 | Format | Entry point | Notes |
 | --- | --- | --- |
 | HTML | This page | Server-rendered; default for browsers and HTML-reading agents. |
-| Markdown | One `.md` file for this page | Canonical machine representation; no site chrome. |
+| Markdown | [This page as Markdown](/govern-science/compliance/security-and-privacy-scope/index.md){download} | Canonical machine representation; no site chrome. |
 | PDF | [HUNT Cloud Security and privacy scope](hunt-cloud-security-and-privacy-scope.pdf) (105.4 KB) | Authoritative rendition. |
 
 <!--

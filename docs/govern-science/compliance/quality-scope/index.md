@@ -130,7 +130,7 @@ Activities: Storage, computation and communication of information.
 | Format | Entry point | Notes |
 | --- | --- | --- |
 | HTML | This page | Server-rendered; default for browsers and HTML-reading agents. |
-| Markdown | One `.md` file for this page | Canonical machine representation; no site chrome. |
+| Markdown | [This page as Markdown](/govern-science/compliance/quality-scope/index.md){download} | Canonical machine representation; no site chrome. |
 | PDF | [HUNT Cloud Quality scope](hunt-cloud-quality-scope.pdf) (99.5 KB) | Authoritative rendition. |
 
 <!--
