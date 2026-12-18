@@ -83,7 +83,7 @@ const redirectPrefixes: Array<[string, string]> = [
   ["/faq/", "/do-science/faq/"] as const,
   ["/certificates/", "/govern-science/compliance/certificates"] as const,
   ["/policies/", "/govern-science/policies/"] as const,
-  ["/subcontractors/", "/govern-science/compliance/subcontractors/"] as const,
+  ["/subcontractors/", "/govern-science/compliance/subcontractors"] as const,
   ["/responsibilities/", "/govern-science/risk-management/#clarification-of-responsibilities"] as const,
   ["/service-desk/", "/administer-science/service-desk/"] as const,
   ["/data-transfers/internal-kista/", "/do-science/data-transfers/internal-kista"] as const,

@@ -51,7 +51,7 @@
 - [Policies](https://docs.hdc.ntnu.no/govern-science/policies/): quality, security and privacy policies, with links to the full policy document and the policy FAQ.
 - [Compliance](https://docs.hdc.ntnu.no/govern-science/compliance/): the ISO 9001, ISO/IEC 27001 and ISO/IEC 27701 compliance program.
 - [Certificates](https://docs.hdc.ntnu.no/govern-science/compliance/certificates): management system certificates and independent audit reports.
-- [Subcontractors](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors/): subcontractors used in service delivery and their protective terms.
+- [Subcontractors](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors): subcontractors used in service delivery and their protective terms.
 - [Organizational access](https://docs.hdc.ntnu.no/govern-science/organizational-access/): agreements for organizations that enable HUNT Cloud for their scientists.
 - [Data processor agreement](https://docs.hdc.ntnu.no/govern-science/organizational-access/data-processor-agreement): the top-level agreement regulating data protection and privacy.
 - [Tingweek](https://docs.hdc.ntnu.no/govern-science/tingweek/): the layered Tings that meet three times per year for information, feedback and discussions.
@@ -101,12 +101,6 @@
 - [Quality scope](https://docs.hdc.ntnu.no/govern-science/compliance/quality-scope/): full text of HCC-DOC180 revision 1.7 (2026-03-12).
   - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/compliance/quality-scope/index.md): raw Markdown twin of the scope page.
   - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/quality-scope/hunt-cloud-quality-scope.pdf): authoritative print rendition of HCC-DOC180 revision 1.7, for humans.
-
-## Subcontractors (HCC-DOC131)
-
-- [Subcontractors](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors/): full text of HCC-DOC131 revision 2.5 (2026-10-15).
-  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors/index.md): raw Markdown twin of the subcontractors page.
-  - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors/hunt-cloud-subcontractors.pdf): authoritative print rendition of HCC-DOC131 revision 2.5, for humans.
 
 ## About HUNT Cloud
 
