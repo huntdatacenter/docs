@@ -1,0 +1,136 @@
+# HUNT Cloud documentation
+
+> Documentation for HUNT Cloud, NTNU's platform for sensitive research data. This file is a hand-maintained, fetch-friendly menu of the documentation: one line per document with a canonical URL and a one-sentence description. Pages are static HTML. Documents with a raw Markdown twin link to it (`.md`); PDFs are print renditions, not the agent path.
+
+## Start here
+
+- [HUNT Cloud documentation](https://docs.hdc.ntnu.no/): site start page with entry points for doing, administering and governing science.
+- [Contact us](https://docs.hdc.ntnu.no/contact): general requests, service desk email addresses, Slack community and emergency contacts.
+- [System status](https://docs.hdc.ntnu.no/system-status): current operational status and service interruptions.
+- [System status archive](https://docs.hdc.ntnu.no/system-status-archive): historical system status notifications.
+- [Patch notes](https://docs.hdc.ntnu.no/patch-notes): major and minor updates to HUNT Cloud services.
+- [Privacy statement](https://docs.hdc.ntnu.no/privacy-statement): how HUNT Cloud processes personal data for service users, research participants and web visitors.
+- [Contribute](https://docs.hdc.ntnu.no/contribute): how to suggest, improve and discuss documentation content.
+
+## Do science
+
+- [Do science](https://docs.hdc.ntnu.no/do-science/): entry point for scientists who run analyses in HUNT Cloud labs.
+- [Do science introduction](https://docs.hdc.ntnu.no/do-science/introduction): why HUNT Cloud is built around trustworthy, predictable structures for large data values.
+- [Service desk for lab users](https://docs.hdc.ntnu.no/do-science/service-desk/): predefined service orders for active lab users, such as access and storage requests.
+- [Lab access](https://docs.hdc.ntnu.no/do-science/lab-access/): step-by-step onboarding to connect to a lab with keys, VPN and SSH.
+- [HUNT Workbench](https://docs.hdc.ntnu.no/do-science/hunt-workbench/): web-based JupyterLab, Python, RStudio, R, MATLAB and Stata access.
+- [Workbench getting started](https://docs.hdc.ntnu.no/do-science/hunt-workbench/getting-started/): first steps in JupyterLab, Conda environments, data and tooling.
+- [Lab tools](https://docs.hdc.ntnu.no/do-science/tools/): overview of the technical, analytical and data transfer tools available in labs.
+- [Technical tools](https://docs.hdc.ntnu.no/do-science/tools/technical/): guides for Docker, Git, GPUs, CUDA, Apptainer, remote desktops and more.
+- [Analytical tools](https://docs.hdc.ntnu.no/do-science/tools/analytical/): guides for RStudio, MATLAB, Stata, FSL, FreeSurfer, PLINK and other analysis software.
+- [Transfer tools](https://docs.hdc.ntnu.no/do-science/tools/transfer/): tools for uploading, downloading, encrypting and synchronizing data.
+- [Guides](https://docs.hdc.ntnu.no/do-science/guides/): practical guides for common lab activities, including access resets and VPN configuration.
+- [Data transfers](https://docs.hdc.ntnu.no/do-science/data-transfers/): internal and external kistas for controlled data transfers in and out of labs.
+- [Community](https://docs.hdc.ntnu.no/do-science/community/): Slack community, labting, community consent and the freedom to explore.
+- [Troubleshooting](https://docs.hdc.ntnu.no/do-science/troubleshooting/): common connection and lab activity problems and fixes.
+- [Do science FAQ](https://docs.hdc.ntnu.no/do-science/faq/): frequently asked questions on access, compute, storage, transfers, security and VPN.
+
+## Administer science
+
+- [Administer science](https://docs.hdc.ntnu.no/administer-science/): entry point for scientific administrators of data spaces and labs.
+- [Service desk for administrators](https://docs.hdc.ntnu.no/administer-science/service-desk/): service orders for labs, data spaces and organizations.
+- [Start here](https://docs.hdc.ntnu.no/administer-science/start-here/): introduction to labs, users, agreements, finance and data administration.
+- [Services](https://docs.hdc.ntnu.no/administer-science/services/): overview, specifications, machine types and responsiveness of the cloud services.
+- [Prices](https://docs.hdc.ntnu.no/administer-science/prices/): price overview, price list, estimator, examples, budgeting and cost saving.
+- [Data administration](https://docs.hdc.ntnu.no/administer-science/data/): data administration at lab and data space level, including the tape service.
+- [Administrative agreements](https://docs.hdc.ntnu.no/administer-science/agreements/): overview, downloads and FAQ for the administrative agreement framework.
+- [Scientific access](https://docs.hdc.ntnu.no/administer-science/scientific-access/): agreements required for scientific centers and groups to enable HUNT Cloud resources.
+- [Roles](https://docs.hdc.ntnu.no/administer-science/roles): the administrative roles for compliance, data, technology, training and finance.
+- [Services model](https://docs.hdc.ntnu.no/administer-science/services-model): how service centers, data spaces and labs are organized and priced.
+- [DPIAs and data applications](https://docs.hdc.ntnu.no/administer-science/dpia-and-data-applications): documentation for data protection impact assessments and data access applications.
+- [Administer science FAQ](https://docs.hdc.ntnu.no/administer-science/faq/): frequently asked questions on lab, compliance, finance, data, technical and training administration.
+
+## Govern science
+
+- [Govern science](https://docs.hdc.ntnu.no/govern-science/): entry point for representatives who govern science in HUNT Cloud.
+- [Policies](https://docs.hdc.ntnu.no/govern-science/policies/): quality, security and privacy policies, with links to the full policy document and the policy FAQ.
+- [Compliance](https://docs.hdc.ntnu.no/govern-science/compliance/): the ISO 9001, ISO/IEC 27001 and ISO/IEC 27701 compliance program.
+- [Certificates](https://docs.hdc.ntnu.no/govern-science/compliance/certificates): management system certificates and independent audit reports.
+- [Subcontractors](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors): subcontractors used in service delivery and their protective terms.
+- [Organizational access](https://docs.hdc.ntnu.no/govern-science/organizational-access/): agreements for organizations that enable HUNT Cloud for their scientists.
+- [Data processor agreement](https://docs.hdc.ntnu.no/govern-science/organizational-access/data-processor-agreement): the top-level agreement regulating data protection and privacy.
+- [Tingweek](https://docs.hdc.ntnu.no/govern-science/tingweek/): the layered Tings that meet three times per year for information, feedback and discussions.
+- [Tingweek dates](https://docs.hdc.ntnu.no/govern-science/tingweek/dates): past and future Ting dates and agendas.
+- [Ting resolutions](https://docs.hdc.ntnu.no/govern-science/tingweek/resolutions): individual resolutions that guide the scientific development of HUNT Cloud.
+- [Risk management](https://docs.hdc.ntnu.no/govern-science/risk-management/): resources for documenting, assessing and evaluating security and privacy risks.
+- [Risk resources](https://docs.hdc.ntnu.no/govern-science/risk-management/resources): public security and privacy resources that support risk assessments.
+- [Govern science FAQ](https://docs.hdc.ntnu.no/govern-science/faq/): frequently asked questions on tingweek, policies and compliance.
+
+## Quality policy (HCC-DOC175)
+
+- [Quality policy](https://docs.hdc.ntnu.no/govern-science/policies/quality-policy/): full text of HCC-DOC175 revision 1.6 (2026-05-08).
+  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/policies/quality-policy/index.md): raw Markdown twin of the policy page.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/policies/quality-policy/hunt-cloud-quality-policy.pdf): authoritative print rendition of HCC-DOC175 revision 1.6, for humans.
+
+## Security and privacy management policy (HCC-DOC1)
+
+- [Security and privacy management policy](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-management-policy/): full text of HCC-DOC1 revision 2.9 (2026-11-08).
+  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-management-policy/index.md): raw Markdown twin of the policy page.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-management-policy/hunt-cloud-security-and-privacy-management-policy.pdf): authoritative print rendition of HCC-DOC1 revision 2.9, for humans.
+
+## Security and privacy policies (HCC-DOC2)
+
+- [Security and privacy policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/): full text of HCC-DOC2 revision 6.8 (2026-12-16), 362 policies in 11 chapters.
+  - [Markdown index](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/index.md): raw Markdown index of the document with links to one file per chapter.
+  - [Context](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/context.md): scope, roles, terms and abbreviations.
+  - [Organizational policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/organizational-policies.md): 87 policies on governance, assets, access, suppliers and incidents.
+  - [People policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/people-policies.md): 11 policies on screening, terms of employment and awareness.
+  - [Physical policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/physical-policies.md): 20 policies on secure areas, equipment and media.
+  - [Technological policies](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/technological-policies.md): 62 policies on access control, cryptography, operations and development.
+  - [Cloud policies as Cloud service provider](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/cloud-service-provider.md): 46 policies for HUNT Cloud as a cloud service provider.
+  - [Cloud policies as Cloud service customer](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/cloud-service-customer.md): 45 policies for HUNT Cloud as a cloud service customer.
+  - [Privacy policies as Data controller](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/data-controller.md): 45 privacy policies for HUNT Cloud as data controller.
+  - [Privacy policies as Data processor](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/data-processor.md): 24 privacy policies for HUNT Cloud as data processor.
+  - [Extended policies as public cloud Data processor](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/public-cloud-data-processor.md): 22 extended policies for public cloud data processing.
+  - [References](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/references.md): internal and external references.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/policies/security-and-privacy-policies/hunt-cloud-security-and-privacy-policies.pdf): authoritative print rendition of HCC-DOC2 revision 6.8, for humans.
+
+## Security and privacy scope (HCC-DOC16)
+
+- [Security and privacy scope](https://docs.hdc.ntnu.no/govern-science/compliance/security-and-privacy-scope/): full text of HCC-DOC16 revision 3.8 (2026-04-13).
+  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/compliance/security-and-privacy-scope/index.md): raw Markdown twin of the scope page.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/security-and-privacy-scope/hunt-cloud-security-and-privacy-scope.pdf): authoritative print rendition of HCC-DOC16 revision 3.8, for humans.
+
+## Quality scope (HCC-DOC180)
+
+- [Quality scope](https://docs.hdc.ntnu.no/govern-science/compliance/quality-scope/): full text of HCC-DOC180 revision 1.7 (2026-03-12).
+  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/compliance/quality-scope/index.md): raw Markdown twin of the scope page.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/quality-scope/hunt-cloud-quality-scope.pdf): authoritative print rendition of HCC-DOC180 revision 1.7, for humans.
+
+## Subcontractors (HCC-DOC131)
+
+- [Subcontractors](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors/): full text of HCC-DOC131 revision 2.5 (2026-10-15).
+  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors/index.md): raw Markdown twin of the subcontractors page.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/subcontractors/hunt-cloud-subcontractors.pdf): authoritative print rendition of HCC-DOC131 revision 2.5, for humans.
+
+## Statement of applicability (HCC-DOC9)
+
+- [Statement of applicability](https://docs.hdc.ntnu.no/govern-science/compliance/soa/): full text of HCC-DOC9 revision 5.6 (2026-11-07), 174 controls in 9 chapters.
+  - [Markdown index](https://docs.hdc.ntnu.no/govern-science/compliance/soa/index.md): raw Markdown index of the document with links to one file per chapter.
+  - [Context](https://docs.hdc.ntnu.no/govern-science/compliance/soa/context.md): scope, roles, implementation scale and abbreviations.
+  - [Organization controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/organization-controls.md): 37 controls on governance, assets, access, suppliers and incidents.
+  - [People controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/people-controls.md): 8 controls on screening, terms of employment and awareness.
+  - [Physical controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/physical-controls.md): 14 controls on secure areas, equipment and media.
+  - [Technological controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/technological-controls.md): 34 controls on access control, cryptography, operations and development.
+  - [Cloud controls](https://docs.hdc.ntnu.no/govern-science/compliance/soa/cloud-controls.md): 7 controls for HUNT Cloud as a cloud service provider.
+  - [Privacy controls applicable as Data controller](https://docs.hdc.ntnu.no/govern-science/compliance/soa/privacy-controls-data-controller.md): 31 privacy controls for HUNT Cloud as data controller.
+  - [Privacy controls applicable as Data processor](https://docs.hdc.ntnu.no/govern-science/compliance/soa/privacy-controls-data-processor.md): 18 privacy controls for HUNT Cloud as data processor.
+  - [Extended policies as public cloud Data processor](https://docs.hdc.ntnu.no/govern-science/compliance/soa/extended-policies-public-cloud-data-processor.md): 25 extended controls for public cloud data processing.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/soa/hunt-cloud-soa-iso27001-and-iso27701.pdf): authoritative print rendition of HCC-DOC9 revision 5.6, for humans.
+
+## About HUNT Cloud
+
+- [About HUNT Cloud](https://docs.hdc.ntnu.no/about/): who we are and the thinking behind the platform.
+- [Activities](https://docs.hdc.ntnu.no/about/activities/): backstage activities that make HUNT Cloud tick.
+- [Illustrations](https://docs.hdc.ntnu.no/about/illustrations/): the illustrated HUNT Cloud universe, with scenery, objects and character galleries.
+- [Vision](https://docs.hdc.ntnu.no/about/values/vision): «Data for a better world».
+
+## Web forms
+
+- [Service order](https://docs.hdc.ntnu.no/-/service-order): interactive agreement and service order form; requires JavaScript and is not a prose document.
+- [Community consent](https://docs.hdc.ntnu.no/-/consent): interactive community consent form; requires JavaScript and is not a prose document.
