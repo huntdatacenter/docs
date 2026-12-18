@@ -96,6 +96,12 @@
   - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/compliance/security-and-privacy-scope/index.md): raw Markdown twin of the scope page.
   - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/security-and-privacy-scope/hunt-cloud-security-and-privacy-scope.pdf): authoritative print rendition of HCC-DOC16 revision 3.8, for humans.
 
+## Quality scope (HCC-DOC180)
+
+- [Quality scope](https://docs.hdc.ntnu.no/govern-science/compliance/quality-scope/): full text of HCC-DOC180 revision 1.7 (2026-03-12).
+  - [Markdown twin](https://docs.hdc.ntnu.no/govern-science/compliance/quality-scope/index.md): raw Markdown twin of the scope page.
+  - [PDF](https://docs.hdc.ntnu.no/govern-science/compliance/quality-scope/hunt-cloud-quality-scope.pdf): authoritative print rendition of HCC-DOC180 revision 1.7, for humans.
+
 ## About HUNT Cloud
 
 - [About HUNT Cloud](https://docs.hdc.ntnu.no/about/): who we are and the thinking behind the platform.
