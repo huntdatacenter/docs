@@ -20,7 +20,7 @@ head:
 
 ::: tip Current version
 
-This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications/). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf). [Markdown](/administer-science/services/specifications/context.md){download} version of this page.
+This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf). [Markdown](/administer-science/services/specifications/context.md){download} version of this page.
 
 :::
 This document, *HUNT Cloud Services Specifications*, is part of the Services Agreement.
