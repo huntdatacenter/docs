@@ -110,6 +110,12 @@ export default defineConfig({
           }
         },
       })
+      // Titleless tip box: same green custom-block styling, no title line.
+      md.use(container, "plain", {
+        render: (tokens: { [x: string]: any }, idx: string | number) => {
+          return tokens[idx].nesting > 0 ? `<div class="tip custom-block">\n` : `</div>\n`
+        },
+      })
     },
   },
 

@@ -37,7 +37,13 @@
 - [Start here](https://docs.hdc.ntnu.no/administer-science/start-here/): introduction to labs, users, agreements, finance and data administration.
 - [Services](https://docs.hdc.ntnu.no/administer-science/services/): overview, specifications, machine types and responsiveness of the cloud services.
 - [Services specifications](https://docs.hdc.ntnu.no/administer-science/services/specifications): HUNT Cloud Services Specifications (revision 3.1); incorporated as an appendix to the cloud services agreement.
-  - [Markdown](https://docs.hdc.ntnu.no/administer-science/services/specifications.md): raw Markdown twin of the full specifications text (HCC-DOC101).
+  - [Context](https://docs.hdc.ntnu.no/administer-science/services/specifications/context.md): roles and summary terms.
+  - [Subscriptions](https://docs.hdc.ntnu.no/administer-science/services/specifications/subscriptions.md): data space and lab subscriptions.
+  - [Compute](https://docs.hdc.ntnu.no/administer-science/services/specifications/compute.md): home machines, IAAS machines and GPU accelerators.
+  - [Storage](https://docs.hdc.ntnu.no/administer-science/services/specifications/storage.md): regular storage, NVMe storage and tape storage.
+  - [Transfer](https://docs.hdc.ntnu.no/administer-science/services/specifications/transfer.md): internal kistas, external kistas and network openings.
+  - [Support](https://docs.hdc.ntnu.no/administer-science/services/specifications/support.md): support services and responsiveness levels.
+  - [Full text](https://docs.hdc.ntnu.no/administer-science/services/specifications/hunt-cloud-services-specifications.md): complete specifications text in one Markdown file (HCC-DOC101).
   - [PDF](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-3-1.pdf): authoritative print rendition of v3.1 (2026-08-26), for humans.
 - [Prices](https://docs.hdc.ntnu.no/administer-science/prices/): entry point for pricing information, including price list, estimator, examples, budgeting and cost saving.
 - [Price list](https://docs.hdc.ntnu.no/administer-science/prices/pricelist): current prices for compute, storage and administration services (v5.1 PDF); includes machine-readable formats with all price data.

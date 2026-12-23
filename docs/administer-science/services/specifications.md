@@ -21,17 +21,11 @@ head:
 
 [[toc]]
 
-## Authoritative version
+## Current version
 
-::: tip Current services specifications
+The current HUNT Cloud Services Specifications is version 3.1 from 2026-08-26.
 
-[HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf) (PDF)
-
-:::
-
-## Agent friendly version
-
-This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services specifications from 2026-08-26.
+### Agent friendly version
 
 - [Context](/administer-science/services/specifications/context) - Roles and summary terms [.md](/administer-science/services/specifications/context.md){download}
 - [Subscriptions](/administer-science/services/specifications/subscriptions) - Data space and lab subscriptions [.md](/administer-science/services/specifications/subscriptions.md){download}
@@ -39,6 +33,16 @@ This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services sp
 - [Storage](/administer-science/services/specifications/storage) - Regular storage, NVMe storage, and tape storage [.md](/administer-science/services/specifications/storage.md){download}
 - [Transfer](/administer-science/services/specifications/transfer) - Internal kistas, external kistas, and network openings [.md](/administer-science/services/specifications/transfer.md){download}
 - [Support](/administer-science/services/specifications/support) - Support services and responsiveness levels [.md](/administer-science/services/specifications/support.md){download}
+
+### Human friendly version
+
+::: plain
+
+[HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf) (PDF)
+
+The PDF version is the authoritative version in case of text discrepancies between the PDF, HTML and Markdown versions.
+
+:::
 
 ## Archive versions
 
@@ -59,7 +63,7 @@ This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services sp
 
 The services specifications will be updated from time to time.
 
-**Major updates**. Major updates affect services. Major updates are specified by increasing numbers (v1, v2, v3, etc.). These become effective ninety days after they are announcement to service centers and data spaces on email. The new version is immediately effective for new service centers.
+**Major updates**. Major updates affect services. Major updates are specified by increasing numbers (v1, v2, v3, etc.). These become effective ninety (90) days after they are announcement to service centers and data spaces on email. The new version is immediately effective for new service centers.
 
 **Minor updates**. Minor updates do -not- affect services. Minor updates are specified by increasing decimals (v2.1, v2.2, v2.3, etc). Minor updates follow the effective date of major updates and take precedence of previous versions when they are published on this page.
 
