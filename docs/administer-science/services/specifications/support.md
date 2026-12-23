@@ -24,6 +24,8 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 :::
 
+[[toc]]
+
 ## Responsiveness
 
 Support for the above services and billing is available at all subscription levels. Initial response time is the period from when lab users submit the support request to when a HUNT Cloud support engineer contacts the requester and start working on the support request. The initial response time varies with the business impact of the request, also known as Severity:

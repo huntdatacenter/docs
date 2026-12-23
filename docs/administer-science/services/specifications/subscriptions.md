@@ -24,6 +24,8 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 :::
 
+[[toc]]
+
 ## Data space
 
 This is the subscription that establishes a management account (data space) in HUNT Cloud where individual labs and their attached services are managed, controlled and billed.

@@ -23,6 +23,8 @@ head:
 This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF version](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf). [Markdown](/administer-science/services/specifications/context.md){download} version of this page.
 
 :::
+
+[[toc]]
 This document, *HUNT Cloud Services Specifications*, is part of the Services Agreement.
 In short, HUNT Cloud provides services to manage digital processing environments where users attach storage, computation and transfer services within a compliance framework.
 

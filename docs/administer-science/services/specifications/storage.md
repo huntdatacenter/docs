@@ -24,6 +24,8 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 :::
 
+[[toc]]
+
 ## General terms
 
 The following terms apply to both regular storage and NVMe storage.
