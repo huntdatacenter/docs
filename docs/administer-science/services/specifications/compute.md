@@ -14,20 +14,20 @@ head:
       href: /administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf
 ---
 
-::: tip Version
+# Compute
 
-This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF version](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf). [Markdown](/administer-science/services/specifications/compute.md){download} version of this page.
-
-:::
+**This section defines the home machines, iaas machines, and gpu accelerators in HUNT Cloud.**
 
 - [General terms](#general-terms)
 - [Home machine](#home-machine)
 - [IAAS machines](#iaas-machines)
 - [GPU accelerators](#gpu-accelerators)
 
-**This section defines the home machines, iaas machines, and gpu accelerators in HUNT Cloud.**
+::: tip Version
 
-# COMPUTE
+This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF version](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf). [Markdown](/administer-science/services/specifications/compute.md){download} version of this page.
+
+:::
 
 ## General terms
 

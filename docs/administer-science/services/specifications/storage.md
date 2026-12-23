@@ -14,20 +14,20 @@ head:
       href: /administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf
 ---
 
-::: tip Version
+# Storage
 
-This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF version](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf). [Markdown](/administer-science/services/specifications/storage.md){download} version of this page.
-
-:::
+**This section defines the regular storage, nvme storage, and tape storage in HUNT Cloud.**
 
 - [General terms](#general-terms)
 - [Regular storage](#regular-storage)
 - [NVMe storage](#nvme-storage)
 - [Tape storage](#tape-storage)
 
-**This section defines the regular storage, nvme storage, and tape storage in HUNT Cloud.**
+::: tip Version
 
-# STORAGE
+This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF version](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf). [Markdown](/administer-science/services/specifications/storage.md){download} version of this page.
+
+:::
 
 ## General terms
 
