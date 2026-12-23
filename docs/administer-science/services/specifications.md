@@ -21,9 +21,9 @@ head:
 
 [[toc]]
 
-## Current version
+## Authoritative version
 
-::: tip Current version
+::: tip Authoritative version
 
 [HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF)
 
