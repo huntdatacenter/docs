@@ -40,7 +40,7 @@ The current HUNT Cloud Services Specifications is version 3.1 from 2026-08-26.
 
 [HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf) (PDF)
 
-The PDF version is the authoritative version in case of text discrepancies between the PDF, HTML and Markdown versions.
+The PDF version is the authoritative version in case of discrepancies between the PDF, HTML and Markdown versions.
 
 :::
 
