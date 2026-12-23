@@ -40,7 +40,7 @@ This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services sp
 - [Transfer](/administer-science/services/specifications/transfer) - Internal kistas, external kistas, and network openings [.md](/administer-science/services/specifications/transfer.md){download}
 - [Support](/administer-science/services/specifications/support) - Support services and responsiveness levels [.md](/administer-science/services/specifications/support.md){download}
 
-## Archive
+## Archive versions
 
 | **Version** | **Announced** | **Effective** |
 | - | - | - |

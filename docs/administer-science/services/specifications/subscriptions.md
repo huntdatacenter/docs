@@ -2,7 +2,7 @@
 title: "Services specifications: Subscriptions"
 description: "Subscriptions section of the HUNT Cloud Services Specifications (HCC-DOC101)."
 category: Services
-outline: [2, 2]
+outline: false
 head:
   - - link
     - rel: alternate
