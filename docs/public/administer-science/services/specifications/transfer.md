@@ -46,15 +46,15 @@ The cost of internal and external kistas are listed in the *HUNT Cloud price lis
 
 The external kista service support labs with a compliant way to transport data in or out of labs in HUNT Cloud and to or from an external user located outside HUNT Cloud.
 
-### AUTHORIZATION
+### Authorization
 
 External kistas are ordered by lab leaders through the *HUNT Cloud external kista export order* and *HUNT Cloud external kista import order*. These agreements authorizes parties outside HUNT Cloud access to the service from pre-approved Internal addresses via public key authentication.
 
-### DOCUMENTATION
+### Documentation
 
 Security documentation for the external kista service aimed at external data parties is available on request.
 
-### REQUIREMENTS
+### Requirements
 
 Parties outside HUNT Cloud will need an organizational email, a computer connected to the Internet with a IP4 address, a network connection that allows communication over a TCP port specified by HUNT Cloud, and privileges on their local computer to install SFTP software for encrypted communication to access an external kista. Without these it will be impossible to access the service. Lab users access kistas from inside their lab.
 
@@ -62,7 +62,7 @@ Parties outside HUNT Cloud will need an organizational email, a computer connect
 
 The internal kista service support labs with a controlled way to transport data in or out of their lab and to or from other labs in HUNT Cloud.
 
-### AUTHORIZATION
+### Authorization
 
 Internal kistas are requested through the *HUNT Cloud internal kista transfer form*.
 Lab leaders from the lab that make data available (uploader lab) can request kistas for transfers to other labs inside HUNT Cloud.

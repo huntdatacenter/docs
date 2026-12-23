@@ -19,6 +19,12 @@ head:
 
 **This page lists the services specification for our cloud services. The services specification is incorporated as an appendix to the cloud services agreement. Services are prices in accordance with our [price list](/administer-science/prices/pricelist).**
 
+::: tip Agent-friendly version
+
+This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications/). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf). [Markdown](/administer-science/services/specifications/index.md){download} version of this page.
+
+:::
+
 [[toc]]
 
 ::: tip Authoritative version
@@ -26,8 +32,6 @@ head:
 [HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF)
 
 :::
-
-This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services specifications from 2026-08-26.
 
 ## Specification sections
 

@@ -91,7 +91,7 @@ Volumes can -not- be downsized during the machine duration.
 
 Regular storage volumes are deployed with the following deployment levels: COMMITMENT storage that are deployed for a minimum of one (1) year or three (3) years; and ON-DEMAND storage that are deployed for a minimum of (1) month. Storage volumes on home machines are deployed as commitment storage with a minimum duration of one (1) year.
 
-### RESTORE
+### Restore
 
 The archive and work volumes on the home machine are by default deployed with restore functionality that ensures nightly duplicate copies (backup) of data with the aim to protect against accidental deletions and accidental overwrites.
 Copies are by default preserved for thirty (30) days.
