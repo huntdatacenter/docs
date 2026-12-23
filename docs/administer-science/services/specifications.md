@@ -12,7 +12,7 @@ head:
   - - link
     - rel: alternate
       type: application/pdf
-      href: /administer-science/services/specifications/hunt-cloud-services-specifications.pdf
+      href: /administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf
 ---
 
 # Services specifications
@@ -25,7 +25,7 @@ head:
 
 ::: tip Current services specifications
 
-[HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF)
+[HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf) (PDF)
 
 :::
 
@@ -44,7 +44,7 @@ This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services sp
 
 | **Version** | **Announced** | **Effective** |
 | - | - | - |
-| [HUNT Cloud Services Specification v3.1](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF) | 2026-08-26 | 2026-08-26 |
+| [HUNT Cloud Services Specification v3.1](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf) (PDF) | 2026-08-26 | 2026-08-26 |
 | [HUNT Cloud Services Specification v3.0](/administer-science/services/specifications/hunt-cloud-services-specifications-3-0.pdf) (PDF) | 2025-07-01 | 2025-10-01 |
 | [HUNT Cloud Services Specification v2.11](/administer-science/services/specifications/hunt-cloud-services-specifications-2-11.pdf) (PDF) | 2023-12-08 | 2023-12-08 |
 | [HUNT Cloud Services Specification v2.10](/administer-science/services/specifications/hunt-cloud-services-specifications-2-10.pdf) (PDF) | 2023-10-05 | 2023-10-05 |
