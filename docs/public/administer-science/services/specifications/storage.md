@@ -24,6 +24,10 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 :::
 
+- [General terms](#general-terms)
+- [Regular storage](#regular-storage)
+- [NVMe storage](#nvme-storage)
+- [Tape storage](#tape-storage)
 
 ## General terms
 

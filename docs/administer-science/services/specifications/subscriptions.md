@@ -2,7 +2,7 @@
 title: "Services specifications: Subscriptions"
 description: "Subscriptions section of the HUNT Cloud Services Specifications (HCC-DOC101)."
 category: Services
-outline: false
+outline: [2, 2]
 head:
   - - link
     - rel: alternate
@@ -24,6 +24,8 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 :::
 
+- [Data space](#data-space)
+- [Lab](#lab)
 
 ## Data space
 

@@ -24,6 +24,9 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 :::
 
+- [Summary](#summary)
+- [Roles](#roles)
+
 This document, *HUNT Cloud Services Specifications*, is part of the Services Agreement.
 In short, HUNT Cloud provides services to manage digital processing environments where users attach storage, computation and transfer services within a compliance framework.
 

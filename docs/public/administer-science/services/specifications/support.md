@@ -24,6 +24,7 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 :::
 
+- [Responsiveness](#responsiveness)
 
 ## Responsiveness
 

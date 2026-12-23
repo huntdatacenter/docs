@@ -24,6 +24,10 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 :::
 
+- [General terms](#general-terms)
+- [Home machine](#home-machine)
+- [IAAS machines](#iaas-machines)
+- [GPU accelerators](#gpu-accelerators)
 
 ## General terms
 

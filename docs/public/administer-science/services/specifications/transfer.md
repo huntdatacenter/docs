@@ -24,6 +24,10 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 :::
 
+- [General terms](#general-terms)
+- [External kistas](#external-kistas)
+- [Internal kistas](#internal-kistas)
+- [Network openings](#network-openings)
 
 ## General terms
 
