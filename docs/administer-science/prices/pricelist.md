@@ -15,22 +15,46 @@ description: This page holds the current price list for HUNT Cloud.
 Head over to our [price calculator](/administer-science/prices/calculator) to tailor cost estimates for your desired configuration, or visit our [price examples](/administer-science/prices/examples) for commonly used configurations.
 
 
-## Current
+## Current version
 
-::: tip CURRENT PRICE LIST
+The current HUNT Cloud Price List is version 5.1 from 2026-04-18.
 
-[HUNT Cloud Price List](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-5-1.pdf) (v5.1 PDF)
+### Agent friendly version
 
-:::
-
-**Machine readable version of current price list:** The table below include a machine readable CSV of the current price list (v5). The PDF version holds precedence if discrepancies occur.
+The table below includes machine readable versions of the current price list.
 
 | **Content** | **Type** | **File** |
 | ---- | ---- | ---- |
-| HUNT Cloud Price List (v5.1) | CSV* | [hunt-cloud-price-list-5-1.csv](https://assets.hdc.ntnu.no/assets/prices/v5/hunt-cloud-price-list-5-1.csv) |
-| HUNT Cloud Price List (v5.1) | JSON* | [hunt-cloud-price-list-5-1.json](https://assets.hdc.ntnu.no/assets/prices/v5/hunt-cloud-price-list-5-1.json) |
+| HUNT Cloud Price List (v5.1) | CSV | [hunt-cloud-price-list-5-1.csv](https://assets.hdc.ntnu.no/assets/prices/v5/hunt-cloud-price-list-5-1.csv) |
+| HUNT Cloud Price List (v5.1) | JSON | [hunt-cloud-price-list-5-1.json](https://assets.hdc.ntnu.no/assets/prices/v5/hunt-cloud-price-list-5-1.json) |
 
-*) The current CSV and JSON versions do not contain prices for transport services, hourly based services and tape services.
+The current CSV and JSON versions do not contain prices for transport services and hourly based services.
+
+### Human friendly version
+
+::: plain
+
+[HUNT Cloud Price List](/administer-science/prices/pricelist/hunt-cloud-price-list-5-1.pdf) (v5.1 PDF)
+
+The PDF version is the authoritative version in case of discrepancies between the PDF, CSV and JSON versions.
+
+:::
+
+## Archive versions
+
+| **Version** | **Type** | **Announced** | **Effective** |
+| - | - | - | - |
+| [HUNT Cloud Price List v5.1](/administer-science/prices/pricelist/hunt-cloud-price-list-5-1.pdf) (PDF) | Minor | 2026-04-18 | 2026-04-18 |
+| [HUNT Cloud Price List v5.0](/administer-science/prices/pricelist/hunt-cloud-price-list-5-0.pdf) (PDF) | MAJOR | 2025-07-01 | 2025-10-01 |
+| [HUNT Cloud Price List v4.5](/administer-science/prices/pricelist/hunt-cloud-price-list-4-5.pdf) (PDF) | Minor | 2025-05-08 | 2025-05-08 |
+| [HUNT Cloud Price List v4.4](/administer-science/prices/pricelist/hunt-cloud-price-list-4-4.pdf) (PDF) | Minor | 2025-02-15 | 2025-02-15 |
+| [HUNT Cloud Price List v4.3](/administer-science/prices/pricelist/hunt-cloud-price-list-4-3.pdf) (PDF) | Minor | 2025-02-11 | 2025-02-11 |
+| [HUNT Cloud Price List v4.2](/administer-science/prices/pricelist/hunt-cloud-price-list-4-2.pdf) (PDF) | Minor | 2024-06-26 | 2024-06-26 |
+| [HUNT Cloud Price List v4.1](/administer-science/prices/pricelist/hunt-cloud-price-list-4-1.pdf) (PDF) | Minor | 2024-04-23 | 2024-04-23 |
+| [HUNT Cloud Price List v4.0](/administer-science/prices/pricelist/hunt-cloud-price-list-4-0.pdf) (PDF) | MAJOR | 2022-10-10 | 2023-01-10 |
+| [HUNT Cloud Price List v3.2](/administer-science/prices/pricelist/hunt-cloud-price-list-3-2.pdf) (PDF) | Minor | 2022-02-22 | 2022-02-22 |
+| [HUNT Cloud Price List v3.1](/administer-science/prices/pricelist/hunt-cloud-price-list-3-1.pdf) (PDF) | Minor | 2021-10-12 | 2021-10-12 |
+| [HUNT Cloud Price List v3.0](/administer-science/prices/pricelist/hunt-cloud-price-list-3-0.pdf) (PDF) | MAJOR | 2021-07-01 | 2021-10-01 |
 
 ## Updates
 
@@ -39,23 +63,6 @@ The price list will be updated from time to time.
 **Major updates**. Major updates affect prices and/or available services. Major updates are specified by increasing numbers (v1, v2, v3, etc.). These become effective ninety days after they are announcement to service centers and data spaces on email. The new version is immediately effective for new service centers.
 
 **Minor updates**. Major updates do -not- affect prices and/or available services. Minor updates are specified by increasing decimals (v2.1, v2.2, v2.3, etc). Minor updates follow the effective date of major updates and take precedence of previous versions when they are published on this page.
-
-
-## Archive
-
-| **Version** | **Type** | **Announced** | **Effective** |
-| - | - | - | - |
-| [HUNT Cloud Price List v5.1](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-5-1.pdf) (PDF) | Minor | 2026-04-18 | 2026-04-18 |
-| [HUNT Cloud Price List v5.0](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-5-0.pdf) (PDF) | MAJOR | 2025-07-01 | 2025-10-01 |
-| [HUNT Cloud Price List v4.5](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-4-5.pdf) (PDF) | Minor | 2025-05-08 | 2025-05-08 |
-| [HUNT Cloud Price List v4.4](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-4-4.pdf) (PDF) | Minor | 2025-02-15 | 2025-02-15 |
-| [HUNT Cloud Price List v4.3](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-4-3.pdf) (PDF) | Minor | 2025-02-11 | 2025-02-11 |
-| [HUNT Cloud Price List v4.2](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-4-2.pdf) (PDF) | Minor | 2024-06-26 | 2024-06-26 |
-| [HUNT Cloud Price List v4.1](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-4-1.pdf) (PDF) | Minor | 2024-04-23 | 2024-04-23 |
-| [HUNT Cloud Price List v4.0](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-4-0.pdf) (PDF) | MAJOR | 2022-10-10 | 2023-01-10 |
-| [HUNT Cloud Price List v3.2](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-3-2.pdf) (PDF) | Minor | 2022-02-22 | 2022-02-22 |
-| [HUNT Cloud Price List v3.1](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-3-1.pdf) (PDF) | Minor | 2021-10-12 | 2021-10-12 |
-| [HUNT Cloud Price List v3.0](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-3-0.pdf) (PDF) | MAJOR | 2021-07-01 | 2021-10-01 |
 
 ## Changes
 
@@ -67,7 +74,7 @@ The price list will be updated from time to time.
 
 #### HUNT Cloud Price list v5.0 (MAJOR)
 
-New prices are adjusted based on updated equipment and operational costs since the last price adjustments in 2022. Percentages below are approximations for comparison. Accompanying services updates are described under [HUNT Cloud Services Specification v3.0](/administer-science/services/#hunt-cloud-services-specification-v3-0-major) (MAJOR).
+New prices are adjusted based on updated equipment and operational costs since the last price adjustments in 2022. Percentages below are approximations for comparison. Accompanying services updates are described under [HUNT Cloud Services Specification v3.0](/administer-science/services/specifications#hunt-cloud-services-specification-v3-0-major) (MAJOR).
 
 *Data space subscriptions*
 

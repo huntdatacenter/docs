@@ -459,7 +459,7 @@ If you want to learn more on what tape is and how it works, read our [tape servi
 * **Who can order:** Lab leader and coordinator.
 * **Required information:** Size of dataset and retention period.
 * **Expected delivery time:** Up to 2 weeks.
-* **Cost:** Can be found in our [price list](/administer-science/prices/pricelist#current)
+* **Cost:** Can be found in our [price list](/administer-science/prices/pricelist#current-version)
 
 
 ## Data transfers

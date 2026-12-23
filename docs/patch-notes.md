@@ -262,7 +262,7 @@ After years in the making, we are excited to announce that the migration to our 
 
 **New price list (v4.1)**
 
-We have updated our [price list](/administer-science/prices/pricelist#current) with a new version (v4.1) that includes the new E-series machine types and the new NVIDIA A40 GPU type. The [price calculator](/administer-science/prices/calculator) is updated accordingly.
+We have updated our [price list](/administer-science/prices/pricelist#current-version) with a new version (v4.1) that includes the new E-series machine types and the new NVIDIA A40 GPU type. The [price calculator](/administer-science/prices/calculator) is updated accordingly.
 
 **Invoice updates**
 
