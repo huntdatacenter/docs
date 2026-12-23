@@ -45,14 +45,14 @@ This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services sp
 | **Version** | **Announced** | **Effective** |
 | - | - | - |
 | [HUNT Cloud Services Specification v3.1](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF) | 2026-08-26 | 2026-08-26 |
-| [HUNT Cloud Services Specification v3.0](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-3-0.pdf) (PDF) | 2025-07-01 | 2025-10-01 |
-| [HUNT Cloud Services Specification v2.11](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-11.pdf) (PDF) | 2023-12-08 | 2023-12-08 |
-| [HUNT Cloud Services Specification v2.10](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-10.pdf) (PDF) | 2023-10-05 | 2023-10-05 |
-| [HUNT Cloud Services Specification v2.9](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-9.pdf) (PDF) | 2023-08-07 | 2023-08-07 |
-| [HUNT Cloud Services Specification v2.8](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-8.pdf) (PDF) | 2022-02-20 | 2022-02-20 |
-| [HUNT Cloud Services Specification v2.7](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-7.pdf) (PDF) | 2021-12-08 | 2021-12-08 |
-| [HUNT Cloud Services Specification v2.6](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-6.pdf) (PDF) | 2021-09-03 | 2021-10-01 |
-| [HUNT Cloud Services Specification v2.5](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-5.pdf) (PDF) | 2021-07-01 | 2021-10-01 |
+| [HUNT Cloud Services Specification v3.0](/administer-science/services/specifications/hunt-cloud-services-specifications-3-0.pdf) (PDF) | 2025-07-01 | 2025-10-01 |
+| [HUNT Cloud Services Specification v2.11](/administer-science/services/specifications/hunt-cloud-services-specifications-2-11.pdf) (PDF) | 2023-12-08 | 2023-12-08 |
+| [HUNT Cloud Services Specification v2.10](/administer-science/services/specifications/hunt-cloud-services-specifications-2-10.pdf) (PDF) | 2023-10-05 | 2023-10-05 |
+| [HUNT Cloud Services Specification v2.9](/administer-science/services/specifications/hunt-cloud-services-specifications-2-9.pdf) (PDF) | 2023-08-07 | 2023-08-07 |
+| [HUNT Cloud Services Specification v2.8](/administer-science/services/specifications/hunt-cloud-services-specifications-2-8.pdf) (PDF) | 2022-02-20 | 2022-02-20 |
+| [HUNT Cloud Services Specification v2.7](/administer-science/services/specifications/hunt-cloud-services-specifications-2-7.pdf) (PDF) | 2021-12-08 | 2021-12-08 |
+| [HUNT Cloud Services Specification v2.6](/administer-science/services/specifications/hunt-cloud-services-specifications-2-6.pdf) (PDF) | 2021-09-03 | 2021-10-01 |
+| [HUNT Cloud Services Specification v2.5](/administer-science/services/specifications/hunt-cloud-services-specifications-2-5.pdf) (PDF) | 2021-07-01 | 2021-10-01 |
 
 
 ## Updates
