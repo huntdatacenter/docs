@@ -16,7 +16,7 @@ description: This page gives the official Cloud services specifications.
 
 ::: tip CURRENT SERVICES SPECIFICATION
 
-[HUNT Cloud Services Specifications](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-3-0.pdf)(v3.0, PDF)
+[HUNT Cloud Services Specifications](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-3-1.pdf)(v3.1, PDF)
 
 :::
 
@@ -33,6 +33,7 @@ The services specifications will be updated from time to time.
 
 | **Version** | **Announced** | **Effective** |
 | - | - | - |
+| [HUNT Cloud Services Specification v3.1](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-3-1.pdf)(PDF) | 2026-08-26 | 2026-08-26 |
 | [HUNT Cloud Services Specification v3.0](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-3-0.pdf)(PDF) | 2025-07-01 | 2025-10-01 |
 | [HUNT Cloud Services Specification v2.11](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-11.pdf)(PDF) | 2023-12-08 | 2023-12-08 |
 | [HUNT Cloud Services Specification v2.10](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-10.pdf)(PDF) | 2023-10-05 | 2023-10-05 |
@@ -45,6 +46,12 @@ The services specifications will be updated from time to time.
 ## Changes
 
 See document information in PDF file for document changes.
+
+#### HUNT Cloud Services Specification v3.1 (minor)
+
+Announced: 2026-08-26.
+
+* Tape service updated with ARCHIVE and BACKUP.
 
 #### HUNT Cloud Services Specification v3.0 (MAJOR)
 
