@@ -4,6 +4,15 @@ category: Services
 outline: 2
 permalink: /administer-science/services/specifications
 description: This page gives the official Cloud services specifications.
+head:
+  - - link
+    - rel: alternate
+      type: text/markdown
+      href: /administer-science/services/specifications/hunt-cloud-services-specifications.md
+  - - link
+    - rel: alternate
+      type: application/pdf
+      href: /administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf
 ---
 
 # Services specifications
@@ -12,13 +21,38 @@ description: This page gives the official Cloud services specifications.
 
 [[toc]]
 
-## Current
+## Authoritative version
 
-::: tip CURRENT SERVICES SPECIFICATION
+::: tip Current services specifications
 
-[HUNT Cloud Services Specifications](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-3-0.pdf)(v3.0, PDF)
+[HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf) (PDF)
 
 :::
+
+## Agent friendly version
+
+This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services specifications from 2026-08-26.
+
+- [Context](/administer-science/services/specifications/context) - Roles and summary terms [.md](/administer-science/services/specifications/context.md){download}
+- [Subscriptions](/administer-science/services/specifications/subscriptions) - Data space and lab subscriptions [.md](/administer-science/services/specifications/subscriptions.md){download}
+- [Compute](/administer-science/services/specifications/compute) - Home machines, IAAS machines, and GPU accelerators [.md](/administer-science/services/specifications/compute.md){download}
+- [Storage](/administer-science/services/specifications/storage) - Regular storage, NVMe storage, and tape storage [.md](/administer-science/services/specifications/storage.md){download}
+- [Transfer](/administer-science/services/specifications/transfer) - Internal kistas, external kistas, and network openings [.md](/administer-science/services/specifications/transfer.md){download}
+- [Support](/administer-science/services/specifications/support) - Support services and responsiveness levels [.md](/administer-science/services/specifications/support.md){download}
+
+## Archive versions
+
+| **Version** | **Announced** | **Effective** |
+| - | - | - |
+| [HUNT Cloud Services Specification v3.1](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf) (PDF) | 2026-08-26 | 2026-08-26 |
+| [HUNT Cloud Services Specification v3.0](/administer-science/services/specifications/hunt-cloud-services-specifications-3-0.pdf) (PDF) | 2025-07-01 | 2025-10-01 |
+| [HUNT Cloud Services Specification v2.11](/administer-science/services/specifications/hunt-cloud-services-specifications-2-11.pdf) (PDF) | 2023-12-08 | 2023-12-08 |
+| [HUNT Cloud Services Specification v2.10](/administer-science/services/specifications/hunt-cloud-services-specifications-2-10.pdf) (PDF) | 2023-10-05 | 2023-10-05 |
+| [HUNT Cloud Services Specification v2.9](/administer-science/services/specifications/hunt-cloud-services-specifications-2-9.pdf) (PDF) | 2023-08-07 | 2023-08-07 |
+| [HUNT Cloud Services Specification v2.8](/administer-science/services/specifications/hunt-cloud-services-specifications-2-8.pdf) (PDF) | 2022-02-20 | 2022-02-20 |
+| [HUNT Cloud Services Specification v2.7](/administer-science/services/specifications/hunt-cloud-services-specifications-2-7.pdf) (PDF) | 2021-12-08 | 2021-12-08 |
+| [HUNT Cloud Services Specification v2.6](/administer-science/services/specifications/hunt-cloud-services-specifications-2-6.pdf) (PDF) | 2021-09-03 | 2021-10-01 |
+| [HUNT Cloud Services Specification v2.5](/administer-science/services/specifications/hunt-cloud-services-specifications-2-5.pdf) (PDF) | 2021-07-01 | 2021-10-01 |
 
 
 ## Updates
@@ -29,22 +63,15 @@ The services specifications will be updated from time to time.
 
 **Minor updates**. Minor updates do -not- affect services. Minor updates are specified by increasing decimals (v2.1, v2.2, v2.3, etc). Minor updates follow the effective date of major updates and take precedence of previous versions when they are published on this page.
 
-## Archive
-
-| **Version** | **Announced** | **Effective** |
-| - | - | - |
-| [HUNT Cloud Services Specification v3.0](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-3-0.pdf)(PDF) | 2025-07-01 | 2025-10-01 |
-| [HUNT Cloud Services Specification v2.11](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-11.pdf)(PDF) | 2023-12-08 | 2023-12-08 |
-| [HUNT Cloud Services Specification v2.10](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-10.pdf)(PDF) | 2023-10-05 | 2023-10-05 |
-| [HUNT Cloud Services Specification v2.9](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-9.pdf)(PDF) | 2023-08-07 | 2023-08-07 |
-| [HUNT Cloud Services Specification v2.8](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-8.pdf)(PDF) | 2022-02-20 | 2022-02-20 |
-| [HUNT Cloud Services Specification v2.7](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-7.pdf)(PDF) | 2021-12-08 | 2021-12-08 |
-| [HUNT Cloud Services Specification v2.6](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-6.pdf)(PDF) | 2021-09-03 | 2021-10-01 |
-| [HUNT Cloud Services Specification v2.5](https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-2-5.pdf)(PDF) | 2021-07-01 | 2021-10-01 |
-
 ## Changes
 
 See document information in PDF file for document changes.
+
+#### HUNT Cloud Services Specification v3.1 (minor)
+
+Announced: 2026-08-26.
+
+* Tape service updated with ARCHIVE and BACKUP.
 
 #### HUNT Cloud Services Specification v3.0 (MAJOR)
 
@@ -95,8 +122,6 @@ Data spaces on the BLUE subscription can keep their BLUE services for their full
 
 * Specification text is split in internal kista, external kista and network openings sections.
 
-
-
 #### HUNT Cloud Services Specification v2.11 (minor)
 
 * Minor clarification under Compute responsibilities.
@@ -124,4 +149,3 @@ Data spaces on the BLUE subscription can keep their BLUE services for their full
 #### HUNT Cloud Services Specification v2.5 (minor)
 
 * First version under the new services model.
-
