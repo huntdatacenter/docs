@@ -14,10 +14,6 @@ head:
       href: /administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf
 ---
 
-# Storage
-
-**This section defines the storage services in HUNT Cloud: regular storage, NVMe storage, and tape storage.**
-
 ::: tip Version
 
 This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF version](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf). [Markdown](/administer-science/services/specifications/storage.md){download} version of this page.
@@ -28,6 +24,10 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 - [Regular storage](#regular-storage)
 - [NVMe storage](#nvme-storage)
 - [Tape storage](#tape-storage)
+
+**This section defines the regular storage, nvme storage, and tape storage in HUNT Cloud.**
+
+# STORAGE
 
 ## General terms
 
@@ -77,7 +77,7 @@ This is the service that deploy regular storage resources to virtual machines in
 
 Storage resources are made available as block storage that are attached to compute machines as virtual storage volumes (virtual hard drives). The regular storage type utilizes physical hard drives as its underlying storage medium.
 
-### VOLUME TYPES
+### Volume types
 
 Home machines are by default deployed with one (1) volume type of regular storage that is private to the lab users (home volume) with a fixed 100 GB total size per lab, and three (3) volume types of regular storage with flexible sizing that are shared among all lab users in one lab:
 
@@ -87,14 +87,14 @@ Home machines are by default deployed with one (1) volume type of regular storag
 
 IAAS machines described under Compute are deployed with one (1) default volume type (home volume) with a minimum size of one (1) terabyte. Additional volumes can be included. Restore is -not- activated by default for these volumes.
 
-### VOLUME SIZES
+### Volume sizes
 
 Lab leaders and lab coordinators can request different volume sizes prior to machine deployment with a combined minimum of one (1) terabyte per machine.
 Volume allocations can be increased, and new volumes can be added, throughout the machine duration.
 Volume upgrades and new volumes are sized in terabyte steps with one (1) terabyte as the minimum allocation.
 Volumes can -not- be downsized during the machine duration.
 
-### DEPLOYMENT LEVELS
+### Deployment levels
 
 Regular storage volumes are deployed with the following deployment levels: COMMITMENT storage that are deployed for a minimum of one (1) year or three (3) years; and ON-DEMAND storage that are deployed for a minimum of (1) month. Storage volumes on home machines are deployed as commitment storage with a minimum duration of one (1) year.
 
@@ -122,12 +122,12 @@ This is the service that deploy speed-optimized storage resources to virtual mac
 
 NVMe resources are made available as block storage that are attached to compute machines as virtual storage volumes (virtual hard drives).
 
-### VOLUME DEPLOYMENTS
+### Volume deployments
 
 NVMe volumes can be attached to both home machines and IAAS machines. Volumes can be increased in size and new volumes can be added throughout the machine duration. Volume upgrades and new volumes are sized in gigabytes with hundred (100) gigabytes as the minimum allocation and minimum steps for upgrades.
 Volumes can -not- be downsized during the machine duration.
 
-### DEPLOYMENT LEVELS
+### Deployment levels
 
 Lab leaders and lab coordinators can request two deployment levels for NVMe storage: COMMITMENT storage that are deployed for a minimum of one (1) year or three (3) years; and ON-DEMAND storage that are deployed for a minimum of (1) month. Storage volumes on home machines are deployed as commitment storage with a minimum duration of one (1) year.
 
@@ -153,7 +153,7 @@ Lab leaders are responsible for the identification of the data inside their lab 
 Service centers are responsible for tape data in their attached labs if lab subscriptions gets terminated before the tape retention period expire.
 HUNT Cloud is responsible for the technical configuration and maintenance of tape systems, encryption keys, tape writes, tape preservation, data retrieval, and destruction of tapes.
 
-### RETENTION AND RETRIEVAL
+### Retention and retrieval
 
 Data written to tape can be retained for up to ten (10) years. Lab leaders can order data retrieval at any time during the retention period.
 Note that the retrieval process includes manual steps and may involve tapes stored off-site and offline. Consequently, retrieval requests may take an extended period of time to complete.

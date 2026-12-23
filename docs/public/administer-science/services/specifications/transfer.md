@@ -14,10 +14,6 @@ head:
       href: /administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf
 ---
 
-# Transfer
-
-**This section defines the transfer services in HUNT Cloud: internal kistas, external kistas, and network openings.**
-
 ::: tip Version
 
 This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF version](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf). [Markdown](/administer-science/services/specifications/transfer.md){download} version of this page.
@@ -28,6 +24,10 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 - [External kistas](#external-kistas)
 - [Internal kistas](#internal-kistas)
 - [Network openings](#network-openings)
+
+**This section defines the internal kistas, external kistas, and network openings in HUNT Cloud.**
+
+# TRANSFER
 
 ## General terms
 
@@ -100,15 +100,3 @@ Additional security measures can be tailored for labs with the need for such inc
 ### Meter, cost and billing
 
 The cost of network opening configurations are listed in the *HUNT Cloud price list*. Transfer services consumption are billed quarterly.
-
-### Severity A
-
-This is a situation with critical business impact for the client that require immediate attention, such as expected data loss or unauthorized data exfiltration. Initial response time less than 1 hour, 24x7 access. The client commit to continuous 24x7 cooperation every day with the support team until resolution, otherwise HUNT Cloud may at its discretion decrease the Severity to level B.
-
-### Severity B
-
-This is a situation with moderate business impact for the lab users, such as reduced service availability without the risk of data degradation or exfiltration. Initial response time less than 4 hours during business hours. The response level demands cooperation every day with the support team until resolution.
-
-### Severity C
-
-This is a situation with minimum business impact for the lab users. Initial response time less than 72 hours during business hours. The situation will be resolved based on best effort. Requests from labs on the BLUE subscription level will be prioritized.

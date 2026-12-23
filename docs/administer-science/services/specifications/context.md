@@ -14,10 +14,6 @@ head:
       href: /administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf
 ---
 
-# Context
-
-**This section defines the context for HUNT Cloud services: roles, summary terms, and the relationship to the Services Agreement.**
-
 ::: tip Version
 
 This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF version](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf). [Markdown](/administer-science/services/specifications/context.md){download} version of this page.
@@ -26,6 +22,10 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 - [Summary](#summary)
 - [Roles](#roles)
+
+**This section defines the roles and summary terms in HUNT Cloud.**
+
+# CONTEXT
 
 This document, *HUNT Cloud Services Specifications*, is part of the Services Agreement.
 In short, HUNT Cloud provides services to manage digital processing environments where users attach storage, computation and transfer services within a compliance framework.
