@@ -14,20 +14,15 @@ head:
       href: /administer-science/services/specifications/hunt-cloud-services-specifications.pdf
 ---
 
-This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications/). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf). [Markdown](/administer-science/services/specifications/transfer.md){download} version of this page.
-
-
 # Transfer
 
 **This section defines the transfer services in HUNT Cloud: internal kistas, external kistas, and network openings.**
 
 ::: tip Current version
 
-[HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF)
+This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications/). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf). [Markdown](/administer-science/services/specifications/transfer.md){download} version of this page.
 
 :::
-
-
 
 ## General terms
 
