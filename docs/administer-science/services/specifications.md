@@ -27,13 +27,15 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 [[toc]]
 
-::: tip Authoritative version
+::: tip Current version
 
 [HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF)
 
 :::
 
 ## Specification sections
+
+This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services specifications from 2026-08-26.
 
 - [Context](/administer-science/services/specifications/context) - Roles and summary terms [.md](/administer-science/services/specifications/context.md){download}
 - [Subscriptions](/administer-science/services/specifications/subscriptions) - Data space and lab subscriptions [.md](/administer-science/services/specifications/subscriptions.md){download}

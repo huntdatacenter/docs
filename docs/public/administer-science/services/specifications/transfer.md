@@ -21,6 +21,13 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 **This section defines the transfer services in HUNT Cloud: internal kistas, external kistas, and network openings.**
 
+::: tip Current version
+
+[HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF)
+
+:::
+
+
 
 ## General terms
 

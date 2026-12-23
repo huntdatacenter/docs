@@ -21,6 +21,13 @@ This page is part of the agent friendly version of HUNT Cloud's [Services specif
 
 **This section defines the subscription services in HUNT Cloud: data space and lab subscriptions.**
 
+::: tip Current version
+
+[HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF)
+
+:::
+
+
 
 ## Data space
 
