@@ -8,7 +8,7 @@ head:
   - - link
     - rel: alternate
       type: text/markdown
-      href: /administer-science/services/specifications/index.md
+      href: /administer-science/services/specifications/hunt-cloud-services-specifications.md
   - - link
     - rel: alternate
       type: application/pdf
