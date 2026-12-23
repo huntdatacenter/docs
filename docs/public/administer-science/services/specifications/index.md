@@ -27,7 +27,7 @@ head:
 
 :::
 
-## Specification sections
+## Agent friendly version
 
 This is revision 3.1 of the agent-friendly version of the HUNT Cloud Services specifications from 2026-08-26.
 
