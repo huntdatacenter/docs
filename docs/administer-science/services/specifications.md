@@ -17,7 +17,7 @@ head:
 
 # Services specifications
 
-**This page lists the services specification for our cloud services. The services specification is incorporated as an appendix to the cloud services agreement. Services are prices in accordance with our [price list](/administer-science/prices/pricelist).**
+**This page lists the HUNT Cloud Services Specifications. The specifications are incorporated as an appendix to the cloud services agreement, and services are priced in accordance with our [price list](/administer-science/prices/pricelist).**
 
 [[toc]]
 

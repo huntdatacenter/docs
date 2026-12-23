@@ -8,7 +8,7 @@ description: This page holds the current price list for HUNT Cloud.
 
 # Price list
 
-**This page lists the prices for our cloud services. The price list is incorporated as an appendix to cloud services agreement, and costs are metered and billed in accordance with our [services specifications](/administer-science/services/specifications).**
+**This page lists the prices for our cloud services. The price list is incorporated as an appendix to the cloud services agreement, and costs are metered and billed in accordance with our [services specifications](/administer-science/services/specifications).**
 
 [[toc]]
 
