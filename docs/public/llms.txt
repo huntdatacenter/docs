@@ -36,7 +36,11 @@
 - [Service desk for administrators](https://docs.hdc.ntnu.no/administer-science/service-desk/): service orders for labs, data spaces and organizations.
 - [Start here](https://docs.hdc.ntnu.no/administer-science/start-here/): introduction to labs, users, agreements, finance and data administration.
 - [Services](https://docs.hdc.ntnu.no/administer-science/services/): overview, specifications, machine types and responsiveness of the cloud services.
-- [Prices](https://docs.hdc.ntnu.no/administer-science/prices/): price overview, price list, estimator, examples, budgeting and cost saving.
+- [Prices](https://docs.hdc.ntnu.no/administer-science/prices/): entry point for pricing information, including price list, estimator, examples, budgeting and cost saving.
+- [Price list](https://docs.hdc.ntnu.no/administer-science/prices/pricelist): current prices for compute, storage and administration services (v5.1 PDF); includes machine-readable formats with all price data.
+  - [CSV](https://assets.hdc.ntnu.no/assets/prices/v5/hunt-cloud-price-list-5-1.csv): machine-readable tabular data (~13 KB).
+  - [JSON](https://assets.hdc.ntnu.no/assets/prices/v5/hunt-cloud-price-list-5-1.json): machine-readable structured data (~41 KB).
+- [Price examples](https://docs.hdc.ntnu.no/administer-science/prices/examples): yearly cost examples for epidemiology, genomics, machine learning and data archives.
 - [Data administration](https://docs.hdc.ntnu.no/administer-science/data/): data administration at lab and data space level, including the tape service.
 - [Administrative agreements](https://docs.hdc.ntnu.no/administer-science/agreements/): overview, downloads and FAQ for the administrative agreement framework.
 - [Scientific access](https://docs.hdc.ntnu.no/administer-science/scientific-access/): agreements required for scientific centers and groups to enable HUNT Cloud resources.

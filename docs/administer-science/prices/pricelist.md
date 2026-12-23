@@ -27,10 +27,10 @@ Head over to our [price calculator](/administer-science/prices/calculator) to ta
 
 | **Content** | **Type** | **File** |
 | ---- | ---- | ---- |
-| HUNT Cloud Price List (v5.1) | PDF | [hunt-cloud-price-list-5-1.pdf](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-5-1.pdf) |
 | HUNT Cloud Price List (v5.1) | CSV* | [hunt-cloud-price-list-5-1.csv](https://assets.hdc.ntnu.no/assets/prices/v5/hunt-cloud-price-list-5-1.csv) |
+| HUNT Cloud Price List (v5.1) | JSON* | [hunt-cloud-price-list-5-1.json](https://assets.hdc.ntnu.no/assets/prices/v5/hunt-cloud-price-list-5-1.json) |
 
-*) The current CSV version do not contain prices for transport services, hourly based services and tape services.
+*) The current CSV and JSON versions do not contain prices for transport services, hourly based services and tape services.
 
 ## Updates
 
@@ -45,7 +45,7 @@ The price list will be updated from time to time.
 
 | **Version** | **Type** | **Announced** | **Effective** |
 | - | - | - | - |
-| [HUNT Cloud Price List v5.1](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-5-1.pdf) (PDF) | Minor | 2025-04-20 | 2025-04-20 |
+| [HUNT Cloud Price List v5.1](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-5-1.pdf) (PDF) | Minor | 2026-04-18 | 2026-04-18 |
 | [HUNT Cloud Price List v5.0](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-5-0.pdf) (PDF) | MAJOR | 2025-07-01 | 2025-10-01 |
 | [HUNT Cloud Price List v4.5](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-4-5.pdf) (PDF) | Minor | 2025-05-08 | 2025-05-08 |
 | [HUNT Cloud Price List v4.4](https://assets.hdc.ntnu.no/assets/prices/hunt-cloud-price-list-4-4.pdf) (PDF) | Minor | 2025-02-15 | 2025-02-15 |
