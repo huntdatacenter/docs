@@ -23,7 +23,7 @@ head:
 
 ## Authoritative version
 
-::: tip Authoritative version
+::: tip Current version
 
 [HUNT Cloud Services Specifications](/administer-science/services/specifications/hunt-cloud-services-specifications.pdf) (PDF)
 
