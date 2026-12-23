@@ -2,7 +2,7 @@
 title: "Services specifications: Transfer"
 description: "Transfer section of the HUNT Cloud Services Specifications (HCC-DOC101)."
 category: Services
-outline: 2
+outline: [2, 2]
 head:
   - - link
     - rel: alternate

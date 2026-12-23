@@ -2,7 +2,7 @@
 title: "Services specifications: Compute"
 description: "Compute section of the HUNT Cloud Services Specifications (HCC-DOC101)."
 category: Services
-outline: 2
+outline: [2, 2]
 head:
   - - link
     - rel: alternate
