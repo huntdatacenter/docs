@@ -4,6 +4,15 @@ category: Services
 outline: 2
 permalink: /administer-science/services/specifications
 description: This page gives the official Cloud services specifications.
+head:
+  - - link
+    - rel: alternate
+      type: text/markdown
+      href: /administer-science/services/specifications.md
+  - - link
+    - rel: alternate
+      type: application/pdf
+      href: https://assets.hdc.ntnu.no/assets/services/hunt-cloud-services-specifications-3-1.pdf
 ---
 
 # Services specifications
