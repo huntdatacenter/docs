@@ -4,6 +4,11 @@ category: HUNT Cloud
 permalink: /administer-science/prices/pricelist
 outline: 2
 description: This page holds the current price list for HUNT Cloud.
+head:
+  - - link
+    - rel: alternate
+      type: application/pdf
+      href: /administer-science/prices/pricelist/hunt-cloud-price-list-5-1.pdf
 ---
 
 # Price list
