@@ -386,6 +386,11 @@ code {
   box-decoration-break: clone;
 }
 
+/* Fix unequal top/bottom padding in VitePress custom blocks */
+.custom-block {
+  padding: 16px !important;
+}
+
 /* set logo width on widescreen mode of phones */
 @media (max-width: --mq-narrow) {
   .customiframe {
