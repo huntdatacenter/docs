@@ -254,7 +254,7 @@ Instance shelving allows you to stop an instance without having it consume compu
 * **Who can order:** Lab leaders and lab coordinators.
 * **Required information**: lab name and machine name.
 * **Expected response time:** Days.
-* **Cost:** During unshelving a machine will be started with same [machine type](/administer-science/services/machine-types#compute-optimized-machine-types) as before shelving
+* **Cost:** During unshelving a machine will be started with same [machine type](/administer-science/services/machine-types#cpu-machine-types) as before shelving
 
 ### Unshelve machine order
 
