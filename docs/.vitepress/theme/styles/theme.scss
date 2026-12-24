@@ -61,6 +61,20 @@ code {
   box-decoration-break: clone;
 }
 
+/* Equalise spacing inside custom blocks (plain boxes, tips, etc.) */
+.custom-block > :first-child {
+  margin-top: 0 !important;
+}
+
+.custom-block > :last-child {
+  margin-bottom: 0 !important;
+}
+
+/* Fix unequal top/bottom padding in VitePress custom blocks */
+.custom-block {
+  padding: 16px !important;
+}
+
 @media (max-width: 719px) {
   .logo {
     height: auto;
