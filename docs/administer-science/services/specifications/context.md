@@ -21,7 +21,7 @@ head:
 - [Summary](#summary)
 - [Roles](#roles)
 
-::: tip Version
+::: plain
 
 This page is part of the agent friendly version of HUNT Cloud's [Services specifications](/administer-science/services/specifications). The current version is revision 3.1 from 2026-08-26. [Authoritative PDF version](/administer-science/services/specifications/hunt-cloud-services-specifications-3-1.pdf). [Markdown](/administer-science/services/specifications/context.md){download} version of this page.
 
