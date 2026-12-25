@@ -33,7 +33,7 @@ You. The decision to choose a WHITE, ORANGE or BLUE subscription level is fully 
 
 ### Are entry machines metered?
 
-No. Entry machines are the machines we use to control the user management and security updates in individual labs. These are mandatory and the cost is included in lab subscription fees. You should -not- include the cost for these machines in your [price calculator](/administer-science/prices/calculator) estimates.
+No. Entry machines are the machines we use to control the user management and security updates in individual labs. These are mandatory and the cost is included in lab subscription fees. You should -not- include the cost for these machines in your [price estimator](/administer-science/prices/estimator) estimates.
 
 ### Can we upsize a commitment machine with on-demand resources?
 
@@ -50,7 +50,7 @@ On-demand resources runs until a deactivation notice from the a lab user. To sav
 
 ### Which terabyte price will each lab pay for their storage?
 
-Each lab pay the mean terabyte price for your data space. We automatically calculate the volume discount for your data space and use this set the mean terabyte price for your data space. For details, see the meter, cost and billing section under the Store chapter in the [services specification](/administer-science/services/specifications) and the Store section in the [price list](/administer-science/prices/pricelist), or test for yourself in the [price calculator](/administer-science/prices/calculator).
+Each lab pay the mean terabyte price for your data space. We automatically calculate the volume discount for your data space and use this set the mean terabyte price for your data space. For details, see the meter, cost and billing section under the Store chapter in the [services specification](/administer-science/services/specifications) and the Store section in the [price list](/administer-science/prices/pricelist), or test for yourself in the [price estimator](/administer-science/prices/estimator).
 
 ### Why is one terabyte the minimum storage allocation?
 

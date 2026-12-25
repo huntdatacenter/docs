@@ -12,8 +12,8 @@ description: This page gives an introduction to the pricing of services in HUNT 
 
 [[toc]]
 
-::: tip Pricing calculator
-Head over to our [pricing calculator](/administer-science/prices/calculator) to estimate the cost for your scientific environments.
+::: tip Price estimator
+Head over to our [price estimator](/administer-science/prices/estimator) to estimate the cost for your scientific environments.
 :::
 
 ## Context

@@ -16,7 +16,7 @@ For the record, all prices in the examples are listed as VAT exclusive in NOK fr
 
 ::: tip Estimate your specific cost
 
-Head over to our [pricing estimator](/administer-science/prices/estimator) to calculate the cost for your specific scientific environment, and do not hesitate to [contact us](/contact) for assistance.
+Head over to our [price estimator](/administer-science/prices/estimator) to calculate the cost for your specific scientific environment, and do not hesitate to [contact us](/contact) for assistance.
 
 :::
 

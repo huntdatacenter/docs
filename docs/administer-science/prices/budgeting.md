@@ -17,7 +17,7 @@ First, It may be difficult to translate your experiments and ideas into concrete
 
 ::: tip
 
-Check our [price estimator](/administer-science/prices/calculator) and [price examples](/administer-science/prices/examples) to aid your budgeting effort.
+Check our [price estimator](/administer-science/prices/estimator) and [price examples](/administer-science/prices/examples) to aid your budgeting effort.
 
 :::
 

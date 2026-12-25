@@ -906,10 +906,6 @@ function sidebarAdministerScience() {
           text: "Pricelist",
           link: "/administer-science/prices/pricelist",
         },
-        // {
-        //   text: "Calculator",
-        //   link: "/administer-science/prices/calculator",
-        // },
         {
           text: "Price estimator",
           link: "/administer-science/prices/estimator",

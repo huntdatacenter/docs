@@ -61,7 +61,7 @@ Your lab leader or lab coordinator chooses the initial size of the home machine 
 ::: details Lab order resources
 
 * [HUNT Cloud Services Specification](/administer-science/services/specifications) specifies the Lab services and individual resource services details.
-* [HUNT Cloud Price calculator](/administer-science/prices/calculator) exemplifies the Lab subscription cost and the cost for individual services.
+* [HUNT Cloud Price estimator](/administer-science/prices/estimator) exemplifies the Lab subscription cost and the cost for individual services.
 * [HUNT Cloud Price list](/administer-science/prices/pricelist) specifies individual prices for the Lab subscription and individual services.
 * [HUNT Cloud Machine types](/administer-science/services/machine-types) lists available machine types that can be deployed either as home machines or additional machines to the lab.
 * [HUNT Cloud Lab order](/administer-science/agreements/downloads#lab-order)

@@ -19,7 +19,7 @@ head:
 
 ::: plain
 
-Head over to our [price calculator](/administer-science/prices/calculator) to tailor cost estimates for your desired configuration, or visit our [price examples](/administer-science/prices/examples) for commonly used configurations.
+Head over to our [price estimator](/administer-science/prices/estimator) to tailor cost estimates for your desired configuration, or visit our [price examples](/administer-science/prices/examples) for commonly used configurations.
 
 :::
 
