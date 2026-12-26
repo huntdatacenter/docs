@@ -656,9 +656,9 @@ request_lab_leader_role:
   requirements:
     [
       "<b>Who can order:</b> Data space leaders and data space compliance officers.",
-      "<b>Required attachment</b>: A new <a href'/administer-science/agreements/downloads/#lab-order' target='_blank'>signed lab order</a>.",
+      "<b>Required attachment</b>: A new <a href='/administer-science/agreements/downloads/#lab-order' target='_blank'>signed lab order</a>.",
       "<b>Expected delivery time:</b> Days.",
-      "<b>Cost:</b> Included in your data space subscription.",
+      "<b>Cost:</b> Included in your lab subscription.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
   attachments: []
@@ -703,11 +703,11 @@ request_new_invoice_profile:
 request_update_of_existing_invoice:
   title: "Request update of existing invoice profile"
   template:
-    subject: "Update invoice profile - {{ dataspace }}"
+    subject: "Update invoice profile - {{ labname }}"
     body: |
       Hi HUNT Cloud team,
 
-      I would like to update our existing invoice profile for our dataspace.
+      I would like to update our existing invoice profile for our lab.
 
       I have attached an updated signed invoice profile to this email that holds the correct invoice information.
 
@@ -719,20 +719,20 @@ request_update_of_existing_invoice:
   fields:
     [
       {
-        label: "Dataspace name",
-        key: "dataspace",
+        label: "Lab name",
+        key: "labname",
         pattern: "[-a-z0-9]{3,}",
-        hint: "Data space name should include only lowercase letters a-z, 0-9, or dash.",
+        hint: "Lab name should include only lowercase letters a-z, 0-9, or dash.",
         autocapitalize: "off",
         field: "textfield",
       },
     ]
   requirements:
     [
-      "<b>Who can order:</b> Data space leaders and data space financial officers.",
-      "<b>Required attachment</b>: A new <a href='/administer-science/agreements/downloads/#invoice-profile' target='_blank'>signed invoice agreemnent</a>.",
+      "<b>Who can order:</b> Lab leaders and lab coordinators.",
+      "<b>Required attachment</b>: A new <a href='/administer-science/agreements/downloads/#invoice-profile' target='_blank'>signed invoice profile</a>.",
       "<b>Expected delivery time:</b> Days.",
-      "<b>Cost:</b> Included in your data space subscription.",
+      "<b>Cost:</b> Included in your lab subscription.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
   attachments: []
@@ -832,8 +832,8 @@ request_lab_transfer:
     ]
   requirements:
     [
-      "<b>Who can order:</b> Data space leaders and compliance adminsitrators",
-      "<b>Required attachment</b>: A <a href='/administer-science/agreements/downloads/#lab-transfer-order' target='blank'> signed lab transfer order</a>.",
+      "<b>Who can order:</b> Data space leaders and compliance administrators",
+      "<b>Required attachment</b>: A <a href='/administer-science/agreements/downloads/#lab-transfer-order' target='_blank'> signed lab transfer order</a>.",
       "<b>Optional attachment</b>: A <a href='/administer-science/agreements/downloads/#invoice-profile' target='_blank'> signed invoice profile</a> ",
       "<b>Expected delivery time:</b> Days.",
       "<b>Cost:</b> Included in your data space subscription.",
@@ -907,7 +907,7 @@ request_access_new_user:
     [
       "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Required attachment</b>: <a href='/administer-science/agreements/downloads/#user-agreement' target='_blank'>A signed user agreement</a>.",
-      "<b>Expected response time:</b> One week.",
+      "<b>Expected response time:</b> Days.",
       "<b>Expected delivery:</b> Lab keys and VPN certificate.",
       "<b>Cost:</b> Included in your lab subscription.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
@@ -994,7 +994,7 @@ reactivate_lab_user:
     [
       "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Required attachment</b>: <a href='/administer-science/agreements/downloads/#user-agreement' target='_blank'>A new user agreement</a>.",
-      "<b>Expected response time:</b> One week.",
+      "<b>Expected response time:</b> Days.",
       "<b>Expected delivery:</b> Lab keys and VPN certificate.",
       "<b>Cost:</b> Included in your lab subscription.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
@@ -1548,7 +1548,7 @@ request_machine_shelving:
     [
       "<b>Required information</b>: lab name and machine name.",
       "<b>Expected response time:</b> Days.",
-      "<b>Cost:</b> No compute cost during shelved time.",
+      "<b>Cost:</b> No cost for the machine while shelved, but attached storage will still be billed.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
   attachments: []
@@ -1662,7 +1662,7 @@ request_machine_unshelving:
       "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Required information</b>: lab name and machine name.",
       "<b>Expected response time:</b> Days.",
-      "<b>Cost:</b> During unshelving a machine will be started with same <a href='/services/machine-types/#compute-optimized-machine-types' target='_blank'>machine type</a> as before shelving",
+      "<b>Cost:</b> Unshelved machines will be started and metered with the same machine type as before the shelving.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
   attachments: []
@@ -1710,7 +1710,7 @@ request_machine_deletion:
       "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Required information</b>: lab name and machine name.",
       "<b>Expected response time:</b> Days.",
-      "<b>Cost:</b> No additional costs.",
+      "<b>Cost:</b> Machine costs for compute and attached storage will stop on the date we receive the deletion order.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
   attachments: []

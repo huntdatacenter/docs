@@ -98,7 +98,19 @@ Click the button below to update lab leader roles for labs attached to your data
 * **Who can order:** Data space leaders and data space compliance officers.
 * **Required attachment**: A new [signed lab order](/administer-science/agreements/downloads#lab-order).
 * **Expected delivery time:** Days.
-* **Cost:** Included in your data space subscription.
+* **Cost:** Included in your lab subscription.
+
+
+### Update lab coordinator role
+
+Click the button below to update the [lab coordinator](/administer-science/roles#lab-coordinator) role for a lab attached to your data space.
+
+<SDButton form="request_coordinator_update" />
+
+* **Who can order:** Lab leaders.
+* **Required attachment**: None.
+* **Expected delivery time:** Days.
+* **Cost:** Included in your lab subscription.
 
 
 
@@ -145,18 +157,6 @@ Lab users are deactivated on request or after 180 inactive days. Lab leaders and
 * **Expected delivery:** Lab keys and VPN certificate.
 * **Next step:** [Prepare your key transfer](/do-science/lab-access/).
 * **Cost:** Included in your lab subscription.
-
-### Update lab coordinator role
-
-Click the button below to update the [lab coordinator](/administer-science/roles#lab-coordinator) role for a lab attached to your data space.
-
-<SDButton form="request_coordinator_update" />
-
-* **Who can order:** Lab leaders.
-* **Required attachment**: None.
-* **Expected delivery time:** Days.
-* **Cost:** Included in your lab subscription.
-
 
 ### Renew lab user agreement
 
@@ -238,9 +238,9 @@ Instance shelving allows you to stop an instance without having it consume compu
 <SDButton form="request_machine_shelving" />
 
 * **Who can order:** Lab leaders and lab coordinators.
-* **Required information**: lab name and machine name.
+* **Required information**: Lab name and machine name.
 * **Expected response time:** Days.
-* **Cost:** During unshelving a machine will be started with same [machine type](/administer-science/services/machine-types#cpu-machine-types) as before shelving
+* **Cost:** No cost for the machine while shelved, but attached storage will still be billed.
 
 ### Unshelve machine order
 
@@ -248,22 +248,27 @@ This form serves for unshelving a machine after it has been shelved.
 
 <SDButton form="request_machine_unshelving" />
 
+* **Who can order:** Lab leaders and lab coordinators.
+* **Required information**: Lab name and machine name.
+* **Expected response time:** Days.
+* **Cost:** Unshelved machines will be started and metered with the same machine type as before the shelving.
+
 ### Delete a machine
 
-Click the button below to order a machine deletion.
+Click the button below to order a machine deletion. Note that once a machine is deleted, it can not be recreated.
 
 <SDButton form="request_machine_deletion" />
+
+* **Who can order:** Lab leaders and lab coordinators.
+* **Required information**: Lab name and machine name.
+* **Expected response time:** Days.
+* **Cost:** Machine costs for compute and attached storage will stop on the date we receive the deletion order.
 
 ::: danger
 
 Once data on your machine is deleted, it can not be recreated. You must ensure that you have exported all data that you intend to preserve from the machine **before** you order the machine deletion. [Contact us](/contact) if you need guidance with this work.
 
 :::
-
-* **Who can order:** Lab leaders and lab coordinators.
-* **Required information**: lab name and machine name.
-* **Expected response time:** Days.
-* **Cost:** No additional costs.
 
 
 ## Store
@@ -275,7 +280,7 @@ You may expand the existing storage volumes inside your lab up to a maximum of 2
 <SDButton form="request_expand_existing_volume" />
 
 * **Who can order:** Lab leaders and lab coordinators.
-* **Required information**: lab name, machine name, volume name and intended size.
+* **Required information**: Lab name, machine name, volume name and intended size.
 * **Expected response time:** One week. The volume expansion requires a machine restart that needs to be scheduled 9-11am on a workday.
 * **Expected delivery:** Increased storage capacity.
 * **Cost:** New storage is included in your total storage plan.
@@ -345,7 +350,7 @@ You may downsize the existing storage volumes inside your lab. We will need sepa
 <SDButton form="request_downsize_existing_volume" />
 
 * **Who can order:** Lab leaders and lab coordinators.
-* **Required information**: lab name, machine name, volume name and intended size.
+* **Required information**: Lab name, machine name, volume name and intended size.
 * **Expected response time:** One week. The volume downsize requires a machine restart that needs to be scheduled 9-11 AM on a workday.
 * **Expected delivery:** Decreased storage capacity.
 * **Cost:** As per your total storage plan.
@@ -357,7 +362,7 @@ You may add new volumes to your lab machines. We will need separate orders for e
 <SDButton form="request_new_storage_volume" />
 
 * **Who can order:** Lab leaders and lab coordinators.
-* **Required information**: lab name, machine name, volume name and total size in terabytes.
+* **Required information**: Lab name, machine name, volume name and total size in terabytes.
 * **Expected response time:** One week. The volume expansion requires a machine restart that needs to be scheduled 9-11 am CET on a workday.
 * **Expected delivery:** New storage volume attached (mounted) to your lab machine.
 * **Cost:** New storage is included in your total storage plan.
@@ -431,7 +436,7 @@ Once data on volume is deleted, it can not be recreated. You must ensure that yo
 :::
 
 * **Who can order:** Lab leaders.
-* **Required information**: lab name, machine name, volume name.
+* **Required information**: Lab name, machine name, volume name.
 * **Expected response time:** Days
 * **Cost:** No additional costs.
 
@@ -544,7 +549,7 @@ Click the button below to add a new invoice profile to your data space. Use this
 * **Cost:** Included in your data space subscription.
 
 
-### Update invoice profile
+### Update existing invoice profile
 
 Click the button below to update an existing invoice profile in your lab. Use this is you want to update your account information, update your financial contact etc.
 
