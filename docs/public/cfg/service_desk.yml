@@ -164,7 +164,7 @@ cost_query:
 
 ### Data Space orders
 request_new_lab:
-  title: "Request a new lab"
+  title: "Order a new lab"
   template:
     subject: "New lab order - {{ lab_name }}"
     body: |
@@ -365,7 +365,7 @@ request_new_lab:
   attachments: []
 
 request_lab_deletion:
-  title: "Request a lab deletion"
+  title: "Order a lab deletion"
   template:
     subject: "Lab deletion order - {{ labname }} @ {{ dataspace }}"
     body: |
@@ -427,7 +427,7 @@ request_lab_deletion:
   attachments: []
 
 request_external_import_kista:
-  title: "Request an external import kista"
+  title: "Order an external import kista"
   template:
     subject: "External import kista order - {{ external_organization }} to {{ labname }}"
     body: |
@@ -478,7 +478,7 @@ request_external_import_kista:
   attachments: []
 
 request_external_export_kista:
-  title: "Request an external export kista"
+  title: "Order an external export kista"
   template:
     subject: "External export kista order - {{ labname }} to {{ external_organization }}"
     body: |
@@ -529,7 +529,7 @@ request_external_export_kista:
   attachments: []
 
 request_network_opening:
-  title: "Request a network opening"
+  title: "Order a network opening"
   template:
     subject: "Network opening - {{ labname }}"
     body: |
@@ -620,7 +620,7 @@ update_data_space_administrator_role:
   attachments: []
 
 request_lab_leader_role:
-  title: "Request update of lab leader role"
+  title: "Update lab leader role"
   template:
     subject: "Update lab leader role - {{ labname }} in {{ dataspace }}"
     body: |
@@ -663,7 +663,7 @@ request_lab_leader_role:
   attachments: []
 
 request_new_invoice_profile:
-  title: "Request a new invoice profile"
+  title: "Order a new invoice profile"
   template:
     subject: "Update invoice profile - {{ dataspace }}"
     body: |
@@ -700,7 +700,7 @@ request_new_invoice_profile:
   attachments: []
 
 request_update_of_existing_invoice:
-  title: "Request update of existing invoice profile"
+  title: "Update existing invoice profile"
   template:
     subject: "Update invoice profile - {{ labname }}"
     body: |
@@ -875,7 +875,7 @@ request_organizational_access:
 ### Lab orders
 
 request_access_new_user:
-  title: "Request lab access for a new user"
+  title: "Order lab access for a new user"
   template:
     subject: "New labuser - {{ username }} @ {{ lab_name }}"
     body: |
@@ -914,7 +914,7 @@ request_access_new_user:
   attachments: ["A signed user agreement. (.pdf)"]
 
 request_lab_user_deactivation:
-  title: "Request lab user deactivation"
+  title: "Order a lab user deactivation"
   template:
     subject: "Deactivate lab user - {{ username }} @ {{ lab_name }}"
     body: |
@@ -962,7 +962,7 @@ request_lab_user_deactivation:
   attachments: []
 
 reactivate_lab_user:
-  title: "Request lab user reactivation"
+  title: "Order a lab user reactivation"
   template:
     subject: "Reactivate lab user - {{ username }} @ {{ lab_name }}"
     body: |
@@ -1047,7 +1047,7 @@ request_renew_user_agreement:
   attachments: ["A signed user agreement (.pdf)."]
 
 request_machine_size_update:
-  title: "Request a machine size update"
+  title: "Order a machine size update"
   template:
     subject: "Update machine size - {{ lab_name }}"
     body: |
@@ -1201,7 +1201,7 @@ request_machine_size_update:
   attachments: []
 
 request_new_cpu:
-  title: "Request a new lab machine"
+  title: "Order a new lab machine"
   template:
     subject: "New CPU machine - {{ lab_name }}"
     body: |
@@ -1313,7 +1313,7 @@ request_new_cpu:
   attachments: []
 
 request_new_gpu:
-  title: "Request a new GPU machine"
+  title: "Order a new GPU machine"
   template:
     subject: "New GPU machine - {{ lab_name }}"
     body: |
@@ -1508,7 +1508,7 @@ request_blue_fleet:
   attachments: []
 
 request_machine_shelving:
-  title: "Request a shelving of a machine"
+  title: "Order a shelving of a machine"
   template:
     subject: "Shelve machine - {{ vm_name }} @ {{ lab_name }}"
     body: |
@@ -1553,7 +1553,7 @@ request_machine_shelving:
   attachments: []
 
 request_machine_unshelving:
-  title: "Request an unshelving of a machine"
+  title: "Order an unshelving of a machine"
   template:
     subject: "Unshelve machine - {{ vm_name }} @ {{ lab_name }}"
     body: |
@@ -1667,7 +1667,7 @@ request_machine_unshelving:
   attachments: []
 
 request_machine_deletion:
-  title: "Request a deletion of a machine"
+  title: "Order a deletion of a machine"
   template:
     subject: "Machine deletion - {{ vm_name }} @ {{ lab_name }}"
     body: |
@@ -1715,7 +1715,7 @@ request_machine_deletion:
   attachments: []
 
 request_expand_existing_volume:
-  title: "Request storage volume expansion"
+  title: "Order a storage volume expansion"
   template:
     subject: "Storage volume expansion - {{ lab_name }}"
     body: |
@@ -1815,7 +1815,7 @@ request_expand_existing_volume:
   attachments: []
 
 request_downsize_existing_volume:
-  title: "Request storage volume downsize"
+  title: "Order a storage volume downsize"
   template:
     subject: "Storage volume downsize - {{ lab_name }}"
     body: |
@@ -1906,7 +1906,7 @@ request_downsize_existing_volume:
   attachments: []
 
 request_new_storage_volume:
-  title: "Request a new storage volume"
+  title: "Order a new storage volume"
   template:
     subject: "New storage volume - {{ lab_name }}"
     body: |
@@ -1991,7 +1991,7 @@ request_new_storage_volume:
   attachments: []
 
 request_volume_deletion:
-  title: "Request a volume deletion"
+  title: "Order a volume deletion"
   template:
     subject: "Volume deletion - {{ lab_name }}"
     body: |
@@ -2050,7 +2050,7 @@ request_volume_deletion:
   attachments: []
 
 request_internal_kista:
-  title: "Request an internal kista"
+  title: "Order an internal kista"
   template:
     subject: "Internal kista order - {{ labname }}"
     body: |
@@ -2098,7 +2098,7 @@ request_internal_kista:
   attachments: ["Signed internal kista order file (.pdf)"]
 
 request_coordinator_update:
-  title: "Request update of lab coordinator role"
+  title: "Update lab coordinator role"
   template:
     subject: "Update lab coordinator role - {{ lab_name }}"
     body: |
@@ -2851,10 +2851,11 @@ request_tape_backup:
 
   requirements:
     [
-      "<b>Who can order:</b> Lab leader or coordiator.",
+      "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Required information:</b> Size of dataset and retention period.",
-      "<b>Expected response time:</b> Weeks.",
-      "<b>Cost:</b> As per our <a href='https://docs.hdc.ntnu.no/administer-science/prices/pricelist/#current' target='_blank'>price list</a>.",
+      "<b>Expected delivery time:</b> Weeks.",
+      "<b>Expected delivery:</b> Data on duplicated encrypted tapes stored in HUNT Cloud's facilities.",
+      "<b>Cost:</b> As specified in the <a href='https://docs.hdc.ntnu.no/administer-science/services/specifications/' target='_blank'>Services specifications</a> and <a href='https://docs.hdc.ntnu.no/administer-science/prices/pricelist/#current' target='_blank'>Price list</a>.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
   attachments: []
