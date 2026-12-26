@@ -7,7 +7,7 @@ description: If you run into any issues, please send us an email or chat with us
 
 # Contact us
 
-**Use the options below to find the right channel for your request.**
+**Your science matters to us. Whether you need support, want to learn more about our services, or have feedback to share, choose the channel below that works best for you.**
 
 !["Victorian mailbox in red and yellow."](./images/hunt-cloud_mailbox_250.jpg)
 
@@ -19,7 +19,7 @@ Click the "Contact HUNT Cloud" button to reach us for information, discuss how y
 
 ### Service desk for active users
 
-::: tip Faster response
+::: plain
 
 To speed up your answers and deliveries, check if your request is predefined in our service desks for [do science](/do-science/service-desk/) and [administer science](/administer-science/service-desk/).
 
