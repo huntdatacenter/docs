@@ -36,7 +36,16 @@ Click on the blue button below to request HUNT Cloud access for your organizatio
 We are happy to guide you and answer any questions during this processes, so don't hesitate to [contact us](/contact) if you need assistance.
 :::
 
+### Update organizational representative role
 
+Click the button below to **Update organizational representative role** for your organization.
+
+<SDButton form="request_update_organizational_rep" />
+
+* **Who can order:** Organizational representatives.
+* **Required attachment:** None.
+* **Expected delivery time:** Days.
+* **Cost:** None.
 
 ## Tingweek
 

@@ -2649,6 +2649,59 @@ request_mobaxterm_file:
     ]
   attachments: []
 
+request_update_organizational_rep:
+  title: "Update organizational representative role"
+  template:
+    subject: "Update organizational representative - {{ name }} @ {{ organization }}"
+    body: |
+      Hi HUNT Cloud team,
+
+      I would like to update our organizational representative.
+
+      ---
+      Organization: {{ organization }}
+      Representative name: {{ name }}
+      Representative email: {{ email }}
+      Representative type: {{ rep_type }}
+      ---
+
+      Kind regards,
+
+  fields:
+    [
+      {
+        label: "Organization name",
+        key: "organization",
+        pattern: "[-a-z0-9]{3,}",
+        hint: "Organization name should include only lowercase letters a-z, 0-9, or dash.",
+        autocapitalize: "off",
+        field: "textfield",
+      },
+      { label: "Representative name", key: "name", field: "textfield" },
+      { label: "Representative email", key: "email", pattern: "[^@]+@[^@]+\\.[^@]+", field: "textfield" },
+      {
+        label: "Representative role",
+        key: "rep_type",
+        field: "autocompleteone",
+        options:
+          [
+            { text: "Signatory", value: "Signatory" },
+            { text: "Administrator", value: "Administrator" },
+            { text: "Security officer", value: "Security officer" },
+            { text: "Privacy officer", value: "Privacy officer" },
+          ],
+      },
+    ]
+  requirements:
+    [
+      "<b>Who can order:</b> Organizational representatives.",
+      "<b>Required attachment:</b> None.",
+      "<b>Expected delivery time:</b> Days.",
+      "<b>Cost:</b> None.",
+      "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
+    ]
+  attachments: []
+
 request_update_lagtun_rep:
   title: "Update Tingweek representative"
   template:
