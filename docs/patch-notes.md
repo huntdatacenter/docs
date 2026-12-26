@@ -106,7 +106,7 @@ We have introduced two new GPU series from NVIDIA in 2025-Q1.
 
 **Documentation updates**
 
-We have been updating our [tools](/do-science/tools/) section in do science guides. The changes range from simple text adjustments to updating code. If you think we are missing an important guide or a guide is not working as expected, please give us feedback via this [contact form](/about/contact).
+We have been updating our [tools](/do-science/tools/) section in do science guides. The changes range from simple text adjustments to updating code. If you think we are missing an important guide or a guide is not working as expected, please give us feedback via this [contact form](/contact).
 
 <h3>Minor changes</h3>
 

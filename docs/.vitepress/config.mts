@@ -67,7 +67,6 @@ export default defineConfig({
       "/do-science/": sidebarDoScience(),
       "/administer-science/": sidebarAdministerScience(),
       "/govern-science/": sidebarGovernScience(),
-      "/about/": sidebarAbout(),
       "/ipv4/": [
         {
           text: "IP Address",
@@ -180,7 +179,7 @@ function sidebarCommon() {
         { text: "Do science", link: "/do-science/" },
         { text: "Administer science", link: "/administer-science/" },
         { text: "Govern science", link: "/govern-science/" },
-        { text: "About", link: "/about/" },
+        { text: "About", link: "https://about.hdc.ntnu.no/" },
       ],
     },
   ]
@@ -1075,7 +1074,7 @@ function sidebarGovernScience() {
       collapsed: true,
       items: [
         {
-          text: "Overview",
+          text: "Introduction",
           link: "/govern-science/tingweek/",
         },
         {
@@ -1191,104 +1190,4 @@ function sidebarGovernScience() {
   ]
 }
 
-function sidebarAbout() {
-  return [
-    {
-      text: "About HUNT Cloud",
-      collapsed: false,
-      link: "/about/",
-      items: [
-        {
-          text: "Welcome",
-          link: "/about/",
-        },
-        {
-          text: "Contact",
-          link: "/about/contact",
-        },
-      ],
-    },
-    //{
-    //  text: "Team",
-    //  collapsed: true,
-    //  link: "/about/team/",
-    //  items: [
-    //    {
-    //      text: "Introduction",
-    //      link: "/about/team/",
-    //    },
-    //  ],
-    //},
-    // {
-    //   text: "Values",
-    //   collapsed: true,
-    //   items: [
-    //     {
-    //       text: "Introduction",
-    //       link: "/about/values/"
-    //     },
-    //     {
-    //       text: "Vision",
-    //       link: "/about/values/vision",
-    //     },
-    //   ]
-    // },
-    // {
-    //   text: "Activities",
-    //   collapsed: true,
-    //   items: [
-    //     {
-    //       text: "Introduction",
-    //       link: "/about/activities/"
-    //     },
-    //   ]
-    // },
-    {
-      text: "Illustrations",
-      collapsed: true,
-      link: "/about/illustrations/",
-      items: [
-        {
-          text: "Introduction",
-          link: "/about/illustrations/",
-        },
-        {
-          text: "Scenery",
-          link: "/about/illustrations/scenery",
-        },
-        {
-          text: "Objects",
-          link: "/about/illustrations/objects",
-        },
-        {
-          text: "Characters",
-          link: "/about/illustrations/characters",
-        },
-        {
-          text: "FAQ",
-          link: "/about/illustrations/faq",
-        },
-      ],
-    },
-    // {
-    //   text: "History",
-    //   collapsed: true,
-    //   items: [
-    //     {
-    //       text: "Introduction",
-    //       link: "/about/history/"
-    //     },
-    //   ]
-    // },
-    // {
-    //   text: "FAQ",
-    //   collapsed: true,
-    //   items: [
-    //     {
-    //       text: "Introduction",
-    //       link: "/about/faq/"
-    //     },
-    //   ]
-    // },
-  ]
-}
+
