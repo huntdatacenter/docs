@@ -20,13 +20,11 @@ head:
 
 **This document describe the security and privacy scope of HUNT Cloud's information security and privacy management systems.**
 
-::: tip Authoritative version
+::: plain
 
-[HUNT Cloud Security and privacy scope](hunt-cloud-security-and-privacy-scope.pdf) (PDF)
+This page is part of the agent friendly version of HUNT Cloud's [Scoping documents](/govern-science/compliance/scoping-documents). The current version is revision 3.8 from 2026-04-13. [Authoritative PDF version](hunt-cloud-security-and-privacy-scope.pdf). [Markdown](/govern-science/compliance/security-and-privacy-scope/index.md){download} version of this page.
 
 :::
-
-This is revision 3.8 of the agent-friendly version of the HUNT Cloud Security and privacy scope from 2026-04-13.
 
 ## Contents
 

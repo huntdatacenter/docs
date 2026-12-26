@@ -20,13 +20,11 @@ head:
 
 **This document describe the scope of HUNT Cloud's quality management systems.**
 
-::: tip Authoritative version
+::: plain
 
-[HUNT Cloud Quality scope](hunt-cloud-quality-scope.pdf) (PDF)
+This page is part of the agent friendly version of HUNT Cloud's [Scoping documents](/govern-science/compliance/scoping-documents). The current version is revision 1.7 from 2026-03-12. [Authoritative PDF version](hunt-cloud-quality-scope.pdf). [Markdown](/govern-science/compliance/quality-scope/index.md){download} version of this page.
 
 :::
-
-This is revision 1.7 of the agent-friendly version of the HUNT Cloud Quality scope from 2026-03-12.
 
 ## Contents
 
