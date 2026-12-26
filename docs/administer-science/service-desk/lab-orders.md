@@ -429,7 +429,7 @@ This form serves for ordering of volume deletion.
 
 <SDButton form="request_volume_deletion" />
 
-* **Who can order:** Lab leaders.
+* **Who can order:** Lab leaders and lab coordinators.
 * **Required information**: Lab name, machine name, volume name.
 * **Expected response time:** Days
 * **Cost:** No additional costs.
