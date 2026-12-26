@@ -568,7 +568,7 @@ request_network_opening:
   attachments: []
 
 update_data_space_administrator_role:
-  title: "Request update of data space administrator role"
+  title: "Update data space administrator role"
   template:
     subject: "Update data space administrator role - {{ labname }}"
     body: |
@@ -782,7 +782,7 @@ request_vat_exemption:
   attachments: []
 
 request_lab_transfer:
-  title: "Request lab transfer between data spaces"
+  title: "Order a lab transfer between data spaces"
   template:
     subject: "Lab transfer between data spaces - {{ labname }}"
     body: |
@@ -2154,7 +2154,7 @@ request_coordinator_update:
 ### Service center
 
 new_data_space:
-  title: "Request a new data space"
+  title: "Order a new data space"
   template:
     subject: "New data space order - {{ service_center }}"
     body: |
