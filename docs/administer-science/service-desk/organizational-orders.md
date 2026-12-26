@@ -22,22 +22,19 @@ It saves you time to send us the request from your **organizational email**. We 
 
 ### Request organizational access to HUNT Cloud
 
-Click on the blue button below to request HUNT Cloud access for your organization. 
-
-Organizational access requires an active Services agreement and data processor agreement between your organization and us. We will use the information you provide in the attachment to generate the agreements and send them to you for signature. 
-
-We are happy to guide you and answer any questions during this processes, so don't hesitate to [contact us](/contact) if you need assistance.
+Click on the blue button below to request HUNT Cloud access for your organization. We will use the information you provide in the attachment to generate the agreements and send them to you for signature. 
 
 <SDButton form="request_organizational_access" />
 
 * **Who can order:** Representatives for the organizational unit that request access.
 * **Required attachment:** [A completed organizational access form.](/administer-science/agreements/downloads#organizational-access-request-form)
-* **Expected response time:** Days.
 * **Expected delivery time:** One week.
-* **Expected delivery:** data processor agreement and Services agreement returned on email ready to be signed.
+* **Expected delivery:** Data processor agreement and Services agreement returned on email ready to be signed.
 * **Cost:** None.
 
-
+::: tip Contact us
+We are happy to guide you and answer any questions during this processes, so don't hesitate to [contact us](/contact) if you need assistance.
+:::
 
 
 
