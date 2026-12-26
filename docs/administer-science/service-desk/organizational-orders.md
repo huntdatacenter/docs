@@ -8,7 +8,7 @@ outline: 2
 
 # Service desk orders for organizations
 
-**This page list predefined service orders for organizations. To place an order, click the blue button and send us a pre-filled email.**
+**This page lists predefined service orders for organizations. To place an order, click the blue button and send us a pre-filled email.**
 
 [[toc]]
 
@@ -17,9 +17,6 @@ outline: 2
 It saves you time to send us the request from your **organizational email**. We use this for identification. Requests from private emails need additional verification that takes longer.
 
 :::
-
-Send us a regular [email](/contact) with your request if you can't find what you are looking for on the this page.
-
 
 ## Organizational access
 
@@ -49,12 +46,12 @@ We are happy to guide you and answer any questions during this processes, so don
 
 ### Update Tingweek representative
 
-Tingweek is the body that appoints time to govern the scientific developments of HUNT Cloud. Organizations may appoint representatives that receive invitations and meeting information on behalf of their organization.
+Security and privacy representatives listed in your organizational agreements will be invited to our Security and privacy ting three times per year. Click on the blue button to update your representatives.
 
 <SDButton form="request_update_lagtun_rep" />
 
-* **Who can order:** Service center administrators.
-* **Required attachment:** Contact information of new representative.
+* **Who can order:** Lab leaders and lab coordinators, data space administrators, and service center representatives.
+* **Required attachment:** Name and email of new representative.
 * **Expected delivery time:** Days.
 * **Cost:** None.
 
@@ -66,7 +63,11 @@ All active HUNT Cloud users will be invited to individual Tings three times per 
 
 * **Who can order:** All data controller administrators.
 * **Expected delivery time:** Days.
-* **Expected response time:** Confirmation of deregistration.
+* **Expected response:** Confirmation of deregistration.
 * **Cost:** Included in your data space subscription.
+
+## General request
+
+Don't find what you are looking for on the predefined orders above? Don't you worry. [Contact us](/contact) for general questions and information on our scientific services and activities.
 
 

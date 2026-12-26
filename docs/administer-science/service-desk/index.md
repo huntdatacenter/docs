@@ -23,12 +23,12 @@ buttons:
 
 # Service desk orders for administrators
 
-**This page list predefined service orders that you can order for labs and data spaces in HUNT Cloud. To place your order, click the blue button and send us a pre-filled email with required information.**
+**This page lists predefined service orders that you can request for labs in HUNT Cloud. To place your order, click the blue button and send us a pre-filled email with required information.**
 
 <NavigationCards :buttons="$frontmatter.buttons" />
 
 
-### Other service desks
+### Service desks for scientists
 
-* [Do science service desk](/do-science/service-desk/). This service desk is aimed at scientists that do analysis in HUNT Cloud and list service orders that can be requested by lab users.
+* [Do science service desk](/do-science/service-desk/). This service desk is for scientists that do analysis in HUNT Cloud and lists service orders that can be requested by lab users.
 

@@ -8,7 +8,7 @@ outline: 2
 
 # Service desk orders for data spaces
 
-**This page list predefined service orders for data space management. To place an order, click the blue button and send us a pre-filled email.**
+**This page lists predefined service orders for data space management. To place an order, click the blue button and send us a pre-filled email.**
 
 [[toc]]
 
@@ -17,8 +17,6 @@ outline: 2
 It saves you time to send us the request from your **organizational email**. We use this for identification. Requests from private emails need additional verification that takes longer.
 
 :::
-
-Send us a regular [email](/contact) with your request if you can't find what you are looking for on the this page.
 
 ## Data space management
 
@@ -66,6 +64,17 @@ Click the button below to update your [data space administrator](/administer-sci
 
 ## Tingweek
 
+### Update Tingweek representative
+
+All data space representatives will be invited to the Admin ting, and data space compliance administrators will be invited to the Security and privacy ting. Click on the blue button to update your representatives.
+
+<SDButton form="request_update_lagtun_rep" />
+
+* **Who can order:** Data space leaders and data space compliance administrators.
+* **Required attachment:** Name and email of new representative.
+* **Expected delivery time:** Days.
+* **Cost:** None.
+
 ### Deregister to future Tingweek invitations
 
 All active HUNT Cloud users will be invited to individual Tings three times per year during our Tingweeks. Participation is voluntary and you can deregister to receive future invitations here.
@@ -74,7 +83,7 @@ All active HUNT Cloud users will be invited to individual Tings three times per 
 
 * **Who can order:** Data space leaders and data space administrators.
 * **Expected delivery time:** Days.
-* **Expected response time:** Confirmation of deregistration.
+* **Expected response:** Confirmation of deregistration.
 * **Cost:** Included in your data space subscription.
 
 ## General request

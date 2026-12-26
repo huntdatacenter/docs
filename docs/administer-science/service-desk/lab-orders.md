@@ -8,7 +8,7 @@ outline: 2
 
 # Service desk orders for labs
 
-**This page list predefined service orders for administrative activities within a lab. To place an order, click the blue button and send us a pre-filled email.**
+**This page lists predefined service orders for administrative activities within a lab. To place an order, click the blue button and send us a pre-filled email.**
 
 ::: warning Active lab user?
 
@@ -24,10 +24,6 @@ It saves you time to send us the request from your **organizational email**. We 
 
 :::
 
-Send us a regular [email](/contact) with your request if you can't find what you are looking for on the this page.
-
-
-
 ## Lab management
 
 ### New lab
@@ -37,46 +33,36 @@ We are happy to see your science fly! 🚀 Click the button below to order a new
 <SDButton form="request_new_lab" />
 
 * **Who can order:** Anyone affiliated with an organization that holds active organizational agreements with HUNT Cloud. [Contact us](/contact) to ask if your organization is active or [request organizational access](/administer-science/service-desk/organizational-orders#request-organizational-access-to-hunt-cloud).
-* **Required attachment**: [A signed lab order](/administer-science/agreements/downloads#lab-order) that includes invoice information. Information on storage volume sizes and the machine type for your home machine in the order text (see below).
+* **Required attachment**: [A signed lab order](/administer-science/agreements/downloads#lab-order) that includes invoice information. If you want other resources than our standard lab setup, include information on storage volume sizes and the machine type for your home machine in the order text (more information below).
 * **Expected response time:** Days.
 * **Expected delivery time:** One week.
-* **Next step**: [Add your first lab users](/administer-science/service-desk/lab-orders.html#add-a-new-lab-user).
 * **Cost:** One lab subscription with attached compute and storage costs as specified in the [Services specifications](/administer-science/services/specifications) and [Price list](/administer-science/prices/pricelist).
 
 ::: warning Next: Add your first lab user(s)
 
-It's important that you order lab access for each scientist (lab user) that will work in your lab as soon as you send us the above Lab order. Without these, your scientists will not be able to access your new lab.
+It's important that you order lab access for each scientist (lab user) who will work in your lab as soon as you send us the above Lab order. Without these, your scientists will not be able to access your new lab.
 
-[Click on this link to get going](/administer-science/service-desk/lab-orders#add-a-new-lab-user).
+[Add your first lab user >>](/administer-science/service-desk/lab-orders#add-a-new-lab-user)
 
 :::
 
-::: details More on the required resource specifications
+::: details Information on custom resource specifications
 
-Your lab comes with one (1) machine with computational resources and attached storage by default. We call this your **`home`**-machine.
+Your lab will be set up with a standard compute and storage configuration. You may specify other resource sizes when you order your lab.
 
 **Machine type**
 
-For cost savings, we recommend that you start with the **`default.c1`** machine type. And if needed, upgrade to larger machine types when your lab users are well onboard in your new lab and ready to explore. You may specify [alternative machines types](/administer-science/services/machine-types) in the order if you know you need other sizes right away.
+Every lab is set up with a `home`-machine as default. For cost savings, we recommend that you start with a small machine type (`default.c1`), and upgrade to larger machine types once you are up and running. You may specify alternative [machine types](/administer-science/services/machine-types) in your lab order if you know you need other sizes right away.
 
 **Storage volumes**
 
-Your lab comes with three (3) storage volumes attached to your home machine. We have suggested default sizes on these volumes that you may want to change.
+Your lab comes with three standard storage volumes attached to your home machine. The minimum allocation is 1000 Gigabytes (1 Terabyte):
 
-*Volume types*
+- 400 Gigabyte for your `archive`-volume
+- 300 Gigabyte for your `work`-volume
+- 300 Gigabyte for your `scratch`-volume
 
-i) the **`archive`** volume is tailored for data storage, such as your raw data and results;
-ii) the **`work`** volume is tailored for your data in your day-to-day activities that your want to preserve, such as code files; and iii) the **`scratch`** volume is tailored for temporary analytical files, such typically generated in intermediate steps of your analysis. Note that the **`scratch`** volume do -not- include our restore service (backup).
-
-*Volume sizes*
-
-The minimum storage allocation of the three volumes is 1000 Gigabytes (1 Terabyte). We have suggested a default allocation that you may update if you like:
-
-ARCHIVE = 400
-WORK = 300
-SCRATCH = 300
-
-The above numbers are in Gigabytes (1000 Gigabytes = 1 Terabyte). To illustrate, if you want your archive volume to be 2 Terabyte, specify **`ARCHIVE = 2000`** in your order.
+You may update the defaults in your lab order (see below).
 
 **More information**
 
@@ -606,7 +592,7 @@ All active HUNT Cloud users will be invited to individual Tings three times per 
 
 * **Who can order:** Lab leaders and lab coordinators.
 * **Expected delivery time:** Days.
-* **Expected response time:** Confirmation of deregistration.
+* **Expected response:** Confirmation of deregistration.
 * **Cost:** Included in your data space subscription.
 
 ## General request

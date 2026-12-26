@@ -2648,13 +2648,13 @@ request_mobaxterm_file:
   attachments: []
 
 request_update_lagtun_rep:
-  title: "Update Lagtun representative"
+  title: "Update Tingweek representative"
   template:
-    subject: "Update Lagtun representatives {{ name }} @ {{ dataspace }}"
+    subject: "Update Tingweek representatives {{ name }} @ {{ dataspace }}"
     body: |
       Hi HUNT Cloud team,
 
-      I would like to update our Lagtun representative.
+      I would like to update our Tingweek representative.
 
       Name and Surname: {{ name }}
       Data space: {{ dataspace }}
@@ -2677,8 +2677,8 @@ request_update_lagtun_rep:
     ]
   requirements:
     [
-      "<b>Who can order:</b> Data controller administrators, Service center administrators, Data space leaders and compliance administrators on the BLUE subscription level.",
-      "<b>Required attachment:</b> None.",
+      "<b>Who can order:</b> Lab leaders and lab coordinators, data space leaders and data space administrators, service center representatives.",
+      "<b>Required attachment:</b> Name and email of new representative.",
       "<b>Expected delivery time:</b> Days.",
       "<b>Cost:</b> None.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
@@ -2982,6 +2982,10 @@ deregister_tingweek_invitations:
   fields: [{ label: "Full name", key: "full_name", field: "textfield" }]
   requirements:
     [
+      "<b>Who can order:</b> Lab leaders and lab coordinators, data space leaders and data space administrators, service center representatives.",
+      "<b>Expected delivery time:</b> Days.",
+      "<b>Expected response:</b> Confirmation of deregistration.",
+      "<b>Cost:</b> Included in your data space subscription.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
   attachments: []
