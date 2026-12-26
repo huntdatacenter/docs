@@ -13,7 +13,7 @@ description: This page gives an overview of the accountabilities for HUNT Cloud.
 
 ::: plain
 
-See our [compliance FAQ](/govern-science/compliance/faq/) for common questions, or [contact us](/contact) for compliance-related inquiries.
+See our [compliance FAQ](/govern-science/compliance/faq) for common questions, or [contact us](/contact) for compliance-related inquiries.
 
 :::
 

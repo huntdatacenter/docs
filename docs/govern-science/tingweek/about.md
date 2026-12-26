@@ -20,7 +20,7 @@ We hold three Tings during the week to elevate voices and collective knowledge f
 
 ### Labting
 
-This is our allting where we focus on **user experiences inside labs**. All active lab users, lab leaders and lab coordinators are invited for information, feedback and discussions on all aspects of existing, planned and future services. [Read more about the Labting](/do-science/community/labting/) in our do science section.
+This is our allting where we focus on **user experiences inside labs**. All active lab users, lab leaders and lab coordinators are invited for information, feedback and discussions on all aspects of existing, planned and future services. [Read more about the Labting](/do-science/community/labting) in our do science section.
 
 ### Admin ting
 
