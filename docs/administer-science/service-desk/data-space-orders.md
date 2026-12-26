@@ -42,9 +42,9 @@ You can transfer a lab between two data spaces by filling form below.
 
 * **Who can order:** Data space leaders and compliance administrators
 * **Required attachment**: A [signed lab transfer agreement](/administer-science/agreements/downloads#lab-transfer-order).
-* **Optional attachment**: A [signed invoice agreemnent](/administer-science/agreements/downloads#invoice-profile)
+* **Optional attachment**: A [signed invoice agreement](/administer-science/agreements/downloads#invoice-profile)
 * **Expected response time:** Days.
-* **Expected delivery:** A lab transferred to a new data space with updated inovice profile.
+* **Expected delivery:** A lab transferred to a new data space with updated invoice profile.
 * **Cost:** Included in your lab subscription.
 
 

@@ -14,7 +14,7 @@ description: Frequently asked questions related to agreements in HUNT Cloud.
 
 ::: tip
 
-This section prosper on questions. [Contact us](/contact) with your wonders and burning topics so we can expand this page together.
+This section prospers on questions. [Contact us](/contact) with your wonders and burning topics so we can expand this page together.
 
 :::
 
@@ -31,7 +31,7 @@ Yes. We are happy to provide copies on your request. You may request a copy of t
 
 ### Do you keep a record of our processing purposes?
 
-Probably. We do keep records of broad processing purposed for each data controller. In addition, we do provide the possibility for Labs to submit individual processing purposes for processing in each Lab.
+Probably. We do keep records of broad processing purposes for each data controller. In addition, we do provide the possibility for Labs to submit individual processing purposes for processing in each Lab.
 
 ## Updates
 
@@ -41,5 +41,5 @@ Probably. We do keep records of broad processing purposed for each data controll
 
 ### How often do I need to update our running agreements?
 
-Approximately every two years. Our aim is to update agreements on a two year cycle or when major updates or improvements are introduced. We will contact you when it's time for to update. The two year update cycle includes all agreements.
+Approximately every two years. Our aim is to update agreements on a two-year cycle or when major updates or improvements are introduced. We will contact you when it's time to update. The two-year update cycle includes all agreements.
 

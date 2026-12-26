@@ -3,7 +3,7 @@ title: Downloads
 category: HUNT Cloud
 outline: 2
 permalink: /administer-science/agreements/downloads
-description: This page list agreements that may be relevant for you as a lab user. Contact your lab leader for more details on other agreement types.
+description: This page lists agreements that may be relevant for you as a lab user. Contact your lab leader for more details on other agreement types.
 tags:
   - hunt cloud user agreement
   - hunt cloud lab user agreement
@@ -14,7 +14,7 @@ tags:
 
 # Download agreements
 
-**This page list agreements that may be relevant for lab users, lab coordinators and data space coordinators. Contact your data space leader or service center administrator for more details on other agreement types.**
+**This page lists agreements that may be relevant for lab users, lab coordinators and data space coordinators. Contact your data space leader or service center administrator for more details on other agreement types.**
 
 [[toc]]
 
@@ -76,7 +76,7 @@ We use this to document activities in the lab, for example in reporting to your 
 
 **Signatories**
 
-This agreements are to be signed by the Data space leader or Data space compliance coordinator and the Lab leader.
+This agreement is to be signed by the Data space leader or Data space compliance coordinator and the Lab leader.
 
 **Request a lab**
 
@@ -93,7 +93,7 @@ Your services center leader or services center administrator can use this order 
 
 ::: details Clarification of the form fields
 
-The following form fields are including in the "HUNT Cloud Data Space Order" version 2.0.
+The following form fields are included in the "HUNT Cloud Data Space Order" version 2.0.
 
 **Services center**
 
@@ -138,7 +138,7 @@ The following individual is the point of contact for financial discussions, incl
 
 **Signatories**
 
-This agreements are to be signed by the Service center leader or Service center administrator and the Data space leader.
+This agreement is to be signed by the Service center leader or Service center administrator and the Data space leader.
 
 **Request a data space**
 
@@ -187,7 +187,7 @@ your-username@`your-labname`-home~$
 
 - **Lab leader / Lab coordinator:** This is the name of the individual that will authorize the kista deployment by signing this order. The individual needs to be registered as a Lab leader or Lab coordinator in the Lab agreement for your lab.
 
-- **Uploader:** This is the name of the lab user that will copy date from your lab and to the internal kista.
+- **Uploader:** This is the name of the lab user that will copy data from your lab and to the internal kista.
 
 - **Data size**: This is the size in gigabytes of the storage area in the kista. You can for example use [NCDU](/do-science/tools/technical/ncdu) to estimate the size of your data.
 
@@ -199,7 +199,7 @@ your-username@`your-labname`-home~$
 
 - **Lab leader / Lab coordinator:** This is the name of the lab leader or lab coordinator in the downloader lab.
 
-- **Downloader:** This is the name of the lab user that will copy date from your kista and into the downloader lab.
+- **Downloader:** This is the name of the lab user that will copy data from your kista and into the downloader lab.
 
 - **Place/date**: State the place where your lab leader signed the order and the date when the order was signed.
 
@@ -243,7 +243,7 @@ your-username@`your-labname`-home~$
 
 *Internal downloader*
 
-- **Lab user:** This is the name of the individual in your lab that your authorize to download the data from the kista and into your lab storage.
+- **Lab user:** This is the name of the individual in your lab that you authorize to download the data from the kista and into your lab storage.
 
 *External party*
 
@@ -316,7 +316,7 @@ your-username@`your-labname`-home~$
 
 *Internal uploader*
 
-- **Lab user:** This is the name of the individual in your lab that your authorize to download the data from the kista and into your lab storage.
+- **Lab user:** This is the name of the individual in your lab that you authorize to upload the data from your lab storage and into the kista.
 
 *External party*
 
@@ -326,11 +326,11 @@ your-username@`your-labname`-home~$
 
 - **Downloader IP:** This is the IP address for the external machine that will connect to the external kista. We use this for access whitelisting.
 
-- **Coordinator:** This is the name of the individual from the external party that will coordinate the transfer if this differ from the individual doing the technical upload (uploader). We use this for communication of issues related to data, agreements etc.
+- **Coordinator:** This is the name of the individual from the external party that will coordinate the transfer if this differ from the individual doing the technical download (downloader). We use this for communication of issues related to data, agreements etc.
 
 - **Institution:** This is the institution of the external party that is responsible for the transfer.
 
-- **Country:** This is the country where the uploader institution is located.
+- **Country:** This is the country where the downloader institution is located.
 
 
 *Kista configuration*
@@ -409,9 +409,9 @@ your-username@`your-labname`-home~$
 
 ## Lab transfer order
 
-[HUNT Cloud Lab Transfer Order](https://assets.hdc.ntnu.no/assets/agreements/hunt-cloud-lab-transfer-order.pdf) (pdf)
+[HUNT Cloud Lab Transfer Order](https://assets.hdc.ntnu.no/assets/agreements/hunt-cloud-lab-transfer-order.pdf) (PDF)
 
-Two data space leaders can agree to transfer the administrative responsibility for a lab between their data spaces. We use the lab transfer order that is co-signed by the two data space leaders and the involved lab leader do document such requests and to specify the date for the transfer or responsibilities.
+Two data space leaders can agree to transfer the administrative responsibility for a lab between their data spaces. We use the lab transfer order that is co-signed by the two data space leaders and the involved lab leader to document such requests and to specify the date for the transfer or responsibilities.
 
 ::: details Clarification of the form fields
 
@@ -445,9 +445,9 @@ This field specify the invoice preferences that comes into effect when the lab i
 
 ## Lab deletion order
 
-[HUNT Cloud Lab Deletion Order](https://assets.hdc.ntnu.no/assets/agreements/hunt-cloud-lab-deletion-order.pdf) (pdf)
+[HUNT Cloud Lab Deletion Order](https://assets.hdc.ntnu.no/assets/agreements/hunt-cloud-lab-deletion-order.pdf) (PDF)
 
-Your data space leader can request irrevocable destruction (deletion) of labs under their data space. We use the deletion order that is co-signed by the data space leader and lab leader do document such requests.
+Your data space leader can request irrevocable destruction (deletion) of labs under their data space. We use the deletion order that is co-signed by the data space leader and lab leader to document such requests.
 
 ::: details Clarification of the form fields
 
@@ -480,9 +480,9 @@ NO PRESERVATION: If you select 'NO' preservation, all data in the lab will be pe
 
 ## Data deletion order
 
-[HUNT Cloud Data Deletion Order](https://assets.hdc.ntnu.no/assets/agreements/hunt-cloud-data-deletion-order.pdf) (pdf)
+[HUNT Cloud Data Deletion Order](https://assets.hdc.ntnu.no/assets/agreements/hunt-cloud-data-deletion-order.pdf) (PDF)
 
-Data space leaders can request deletion of individual storage volumes and data files in labs under their data space. We use the data deletion order that is co-signed by the data space leader and lab leader do document such requests.
+Data space leaders can request deletion of individual storage volumes and data files in labs under their data space. We use the data deletion order that is co-signed by the data space leader and lab leader to document such requests.
 
 ::: details Clarification of the form fields
 
@@ -501,7 +501,7 @@ The following form fields are included in the "HUNT Cloud Data Deletion Order" v
 **Data to be deleted**
 
 * Specify the machine name where the folders and/or volumes are located, for example `demolab-home`.
-* Specify the absolute paths to data folders and/or data volumes that your request for deletion, for example `/mnt/<foldername>/`.
+* Specify the absolute paths to data folders and/or data volumes that you request to be deleted, for example `/mnt/<foldername>/`.
 
 **Confirmation of deletion by HUNT Cloud**
 
@@ -515,7 +515,7 @@ Leave these fields blank. We will return the order with signatures when the data
 
 ## Organizational access request form
 
-[HUNT Cloud organizational access request form](https://assets.hdc.ntnu.no/assets/agreements/hunt-cloud-organizational-access-request-form.pdf) (pdf)
+[HUNT Cloud organizational access request form](https://assets.hdc.ntnu.no/assets/agreements/hunt-cloud-organizational-access-request-form.pdf) (PDF)
 
 This form contain information that we will use to generate the Data processor agreement and Services agreement between your organization and HUNT Cloud.
 

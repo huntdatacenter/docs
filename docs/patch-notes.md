@@ -84,7 +84,7 @@ We have made many visual and practical changes. Cost prediction is now more accu
 
 - Our [Lab deletion order](/administer-science/agreements/downloads#lab-deletion-order) is expanded with a "Tape preservation" section that allows labs to automatically order long-term preservation of their lab data when they end their subscription (v1.6).
 
-- We have tried to clarify the input fields in our [Organizational access request form][/administer-science/agreements/downloads#organizational-access-request-form) to simplify the Data processor and Services agreement process (v1.4).
+- We have tried to clarify the input fields in our [Organizational access request form](/administer-science/agreements/downloads#organizational-access-request-form) to simplify the Data processor and Services agreement process (v1.4).
 
 :::
 
