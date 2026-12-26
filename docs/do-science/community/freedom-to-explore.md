@@ -3,7 +3,7 @@ title: «Freedom to explore»
 category: Community
 permalink: /do-science/community/freedom-to-explore/
 sidebarDepth: 1
-description: This page list community translations of HUNT Cloud's tagline «Freedom to explore».
+description: This page lists community translations of HUNT Cloud's tagline «Freedom to explore».
 ---
 
 <!-- 
@@ -19,7 +19,7 @@ directly in docs.
 
 We aim to translate our tagline «Freedom to explore» into every language that our community members speak or care deeply about. We are humble and proud of the current list, and we are eager to see it grow further.
 
-!["Description."](./images/freedom-to-explore/hunt-cloud-freedom-to-explore-eng-400px.jpg)
+!["English version of the Freedom to explore illustration."](./images/freedom-to-explore/hunt-cloud-freedom-to-explore-eng-400px.jpg)
 
 **«Freedom to explore»**
 
@@ -30,7 +30,7 @@ In these circumstances, and in the highly regulated field of data-driven science
 
 **About the illustration**
 
-The «Freedom to explore» universe illustrations are made by Ingunn B Ferstad in our HUNT Cloud team. They are published under an open license. See our [FAQ section](/do-science/community/freedom-to-explore#faq) at the bottom for more information about these illustrations. [Click here](/about/illustrations/) to read about conditions for use and to see other illustrations. 
+The «Freedom to explore» universe illustrations are made by Ingunn B Ferstad in our HUNT Cloud team. They are [published under an open license](/do-science/community/freedom-to-explore#license). See our [FAQ section](/do-science/community/freedom-to-explore#faq) at the bottom for more information about these illustrations. 
 
 **One PDF to see them all**
 
@@ -1482,6 +1482,14 @@ JPG - [Freedom to explore - Urdu](https://assets.hdc.ntnu.no/assets/artworks/fre
 
   
 
+## License
+
+The illustrations under this section are made available under the [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) license from Creative Commons. This means that you are free to share, copy and reuse the artworks in any medium or format as long as you follow a three simple terms:
+
+(1) Give appropriate credit to the creator.
+(2) Do not use the artwork for commercial purposes.
+(3) Do not distribute modified versions of the artwork.
+
 ## FAQ
 
 ### My language is missing!
@@ -1496,11 +1504,12 @@ Absolutely! We are aware that «Freedom to explore» can be translated in severa
 
 Yes.  The intention is to collect languages that reflect individual members of our community. You may submit any language that you deeply care about, even if this is not your first language. For example, we have versions both for Latin and Sanskrit.
 
-### What is the three letter language identifiers? 
+### What are the three-letter language identifiers? 
 
 They are ISO abbreviations. We use the three letter identifiers from [ISO 639-3](https://iso639-3.sil.org/) to include and name individual languages.
 
-### The list don't seem to be in alphabetical order 
+### The list doesn't seem to be in alphabetical order 
 
 Correct. The list is sorted by the three letter language identifiers from [ISO 639-3](https://iso639-3.sil.org/). These letters may sometimes diverge from the official language name. To illustrate, Persian use the "fas" identifier (Farsi).
+
 
