@@ -773,11 +773,7 @@ function sidebarAdministerScience() {
         // {
         //   text: "Welcome",
         //   link: "/administer-science/",
-        // },
-        {
-          text: "Start here",
-          link: "/administer-science/start-here",
-        },
+        // // },
         {
           text: "System status",
           link: "/administer-science/system-status",
@@ -828,33 +824,6 @@ function sidebarAdministerScience() {
         {
           text: "Organizational orders",
           link: "/administer-science/service-desk/organizational-orders",
-        },
-      ],
-    },
-    {
-      text: "Start here",
-      collapsed: true,
-      link: "/administer-science/start-here/",
-      items: [
-        {
-          text: "Introduction",
-          link: "/administer-science/start-here/",
-        },
-        {
-          text: "Labs",
-          link: "/administer-science/start-here/labs",
-        },
-        {
-          text: "Users",
-          link: "/administer-science/start-here/users",
-        },
-        {
-          text: "Agreements",
-          link: "/administer-science/start-here/agreements",
-        },
-        {
-          text: "Finance",
-          link: "/administer-science/start-here/finance",
         },
       ],
     },
