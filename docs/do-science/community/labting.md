@@ -26,7 +26,7 @@ Most products and services that you use in HUNT Cloud have come together as a co
 
 ::: plain
 
-The next Labting is held on Tuesday 9 February 2027 at 2 to 3 p.m. CET. See [dates for upcoming Tingweeks](/govern-science/tingweek/dates/) for the full schedule.
+The next Labting is held on Tuesday 9 February 2027 at 2 to 3 p.m. CET. See [dates for upcoming Tingweeks](/govern-science/tingweek/dates) for the full schedule.
 
 :::
 

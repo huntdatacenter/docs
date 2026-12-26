@@ -64,7 +64,7 @@ Subcontractors that process cloud service customer information are contractually
 
 ### Who is responsible for compliance at HUNT Cloud?
 
-The Head of HUNT Cloud holds overall responsibility for information security, privacy, and quality management. The Chief Compliance Officer is responsible for implementing internal and external audit programs. See our [accountability page](/govern-science/compliance/accountability/) for the full overview of compliance roles.
+The Head of HUNT Cloud holds overall responsibility for information security, privacy, and quality management. The Chief Compliance Officer is responsible for implementing internal and external audit programs. See our [accountability page](/govern-science/compliance/accountability) for the full overview of compliance roles.
 
 ### How do I contact your compliance officer?
 
