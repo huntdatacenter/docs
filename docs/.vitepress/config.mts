@@ -899,7 +899,7 @@ function sidebarAdministerScience() {
           link: "/administer-science/prices/",
         },
         {
-          text: "Overview",
+          text: "Price overview",
           link: "/administer-science/prices/overview",
         },
         {

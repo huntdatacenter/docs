@@ -37,7 +37,7 @@ buttons:
 
 # Pricing
 
-**Read about the prices for cloud services available in your lab.**
+**HUNT Cloud is part of a public university that runs these services with zero profit. Read about the prices for services available in your lab.**
 
   <NavigationCards :buttons="$frontmatter.buttons" />
 

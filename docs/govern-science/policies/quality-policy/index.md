@@ -18,9 +18,13 @@ head:
 
 # Quality policy
 
+**The quality management system at HUNT Cloud shall ensure trustworthy scientific cloud services that advance data explorations from sensitive data towards knowledge for a better world.**
+
+::: plain
+
 This is revision 1.6 of the agent-friendly version of the HUNT Cloud Quality policy from 2026-05-08.
 
-**The quality management system at HUNT Cloud shall ensure trustworthy scientific cloud services that advance data explorations from sensitive data towards knowledge for a better world.**
+:::
 
 HUNT Cloud is subject to NTNU's central quality policies. The purpose of HUNT Cloud's own quality policy is to emphasize the commitment to consistently providing products and services that meet the needs and expectations of scientific organizations, their scientists and other interested parties.
 

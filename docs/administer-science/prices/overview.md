@@ -1,68 +1,72 @@
 ---
-title: Overview
+title: Price overview
 category: HUNT Cloud
 permalink: /administer-science/prices/overview
 outline: 2-3
 description: This page gives an introduction to the pricing of services in HUNT Cloud.
 ---
 
-# Pricing overview
+# Price overview
 
 **This page gives you an introduction to our prices.**
 
 [[toc]]
 
-::: tip Price estimator
-Head over to our [price estimator](/administer-science/prices/estimator) to estimate the cost for your scientific environments.
+## What you pay for
+
+Your total lab cost is the sum of three building blocks:
+
+- **Lab subscription** - a fixed annual fee per lab.
+- **Compute** - running costs for the machines you use.
+- **Storage** - running costs for the data you store.
+
+Transport services and support are included in your lab subscription without additional cost.
+
+::: tip Supporting documents
+
+This overview should be read together with the [services specifications](/administer-science/services/specifications) and [price list](/administer-science/prices/pricelist). The specifications detail the included services, and the price list specifies individual unit prices.
+
 :::
-
-## Context
-
-### First
-
-Our passion is to inspire scientists to elevate data for a better world. To do so, we have chosen to spend our time developing scientific instruments for your quest. Money is a means towards this goal, not an end. We are part of a public university that runs these services with zero profit.
-
-### Total cost
-
-Your total cost will include a combination of fixed subscription costs and running costs for the resources attached to your labs. The fees across all labs inside one data space are summarized and billed to the data spaces' billing accounts. You may choose to split the total cost into individual invoice profiles, for example per lab.
-
-### Supporting documents
-
-The information should be read together with the [services specifications](/administer-science/services/specifications) that details the services that are included in the price list. And the [price list](/administer-science/prices/pricelist) that details the prices of individual service units.
 
 
 
 ## Lab subscription
 
-You will need and attach a lab subscription to your data space subscription to allocate individual services inside a lab.
+Each lab requires a lab subscription. This is a fixed annual fee that covers support, security updates and the mandatory entry machine that controls user access in the lab.
 
 ## Compute services
 
-Individual compute services are priced as both one or three years prepaid COMMITMENT machines and pay-as-you-go ON-DEMAND machines that are priced per day. In addition, the SPOT machines may be added that at a reduced price on a pay-as-you-go basis.
+Compute services provide processing power for your scientific analysis. You can deploy machines of different sizes in your lab, from small home machines for daily work to larger IAAS machines or GPU accelerators for intensive computations. Available [machine types](/administer-science/services/machine-types) and current costs are detailed in our [price list](/administer-science/prices/pricelist).
 
-GPU accelerators may be added to the COMMITMENT and ON-DEMAND machine types. The cost of the GPU accelerators are added to the chosen machine type cost.
+Compute resources are priced under three models. ON-DEMAND and SPOT machines are paid per day when active, while COMMITMENT is prepaid for the full period:
+
+- **COMMITMENT**: You pay upfront for 1 or 3 years of continuous use. This is best for predictable, long-running workloads such as your lab's home machine for daily analysis.
+- **ON-DEMAND**: You are billed per day for the time the machine is active. This is ideal when you need additional machines during intensive analysis periods. ON-DEMAND IAAS machines require a minimum deployment of 30 days.
+- **SPOT**: You are billed per day at 50% of regular prices. These machines use surplus system capacity and are limited to 30 days per deployment. This option is best for fault-tolerant batch work. SPOT machines are automatically destroyed after 30 days.
+
+GPU accelerators can be attached to IAAS machines and are billed per day. See the [GPU accelerator types](/administer-science/services/machine-types#gpu-accelerator-types) page for available models and specifications.
 
 ## Storage services
 
-The total number of terabytes are summarized across all labs attached to one data space (billing account). We use the combined storage allocation under a data space to calculate a storage volume price. The effect is that your terabyte price drops as your data grows.
+Storage services hold the data in your lab and are billed per day by the terabyte, aggregated across all labs under one data space. The more you store, the lower your per-terabyte price. Volume discounts are automatically calculated and apply at tiers: first 10 TB, next 90 TB, and beyond 100 TB. Available storage types and current costs are detailed in our [price list](/administer-science/prices/pricelist).
 
-Storage may be consumed as prepaid one or three years COMMITMENT storage, or as a daily pay-as-you-go cost for ON-DEMAND storage. Prepaid and on-demand storage may be combined within data spaces and labs. Free quota or pilot period storage are not included in the terabytes used in the calculations.
+You can choose between three storage types:
+
+- **Regular storage**: Default block storage for day-to-day data and analysis.
+- **Speed-optimized storage (NVMe)**: High-performance storage for I/O-intensive workloads such as GPU analysis and large-scale simulations.
+- **Tape storage**: Cost-effective long-term preservation and duplicate copies for archiving.
 
 ## Transport services
 
-Transport services are free.
+Transport services let you move data in and out of your lab. Internal kistas (to other HUNT Cloud labs) and external kistas (to outside collaborators) are provided without additional cost, as are network openings for external connectivity.
+
+## Support
+
+Support is included in your lab subscription and covers all services and billing inquiries.
 
 ## Others
 
-### Metering
-
-The metering sections in the [services specifications](/administer-science/services/specifications) specify how individual service units in the price lists are are measured (metered).
-
-### Costs
-
-The cost sections in the [services specifications](/administer-science/services/specifications) reference the price list and specify how costs are calculated for individual service units when they are adjusted over the service period.
-
-### Billing
-
-The billing sections in the [services specifications](/administer-science/services/specifications) specify when fees are billed. Fees are billed to invoice profiles that can be defined for individual labs or data spaces.
+- **Metering**: The metering sections in the [services specifications](/administer-science/services/specifications) specify how individual service units in the price lists are measured.
+- **Costs**: The cost sections in the services specifications reference the price list and specify how costs are calculated when they are adjusted over the service period.
+- **Billing**: The billing sections in the services specifications specify when fees are billed.
 

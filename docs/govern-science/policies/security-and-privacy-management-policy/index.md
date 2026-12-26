@@ -18,9 +18,13 @@ head:
 
 # Security and privacy management policy
 
+**The information management system at HUNT Cloud shall protect the privacy of data donor's personally identifiable information while enabling trustworthy data explorations in ways that provide knowledge for a better world.**
+
+::: plain
+
 This is revision 2.9 of the agent-friendly version of the HUNT Cloud Security and privacy management policy from 2026-11-08.
 
-**The information management system at HUNT Cloud shall protect the privacy of data donor's personally identifiable information while enabling trustworthy data explorations in ways that provide knowledge for a better world.**
+:::
 
 HUNT Cloud is subject to NTNU's central information security and privacy policies.
 
