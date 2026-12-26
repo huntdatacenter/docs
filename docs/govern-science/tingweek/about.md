@@ -20,7 +20,7 @@ We hold three Tings during the week to elevate voices and collective knowledge f
 
 ### Labting
 
-This is our allting where we focus on **user experiences inside labs**. All active lab users, lab leaders and lab coordinators are invited for information, feedback and discussions on all aspects of existing, planned and future services. [Read more about the Labting](/do-science/community/labting) in our do science section.
+This is our allting where we focus on **user experiences inside labs**. All active lab users, lab leaders and lab coordinators are invited for information, feedback and discussions on all aspects of existing, planned and future services. [Read more about the Labting](/do-science/community/labting/) in our do science section.
 
 ### Admin ting
 
@@ -44,7 +44,7 @@ Our Tingweeks take place during one week in winter, spring and autumn.
 
 We aim to schedule our winter Ting in mid-February, the week before Norway's winter holidays (vinterferie). The spring Ting is scheduled in late May or early June. The autumn Ting is scheduled in the second half of October, usually the week after Norway's autumn holiday (høstferie).
 
-Individual Tings are scheduled throughout the week at fixed time slots. The current schedule is as follows: Labting is held on Tuesdays 2-4 pm CET, Admin ting on Wednesdays 9-11 am CET and Security and privacy ting on Wednesdays 1-3 pm CET.
+Individual Tings are scheduled throughout the week at fixed time slots. The current schedule is as follows: Labting is held on Tuesdays 2 to 3 p.m. CET, Admin ting on Wednesdays 9 to 10 a.m. CET and Security and privacy ting on Wednesdays 2 to 3 p.m. CET.
 
 ## Agenda
 

@@ -40,7 +40,7 @@ buttons:
     href: "/do-science/troubleshooting/"
     icon: "mdi-bug"
   - title: "Community"
-    subtitle: "Lab ting, chat, consents and languages."
+    subtitle: "Labting, chat, consents and languages."
     href: "/do-science/community/"
     icon: "mdi-account-multiple"
 ---

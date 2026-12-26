@@ -2,7 +2,7 @@
 title: Training administration
 category: Frequently asked questions
 permalink: /administer-science/faq/training-administration/
-description: This page contains common questions on scientific administration in HUNT Cloud.
+description: Common questions on training administration.
 ---
 
 # Training administration FAQ
@@ -20,6 +20,6 @@ See our [Administer science FAQ](/administer-science/faq/) for supplemental admi
 
 ::: warning 
 
-These pages holds not content yet. [Contact us](/contact) on email and Slack for questions and suggestions.
+This page holds no content yet. [Contact us](/contact) on email and Slack for questions and suggestions.
 
 :::
