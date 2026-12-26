@@ -8,13 +8,11 @@ description: This gives an overview of the HUNT Cloud Tingweek.
 
 # About Tingweeks
 
+**We appoint time three times per year to gather our community for information, feedback and discussions on how to develop the services in HUNT Cloud to better elevate science.**
+
+We arrange them as a layered set for distinct groups. The meetings are spread out over one week in the winter, spring and autumn. We call these weeks Tingweeks.
+
 [[toc]]
-
-## Overview
-
-**We appoint time three times per year to meet for information, feedback and discussions on how to develop the services in HUNT Cloud to better elevate science. We call these gatherings Tings.** We arrange a layered set of Tings for distinct groups in our community. The meetings are spread out over one week in the winter, spring and autumn. We call these weeks Tingweeks.
-
-See the dates for upcoming [Tingweeks](/govern-science/tingweek/dates).
 
 ## The different Tings
 
@@ -36,17 +34,17 @@ This is the Ting where we initiate **cross-organizational dialogue on privacy, s
 
 ### Dates
 
-::: tip Ting dates
+:::
 [See past and future Ting dates](/govern-science/tingweek/dates).
 :::
 
 ### Times
 
-Our Tingweeks are scheduled over one week in winter, spring and autumn.
+Our Tingweeks take place during one week in winter, spring and autumn.
 
 We aim to schedule our winter Ting in mid-February, the week before Norway's winter holidays (vinterferie). The spring Ting is scheduled in late May or early June. The autumn Ting is scheduled in the second half of October, usually the week after Norway's autumn holiday (høstferie).
 
-Individual Tings are scheduled over the week at fixed time slots. The current schedule is as follows: Labting is held on Tuesdays 2-4 pm CET, Admin ting on Wednesdays 9-11 am CET and Data controller ting on Wednesdays 1-3 pm CET.
+Individual Tings are scheduled throughout the week at fixed time slots. The current schedule is as follows: Labting is held on Tuesdays 2-4 pm CET, Admin ting on Wednesdays 9-11 am CET and Data controller ting on Wednesdays 1-3 pm CET.
 
 ## Agenda
 
@@ -54,19 +52,13 @@ All users are welcome to propose agenda items for the next meetings. [See past a
 
 ## Resolutions
 
-We document applied and intended development changes to our services in the form of resolutions. Resolutions from previous Tingweeks are available on our resolutions page. All administrators are welcome to propose resolutions for the next meeting.
-
-::: tip Resolutions
-[See past resolutions](/govern-science/tingweek/resolutions).
-:::
+We document applied and intended development changes to our services in the form of resolutions. Resolutions from previous Tingweeks are available on our [resolutions page](/govern-science/tingweek/resolutions). All administrators are welcome to propose resolutions for the next meeting.
 
 Resolutions consist of two parts: (i) the introductory sentence that states the context of the resolution, and (ii) one or more operational clauses that describe the recommended action.
 
 ## Frequently asked questions
 
-::: tip FAQ
-[Read our Tingweek FAQ](/govern-science/tingweek/faq).
-:::
+See our [Tingweek FAQ](/govern-science/tingweek/faq) for answers to common questions.
 
 ## Historical development
 

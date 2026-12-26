@@ -27,12 +27,10 @@ Click the button below to order a new data space under your existing service cen
 
 <SDButton form="new_data_space" />
 
-* **Guide:** [Scientific access](/administer-science/scientific-access/)
-* **Who can order:** Service center leaders and administrative contacts for service centers.
-* **Required attachment**: [A signed Scientific Access Order](/administer-science/scientific-access/#order-scientific-access).
+* **Who can order:** Lab leaders and service center leaders.
+* **Required attachment**: A [signed data space order](/administer-science/agreements/downloads#data-space-order).
 * **Expected delivery time:** Days.
-* **Next step:** [Add a new lab user](/administer-science/service-desk/lab-orders#add-a-new-lab-user) by Lab leaders.
-* **Cost:** There is no direct cost for the service center. Data space subscription cost and attached resources in labs are billed as specified in the attached invoice profile in accordance with the [Services specifications](/administer-science/services/specifications) and [Price list](/administer-science/prices/pricelist).
+* **Cost:** No additional cost.
 
 ### Transfer labs between data spaces
 
@@ -40,12 +38,12 @@ You can transfer a lab between two data spaces by filling form below.
 
 <SDButton form="request_lab_transfer" />
 
-* **Who can order:** Data space leaders and compliance administrators
+* **Who can order:** Data space leaders and compliance administrators.
 * **Required attachment**: A [signed lab transfer agreement](/administer-science/agreements/downloads#lab-transfer-order).
 * **Optional attachment**: A [signed invoice agreement](/administer-science/agreements/downloads#invoice-profile)
-* **Expected response time:** Days.
+* **Expected delivery time:** Days.
 * **Expected delivery:** A lab transferred to a new data space with updated invoice profile.
-* **Cost:** Included in your lab subscription.
+* **Cost:** Included in your data space subscription.
 
 
 ### Update data space administrator roles

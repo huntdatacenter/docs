@@ -864,7 +864,6 @@ request_organizational_access:
     [
       "<b>Who can order:</b> Representatives for the organizational unit that request access.",
       "<b>Required attachment</b>: <a href='/administer-science/agreements/downloads#organizational-access-request-form' target='_blank'>HUNT Cloud organizational access request form</a>.",
-      "<b>Expected delivery:</b> PDF agreements for review/signatures.",
       "<b>Expected delivery time:</b> One week.",
       "<b>Cost:</b> None.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
@@ -2170,11 +2169,10 @@ new_data_space:
   fields: [{ label: "Service center name", key: "service_center", pattern: "(.){3,}", field: "textfield" }]
   requirements:
     [
-      "<b>Guide:</b> <a href='/administer-science/scientific-access/' target='_blank'>Scientific access</a>",
-      "<b>Who can order:</b> Service center leaders and administrative contacts for service centers.",
-      "<b>Required attachment</b>: <a href='/administer-science/agreements/downloads/#data-space-order' target='_blank'>A signed data space order</a> and <a href='/administer-science/agreements/downloads/#invoice-profile' target='_blank'>invoice profile for the data space</a>.",
+      "<b>Who can order:</b> Lab leaders and service center leaders.",
+      "<b>Required attachment</b>: <a href='/administer-science/agreements/downloads/#data-space-order' target='_blank'>A signed data space order</a>.",
       "<b>Expected delivery time:</b> Days.",
-      "<b>Cost:</b> There is no direct cost for the service center. Data space subscription cost and attached resources in labs are billed as specified in the attached invoice profile in accordance with the <a href='/administer-science/services/specifications/#current' target='_blank'>Services specifications</a> and <a href='/administer-science/prices/pricelist/#current' target='_blank'>Price list</a>.",
+      "<b>Cost:</b> No additional cost.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
   attachments: ["A signed data space order. (pdf)"]
