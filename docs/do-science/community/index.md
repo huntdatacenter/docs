@@ -1,48 +1,43 @@
 ---
 title: Community
 category: Community
-permalink: /do-science/community
+permalink: /do-science/community/
 outline: 0
 tags:
   - slack
-description: This page holds information on the HUNT Cloud community.
+description: Labting, Slack, languages and consents in the HUNT Cloud community.
 buttons:
-  - title: "Lab ting"
+  - title: "Labting"
     subtitle: "Join our user forum three times per year."
     href: "/do-science/community/labting"
     icon: "mdi-bank-circle-outline"
   - title: "Languages"
-    subtitle: "'Freedom to explore'  in community languages."
+    subtitle: "«Freedom to explore» in community languages."
     href: "/do-science/community/freedom-to-explore"
     icon: "mdi-creation"
 ---
 
 # HUNT Cloud community
 
-**Collaborations elevate science.**
-
-All lab users in HUNT Cloud are invited to join our HUNT Cloud community as part of your onboarding process. 
+**Collaborations elevate science. You are invited to join the HUNT Cloud community as part of your lab onboarding process.**
 
 !["Illustration of a plate with waffles and two cups of coffee."](./images/hunt-cloud-waffle.jpg)
 
 <NavigationCards :buttons="$frontmatter.buttons" />
 
-### Come join us at Slack 
+## Celebrate science in your language
 
-Our community is located at [Slack](https://slack.com/) under the name space [hunt-cloud.slack.com](https://hunt-cloud.slack.com).
+Science is global, and so is our HUNT Cloud community. We have translated our tagline «Freedom to explore» into the many languages that our community members speak or care deeply about. [Browse the list](/do-science/community/freedom-to-explore) and send us your language if it is missing.
 
-This is a place where lab users and lab coordinators meet to advance science and to chat with us at HUNT Cloud.
+## Come join us at the Labting
 
-### Consents
+You will be invited to join our [Labting](/do-science/community/labting) three times per year. This is the place where we meet to discuss and develop your user experience in HUNT Cloud.
 
-Participation in our cloud community is voluntary and consent-based. Read more here:
+## Come join us at Slack
 
-* [Community consent information](/do-science/community/community-consent-information)
-* [Current community consent](/do-science/community/current-community-consent)
+Our community is located at [Slack](https://slack.com/) under the workspace [hunt-cloud.slack.com](https://hunt-cloud.slack.com). This is a place where lab users and lab coordinators meet to advance science and chat with our HUNT Cloud team. You will get a Slack invitation together with your lab onboarding.
 
-From time to time we ask our community about their user experience in questionnaires so we can use this insight to improve our services.
+## Consents
 
-* [Current questionnaire consent](/do-science/community/current-questionnaire-consent)
-
-
+Participation in our cloud community is voluntary and consent-based. Read more in the [community consent information](/do-science/community/community-consent-information) and the [current community consent](/do-science/community/current-community-consent). From time to time we ask you about your user experience in questionnaires so we can use this insight to improve our services. See the [current questionnaire consent](/do-science/community/current-questionnaire-consent).
 
