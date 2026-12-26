@@ -11,9 +11,9 @@ description: This page contains common questions on organizational access to HUN
 
 [[toc]]
 
-::: tip Let's expand this page together
+::: plain
 
-This section prosper on questions. [Contact us](/contact) with your wonders and burning questions.
+This section prospers on questions. [Contact us](/contact) with your wonders and burning questions.
 
 :::
 

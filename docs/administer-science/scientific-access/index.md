@@ -102,11 +102,11 @@ This is the official name that we will use in reports, invoices and similar.
 
 **Data space leader**
 
-This is the individual that is authorized to make decisions for all labs in the Data space and pay fees for the accrued costs under the Data space. Scientific center leaders and/or principal investigator do often hold this role.
+This is the individual that is authorized to make decisions for all labs in the data space and pay fees for the accrued costs under the data space. Scientific center leaders and/or principal investigator do often hold this role.
 
 **Administrator roles**
 
-You have the option to list specific individuals as our point-of-contact for dialogues on agreements, data, technologies, training of new users and financial aspects. Leave this field BLANK if you would like the Data space leader to hold this role.
+You have the option to list specific individuals as our point-of-contact for dialogues on agreements, data, technologies, training of new users and financial aspects. Leave this field BLANK if you would like the data space leader to hold this role.
 
 For larger center and groups, we see these roles as senior positions that administer and ensures a common practice for e.g. your data handling across your many labs and collaborations. [Click here](/administer-science/roles) to read more about the different roles.
 
@@ -114,7 +114,7 @@ For larger center and groups, we see these roles as senior positions that admini
 
 *Subscription level*
 
-Your Data space subscription level decide the degrees of freedom for your scientists. Our [services overview](/administer-science/services/overview#data-space) provides a summary of different features, the [services specifications](/administer-science/services/specifications) holds the detailed description, and the [price list](/administer-science/prices/pricelist) specify the yearly cost.
+Your data space subscription level decide the degrees of freedom for your scientists. Our [services overview](/administer-science/services/overview#data-space) provides a summary of different features, the [services specifications](/administer-science/services/specifications) holds the detailed description, and the [price list](/administer-science/prices/pricelist) specify the yearly cost.
 
 We recommend that you start with the free-of-charge WHITE subscription level if you are unsure of which level you should choose as you may easily upgrade this later. [Contact us](/administer-science/contact) if you need guidance in your selection process.
 
@@ -124,7 +124,7 @@ You may choose 1 or 3 year subscription length. The cost of your subscription wi
 
 **Signatures**
 
-You need to get a signature from the Service center leader, typically by saving the PDF and forwarding it on email -after- you have completed the remaining pages, and then you need to get the signature of the Data space leader.
+You need to get a signature from the service center leader, typically by saving the PDF and forwarding it on email -after- you have completed the remaining pages, and then you need to get the signature of the data space leader.
 
 **Great work! Now let's jump to the Invoice profile form.**
 :::
@@ -136,7 +136,7 @@ The Invoice profile specify where accrued costs for your Data space and attached
 
 **Data space**
 
-Repeat the Data space short name and the Data space leader that you just stated above.
+Repeat the Data space short name and the data space leader that you just stated above.
 
 **Invoice unit**
 
@@ -182,7 +182,7 @@ You may add a monetary spending limit to your account.
 
 **Signatures**
 
-Invoice profiles are signed by Account signatory. This is the individual that is authorized to operate the account information specified in the invoice profile on behalf of their organization, typically the Data space leader.
+Invoice profiles are signed by Account signatory. This is the individual that is authorized to operate the account information specified in the invoice profile on behalf of their organization, typically the data space leader.
 
 Co-signature from HUNT Cloud is required to effectuate i Pilot period and/or Free quota.
 
@@ -196,7 +196,7 @@ Co-signature from HUNT Cloud is required to effectuate i Pilot period and/or Fre
 
 **Data space**
 
-Repeat the Data space short name and the Data space leader that you just stated above.
+Repeat the Data space short name and the data space leader that you just stated above.
 
 **Lab name**
 
@@ -209,9 +209,9 @@ Invest some time to identify a cool, catchy or powerful name for your lab. This 
 
 You need to identify one lab leader and one lab coordinator that will manage day-to-day activities in your lab, including adding new lab users and adjusting lab resources.
 
-The lab leader and lab coordinator are our point of contact in the lab for dialogue and help, as well as the point of contact for your Data space administrator team.
+The lab leader and lab coordinator are our point of contact in the lab for dialogue and help, as well as the point of contact for your data space administrator team.
 
-The Data space leader may also be listed as a Lab leader. It is common to list a senior scientist that manages the day-to-day analytical activities in one of these roles.
+The data space leader may also be listed as a lab leader. It is common to list a senior scientist that manages the day-to-day analytical activities in one of these roles.
 
 **Lawful processing**
 
@@ -225,7 +225,7 @@ We use the Lab order to document activities in the lab on behalf of your host or
 
 **Signatures**
 
-You need to get a signature from your Lab leader, typically by saving the PDF and forwarding it on email, and then add the signature of the Data space leader before you submit the final agreement to HUNT Cloud on [email](/administer-science/contact) for Lab activation.
+You need to get a signature from your lab leader, typically by saving the PDF and forwarding it on email, and then add the signature of the data space leader before you submit the final agreement to HUNT Cloud on [email](/administer-science/contact) for Lab activation.
 
 :::
 

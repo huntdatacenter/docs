@@ -11,9 +11,9 @@ description: This page contains common questions on scientific access to HUNT Cl
 
 [[toc]]
 
-::: tip Let's expand this page together
+::: plain
 
-This section prosper on questions. [Contact us](/contact) with your wonders and burning questions.
+This section prospers on questions. [Contact us](/contact) with your wonders and burning questions.
 
 :::
 
@@ -40,7 +40,7 @@ Our [agreement structure](/administer-science/agreements/overview#overview) has 
 
 ### Who is our Service center leader?
 
-[Contact us](/contact) for a quick clarification if you are unsure of your Service center leader, we are more than happy to help. Your Service center leader will vary depending on your host organization. At NTNU, your Service center leader is Deputy head of research at your department (Nestleder forskning).
+[Contact us](/contact) for a quick clarification if you are unsure of your service center leader, we are more than happy to help. Your service center leader will vary depending on your host organization. At NTNU, your service center leader is Deputy head of research at your department (Nestleder forskning).
 
 
 ### Can we list the same individual in all Data space roles?

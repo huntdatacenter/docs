@@ -76,7 +76,7 @@ We use this to document activities in the lab, for example in reporting to your 
 
 **Signatories**
 
-This agreement is to be signed by the Data space leader or Data space compliance coordinator and the Lab leader.
+This agreement is to be signed by the data space leader or data space compliance coordinator and the lab leader.
 
 **Request a lab**
 
@@ -113,7 +113,7 @@ This individual is authorized by the services center to lead the data space. The
 
 **Compliance administrator**
 
-This individual is authorized by the data controller to place individual Cloud Service Orders for resource adjustments and to onboard new labs on behalf of your Data space leader. The Compliance administrator is also our point of contact for discussions on running agreement updates and compliance reporting.
+This individual is authorized by the data controller to place individual Cloud Service Orders for resource adjustments and to onboard new labs on behalf of your data space leader. The compliance administrator is also our point of contact for discussions on running agreement updates and compliance reporting.
 
 **Data administrator**
 
@@ -138,7 +138,7 @@ The following individual is the point of contact for financial discussions, incl
 
 **Signatories**
 
-This agreement is to be signed by the Service center leader or Service center administrator and the Data space leader.
+This agreement is to be signed by the service center leader or service center administrator and the data space leader.
 
 **Request a data space**
 
@@ -185,7 +185,7 @@ Last login: Sun Dec  3 12:29:28 2017 from 10.10.10.10
 your-username@`your-labname`-home~$
 ```
 
-- **Lab leader / Lab coordinator:** This is the name of the individual that will authorize the kista deployment by signing this order. The individual needs to be registered as a Lab leader or Lab coordinator in the Lab agreement for your lab.
+- **Lab leader / Lab coordinator:** This is the name of the individual that will authorize the kista deployment by signing this order. The individual needs to be registered as a lab leader or lab coordinator in the lab agreement for your lab.
 
 - **Uploader:** This is the name of the lab user that will copy data from your lab and to the internal kista.
 
@@ -195,7 +195,7 @@ your-username@`your-labname`-home~$
 
 **Downloader Lab**
 
-- **Uploader Lab:** This is the name of the lab that will download the data that you upload. If you are uncertain about the lab name, contact their lab coordinator or downloader. We need a correct Lab name to proceed your order.
+- **Uploader Lab:** This is the name of the lab that will download the data that you upload. If you are uncertain about the lab name, contact their lab coordinator or downloader. We need a correct lab name to proceed your order.
 
 - **Lab leader / Lab coordinator:** This is the name of the lab leader or lab coordinator in the downloader lab.
 

@@ -26,7 +26,7 @@ Both variants maintain the same high level of data integrity and security.
 
 ## What you need to decide
 
-As a Lab leader, you are responsible for:
+As a lab leader, you are responsible for:
 
 - **Identifying the data** in your lab that should be written to tape.
 - **Specifying the retention length** - how long the data should be kept, up to a maximum of 10 years.

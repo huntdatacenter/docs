@@ -12,8 +12,8 @@ description: This page cover policies within HUNT Cloud.
 [[toc]]
 
 
-::: tip
+::: plain
 
-This section prosper on questions. [Contact us](/contact) with your burning topics so we can grow the page together.
+This section prospers on questions. [Contact us](/contact) with your burning topics so we can grow the page together.
 
 :::

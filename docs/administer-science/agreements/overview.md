@@ -38,7 +38,7 @@ The Data processor agreement and Service center agreement is part of our [Organi
 
 ## Data processor agreement
 
-The **Data controller** is your organizational unit that control your data ownership and data protection inside our services, in short the data processing. The *Data processor agreement* control these activities and is therefore placed on top of our agreement hierarchy. All other arrangements between us are incorporated into this agreement as amendments.
+The **data controller** is your organizational unit that control your data ownership and data protection inside our services, in short the data processing. The *Data processor agreement* control these activities and is therefore placed on top of our agreement hierarchy. All other arrangements between us are incorporated into this agreement as amendments.
 
 ## Service center agreement
 

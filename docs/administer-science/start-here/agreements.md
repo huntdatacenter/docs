@@ -16,7 +16,7 @@ description: This page gives on overview of agreements in HUNT Cloud.
 
 This is the order that opens a new lab in HUNT Cloud. The order specify your lab name, the organization where the lab belongs, and two key roles in the day-to-day management of your lab (see below): 
 
-* Lab leader: This is the individual that is responsible for your activities inside your lab, typically the project leader or senior investigator in your lab team. 
+* lab leader: This is the individual that is responsible for your activities inside your lab, typically the project leader or senior investigator in your lab team. 
 * Lab coordinator: You have the option to add an additional individual that may coordinate day-to-day management, such as adding or removing users, upgrade or downgrade compute and storage resources and similar.
 
 Lab orders are co-signed by your Deputy head of department or Head of your research group. 
