@@ -76,11 +76,11 @@ Click the button below to order a lab deletion of an active lab under your data 
 
 <SDButton form="request_lab_deletion" />
 
-* **Who can order:** Data space leaders and Lab leaders in collaboration.
+* **Who can order:** Lab leaders.
 * **Required attachment**: [A signed lab deletion order](/administer-science/agreements/downloads#lab-deletion-order).
-* **Expected response time:** Weeks.
+* **Expected delivery time:** One month.
 * **Expected delivery:** Countersignature from HUNT Cloud on your lab deletion order confirming that lab data, including online and offline duplicate copies, are deleted.
-* **Cost:** Included in your lab subscription.
+* **Cost:** No deletion cost applies. Lab costs stop on the date we receive the order. Optional tape archiving is charged separately and added to your final invoice. See [Services specifications](/administer-science/services/specifications) and [Price list](/administer-science/prices/pricelist) for tape costs.
 
 ::: danger
 
@@ -89,7 +89,7 @@ Once your lab data is deleted it can not be recreated. You must ensure that you 
 :::
 
 
-### Update lab leader
+### Update lab leader role
 
 Click the button below to update lab leader roles for labs attached to your data space.
 

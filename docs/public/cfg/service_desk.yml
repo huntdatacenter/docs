@@ -417,12 +417,11 @@ request_lab_deletion:
     ]
   requirements:
     [
-      "<b>Who can order:</b> Data space leaders and Lab leaders in collaboration.",
+      "<b>Who can order:</b> Lab leaders.",
       "<b>Required attachment</b>: <a href='/administer-science/agreements/downloads/#lab-deletion-order' target='_blank'>A signed lab deletion order</a>.",
-      "<b>Expected response time:</b> Weeks.",
+      "<b>Expected delivery time:</b> One month.",
       "<b>Expected delivery:</b> Countersignature from HUNT Cloud on your lab deletion order confirming that lab data, including online and offline duplicate copies, are deleted.",
-      "<b>Cost:</b> Included in your lab subscription.",
-      "<b>Cost:</b> If lab is to be stored in tape archive, it comes with one time fee for archiving. Price cab ve seen <a href='/administer-science/prices/pricelist/' target='_blank'> in our price list</a>",
+      "<b>Cost:</b> No deletion cost applies. Lab costs stop on the date we receive the order. Optional tape archiving is charged separately and added to your final invoice. See <a href='/administer-science/services/specifications/' target='_blank'>Services specifications</a> and <a href='/administer-science/prices/pricelist/' target='_blank'>Price list</a> for tape costs.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
   attachments: []
@@ -469,7 +468,7 @@ request_external_import_kista:
     ]
   requirements:
     [
-      "<b>Who can order:</b> Data space leaders or Data space compliance coordinators.",
+      "<b>Who can order:</b> Data space leaders or Data space compliance administrators.",
       "<b>Required attachments</b>: (1) <a href='/administer-science/agreements/downloads/#external-kista-import-order' target='_blank'>A signed external kista import order</a>, and (2) one <a href='/data-transfers/external-kista/#ssh-key-pair' target='_blank'>SSH public key</a> from the external uploader.",
       "<b>Expected response time:</b> Days.",
       "<b>Expected delivery:</b> Kista access information sent to the lab user that will import the data.",
@@ -520,7 +519,7 @@ request_external_export_kista:
     ]
   requirements:
     [
-      "<b>Who can order:</b> Data space leaders or Data space compliance coordinators.",
+      "<b>Who can order:</b> Data space leaders or Data space compliance administrators.",
       "<b>Required attachments</b>: (1) <a href='/administer-science/agreements/downloads/#external-kista-export-order' target='_blank'>A signed external kista export order </a> and (2) <a href='/data-transfers/external-kista/#ssh-key-pair' target='_blank'>SSH public key </a> from the external downloader.",
       "<b>Expected response time:</b> Days.",
       "<b>Expected delivery:</b> Access information sent to the lab user that will make data available for export.",
@@ -558,7 +557,7 @@ request_network_opening:
     ]
   requirements:
     [
-      "<b>Who can order:</b> Data space leaders or Data space compliance coordinators.",
+      "<b>Who can order:</b> Data space leaders or Data space compliance administrators.",
       "<b>Required information</b>: IPv4 address and port number for the external party.",
       "<b>Required attachments</b>: <a href='/administer-science/agreements/downloads/#network-opening-order' target='_blank'>A signed network opening order </a>.",
       "<b>Expected response time:</b> Days.",
@@ -621,7 +620,7 @@ update_data_space_administrator_role:
   attachments: []
 
 request_lab_leader_role:
-  title: "Request update of lab leader"
+  title: "Request update of lab leader role"
   template:
     subject: "Update lab leader role - {{ labname }} in {{ dataspace }}"
     body: |
@@ -774,7 +773,7 @@ request_vat_exemption:
     ]
   requirements:
     [
-      "<b>Who can order:</b> Lab leaders and lab coordiantors.",
+      "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Required attachment</b>: (one or more of the following): collaboration agreement, consortium agreement, grant applications and/or publications listing authors from both institutions.",
       "<b>Expected delivery time:</b> Weeks.",
       "<b>Cost:</b> Included in the lab subscription.",
@@ -1984,7 +1983,7 @@ request_new_storage_volume:
     [
       "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Required information</b>: lab name, machine name, volume name and total size in terabytes.",
-      "<b>Expected response time:</b> One week.",
+      "<b>Expected response time:</b> One week. The volume expansion requires a machine restart that needs to be scheduled 9-11 am CET on a workday.",
       "<b>Expected delivery:</b> New storage volume attached (mounted) to your lab machine.",
       "<b>Cost:</b> New storage is included in your total storage plan.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
