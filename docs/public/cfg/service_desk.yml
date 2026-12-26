@@ -88,7 +88,7 @@ general_lab_request:
     ]
   requirements:
     [
-      "<b>Who can order:</b> Lab leaders, coordinators, and users.",
+      "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Expected response time:</b> Days.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
@@ -520,7 +520,7 @@ request_external_export_kista:
   requirements:
     [
       "<b>Who can order:</b> Data space leaders or Data space compliance administrators.",
-      "<b>Required attachments</b>: (1) <a href='/administer-science/agreements/downloads/#external-kista-export-order' target='_blank'>A signed external kista export order </a> and (2) <a href='/data-transfers/external-kista/#ssh-key-pair' target='_blank'>SSH public key </a> from the external downloader.",
+      "<b>Required attachments</b>: (1) <a href='/administer-science/agreements/downloads/#external-kista-export-order' target='_blank'>A signed external kista export order</a>, and (2) one <a href='/data-transfers/external-kista/#ssh-key-pair' target='_blank'>SSH public key</a> from the external downloader.",
       "<b>Expected response time:</b> Days.",
       "<b>Expected delivery:</b> Access information sent to the lab user that will make data available for export.",
       "<b>Cost:</b> Included in your data space subscription.",
@@ -775,7 +775,7 @@ request_vat_exemption:
     [
       "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Required attachment</b>: (one or more of the following): collaboration agreement, consortium agreement, grant applications and/or publications listing authors from both institutions.",
-      "<b>Expected delivery time:</b> Weeks.",
+      "<b>Expected delivery:</b> Weeks.",
       "<b>Cost:</b> Included in the lab subscription.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",
     ]
@@ -1898,7 +1898,7 @@ request_downsize_existing_volume:
     [
       "<b>Who can order:</b> Lab leaders and lab coordinators.",
       "<b>Required information</b>: lab name, machine name, volume name and intended size.",
-      "<b>Expected response time:</b> One week. The volume downsize requires a machine restart that needs to be scheduled 9-11am on a workday.",
+      "<b>Expected response time:</b> One week. The volume downsize requires a machine restart that needs to be scheduled 9-11 AM on a workday.",
       "<b>Expected delivery:</b> Decreased storage capacity.",
       "<b>Cost:</b> As per your total storage plan.",
       "<b>We care about your privacy.</b> Read our privacy statement <a href='/govern-science/privacy-statement' target='_blank'' >(link here)</a> to learn how we process your personal data when you send us a request.",

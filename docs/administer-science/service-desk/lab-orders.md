@@ -429,28 +429,28 @@ This form serves for ordering of volume deletion.
 
 <SDButton form="request_volume_deletion" />
 
+* **Who can order:** Lab leaders.
+* **Required information**: Lab name, machine name, volume name.
+* **Expected response time:** Days
+* **Cost:** No additional costs.
+
 ::: danger
 
 Once data on volume is deleted, it can not be recreated. You must ensure that you have exported all data that you intend to preserve from the volume **before** you order a volume deletion. [Contact us](/contact) if you need guidance with this work.
 
 :::
 
-* **Who can order:** Lab leaders.
-* **Required information**: Lab name, machine name, volume name.
-* **Expected response time:** Days
-* **Cost:** No additional costs.
+### Tape service
 
-### Tape backup
-
-Use below form if you wish to order a scheduled backup to tape or one-time archive of your data.
-If you want to learn more on what tape is and how it works, read our [tape service guide](/administer-science/data/tape-service/).
+Order a scheduled tape backup or a one-time archive of your data using the form below. Visit our [tape service guide](/administer-science/data/tape-service/) to learn how tape storage works.
 
 <SDButton form="request_tape_backup" />
 
-* **Who can order:** Lab leader and coordinator.
+* **Who can order:** Lab leaders and lab coordinators.
 * **Required information:** Size of dataset and retention period.
-* **Expected delivery time:** Up to 2 weeks.
-* **Cost:** Can be found in our [price list](/administer-science/prices/pricelist#current-version)
+* **Expected delivery time:** Weeks.
+* **Expected delivery:** Data on duplicated encrypted tapes stored in HUNT Cloud's facilities.
+* **Cost:** As specified in the [Services specifications](/administer-science/services/specifications) and [Price list](/administer-science/prices/pricelist).
 
 
 ## Data transfers
@@ -571,21 +571,6 @@ As default, all invoices to labs outside NTNU will include value added tax (VAT)
 * **Required attachment** (one or more of the following): collaboration agreement, consortium agreement, grant applications and/or publications listing authors from both institutions.
 * **Expected response time:** Weeks.
 * **Cost:** Included in the lab subscription.
-
-## Community membership
-
-### Add a new community member
-
-Labs under a BLUE data space subscription levels may invite collaborators to their [HUNT Cloud community](/do-science/community/) channels that are not active users in their lab. Membership is voluntary, and new members will be asked to consent to our data processing for the service.
-
-<SDButton form="request_community_membership" />
-
-* **Who can order:** Lab leaders and lab coordinators on BLUE data space subscription levels.
-* **Expected response time:** Days.
-* **Expected delivery:** Link to the community consent forwarded to your collaborator on email.
-* **Required information:** Contact information and affiliation for your collaborator.
-* **Required action for new member:** Read and consent to the data processing terms of the service.
-* **Cost:** Included in the data space subscription.
 
 ## Tingweek
 
