@@ -2,12 +2,12 @@
 title: Technical administration
 category: Frequently asked questions
 permalink: /administer-science/faq/technical-administration/
-description: This page contains common questions on scientific administration in HUNT Cloud.
+description: Common questions on resource allocation and sharing across labs.
 ---
 
 # Technical administration FAQ
 
-**This FAQ is intended for technical administrators that administer activities across one to many labs inside a data spaces.**
+**This page is intended for technical administrators that administer activities across one to many labs inside a data space.**
 
 [[toc]]
 

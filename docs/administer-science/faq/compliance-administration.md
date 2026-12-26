@@ -2,12 +2,12 @@
 title: Compliance administration
 category: Frequently asked questions
 permalink: /administer-science/faq/compliance-administration/
-description: This page contains common questions on scientific administration in HUNT Cloud.
+description: Common questions on adding labs, contract management, and compliance.
 ---
 
 # Compliance administration FAQ
 
-**This FAQ is intended for compliance administrators that administer activities across one to many labs inside a data spaces.**
+**This page is intended for compliance administrators that administer activities across one to many labs inside a data space.**
 
 [[toc]]
 
@@ -17,7 +17,7 @@ See our [Administer science FAQ](/administer-science/faq/) for supplemental admi
 
 :::
 
-## Lab management
+## Lab lifecycle
 
 ### How can we add a new lab to our existing data space?
 

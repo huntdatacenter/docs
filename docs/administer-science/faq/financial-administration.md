@@ -2,12 +2,12 @@
 title: Finance administration
 category: Frequently asked questions
 permalink: /administer-science/faq/financial-administration/
-description: This page contains common questions on scientific administration in HUNT Cloud.
+description: Common questions on billing, prices, and financial administration.
 ---
 
 # Financial administration FAQ
 
-**This FAQ is intended for compliance administrators that administer activities across one to many labs inside a data spaces.**
+**This page is intended for financial administrators that administer activities across one to many labs inside a data space.**
 
 [[toc]]
 

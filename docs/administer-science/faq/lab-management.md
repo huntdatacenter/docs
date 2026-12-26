@@ -2,12 +2,12 @@
 title: Lab management
 category: Frequently asked questions
 permalink: /administer-science/faq/lab-management/
-description: This page contains common questions on scientific administration in HUNT Cloud.
+description: Common questions on lab coordination, user management, and lab reports.
 ---
 
 # Lab management FAQ
 
-**This FAQ is intended for lab coordinators and lab leaders that manages activities within one lab.**
+**This page is intended for lab coordinators and lab leaders that manage activities within one lab.**
 
 [[toc]]
 
@@ -31,7 +31,7 @@ Lab leaders and lab coordinators may order access for new lab users in our [admi
 
 ### How do we add existing lab users to a new lab? 
 
-Send us one user agreement per user via the [administer science service desk](/administer-science/service-desk/lab-orders#add-a-new-lab-user) as each lab holds independent user agreements. This is the same process as adding new users. However, existing users will only received a SSH connection for the new lab as VPN and user name stays the same.
+Send us one user agreement per user via the [administer science service desk](/administer-science/service-desk/lab-orders#add-a-new-lab-user) as each lab holds independent user agreements. This is the same process as adding new users. However, existing users will only receive an SSH connection for the new lab as VPN and user name stays the same.
 
 ### How long does an account activation take?
 
@@ -50,7 +50,7 @@ Yes. Part of the rationale for our services is to keep data close to its donors 
 
 We aim to send regular reports to lab leaders and lab coordinators of the resource allocations and usage in their lab environments. Here is a collection of some of the known issues as of today:
 
-The reported storage volumes may deviate from the observed storage as you see it inside your lab machines. We know of a few reasons why this may happen which is listed below. You can check your storage as reported on your machines by logging into the machine and type `df -h`.
+The reported storage volumes may deviate from the observed storage as you see it inside your lab machines. We know of a few reasons why this may happen which are listed below. You can check your storage as reported on your machines by logging into the machine and type `df -h`.
 
 ### Discrepancy in reported volume numbers
 
@@ -58,14 +58,14 @@ Storage volumes that are attached to the machine, but not mounted as volumes, wi
 
 ### Discrepancy in reported volume sizes
 
-Storage volumes sizes may show larger sizes in the report than those you observe in your machine. One reason for this could be that the volume size is expanded on our end, although we have not effectuated this on your end as this will require a planned restart of the machine.
+Storage volume sizes may show larger sizes in the report than those you observe in your machine. One reason for this could be that the volume size is expanded on our end, although we have not effectuated this on your end as this will require a planned restart of the machine.
 
 ### Discrepancy in reported volume usage
 
-Volumes that are attached to machines that has been running without a restart since December 2019 may report zero usage. These machine may need a restart for all of your volumes to be reported correctly. You can do this yourself by logging into the machine where the storage is attached and execute the `sudo reboot` command.
+Volumes that are attached to machines that has been running without a restart since December 2019 may report zero usage. These machines may need a restart for all of your volumes to be reported correctly. You can do this yourself by logging into the machine where the storage is attached and execute the `sudo reboot` command.
 
 ::: warning WARNING
 
-Rebooting a lab machine will affect all lab users. We advice that you discuss this with your lab team and announce the restart so no one looses their valuable work.
+Rebooting a lab machine will affect all lab users. We advise that you discuss this with your lab team and announce the restart so no one loses their valuable work.
 
 :::

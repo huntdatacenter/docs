@@ -8,7 +8,7 @@ description: This page contains common questions on scientific governance in HUN
 # Govern science FAQ
 
 
-**This FAQ is intended for individuals that govern science in HUNT Cloud.**
+**This page is intended for individuals that govern science in HUNT Cloud.**
 
 * [Tingweek FAQ](/govern-science/tingweek/faq)
 * [Policies FAQ](/govern-science/policies/faq)

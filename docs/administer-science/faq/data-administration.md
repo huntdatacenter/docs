@@ -2,12 +2,12 @@
 title: Data administration
 category: Frequently asked questions
 permalink: /administer-science/faq/data-administration/
-description: This page contains common questions on scientific administration in HUNT Cloud.
+description: Common questions on data management across labs.
 ---
 
 # Data administration FAQ
 
-**This FAQ is intended for data administrators that administer activities across one to many labs inside a data spaces.**
+**This page is intended for data administrators that administer activities across one to many labs inside a data space.**
 
 [[toc]]
 

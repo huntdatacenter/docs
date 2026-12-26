@@ -7,7 +7,7 @@ description: Frequently asked questions
 
 # Do science FAQ
 
-This FAQ is intended for lab users that do science in labs:
+This page is intended for lab users that do science in labs:
 
 - [Access](/do-science/faq/access)
 - [Compute](/do-science/faq/compute)
