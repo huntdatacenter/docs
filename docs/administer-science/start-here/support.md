@@ -30,7 +30,7 @@ We have a dedicated account program for follow-up of larger research groups, cen
 
 We appoint time three times per year to meet for information, feedback and discussion on how to develop the services in HUNT Cloud forward. We call these user forums for Tings. Invitations are forwarded on email.
 
-We encourage all users to join and voice their opinions in the four Tings: "Lab ting" focus on user experience inside labs, "Administrator ting" focus on administrative aspects, "Data controller ting" focus on ethics, privacy and security aspects, and finally the "Financial ting" focuses on financial and strategic aspects of our development.
+We encourage all users to join and voice their opinions in the three Tings: "Lab ting" focus on user experience inside labs, "Admin ting" focus on administrative aspects, and "Security and privacy ting" focus on ethics, privacy and security aspects.
 
 ### Read more
 

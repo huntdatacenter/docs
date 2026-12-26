@@ -23,7 +23,7 @@ buttons:
    icon: "mdi-check-circle"
 ---
 
-# HUNT Cloud Tingweek
+# Tingweeks
 
 **We appoint time three times per year to meet for information, feedback and discussions on how to develop the services in HUNT Cloud to better elevate science. We call these gatherings Tings.**
 

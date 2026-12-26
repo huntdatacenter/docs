@@ -16,7 +16,7 @@ We arrange them as a layered set for distinct groups. The meetings are spread ou
 
 ## The different Tings
 
-We appoint time for three different Tings during the Tingweek to elevate voices and collective knowledge from distinct groups within our HUNT Cloud community. All users and administrators in HUNT Cloud are welcome to participate in all Tings.
+We hold three Tings during the week to elevate voices and collective knowledge from different parts of our community. All lab users and administrators are welcome to participate in all Tings.
 
 ### Labting
 
@@ -26,7 +26,7 @@ This is our allting where we focus on **user experiences inside labs**. All acti
 
 This is the Ting where we focus on **administrative aspects** in labs and data spaces. All data space administrators, lab leaders and lab coordinators are invited for information, feedback and discussion on administration of data, technologies and training. The Admin ting also covers financial aspects related to prices, invoices and services specifications. Ting resolutions are also announced in this Ting.
 
-### Data controller ting
+### Security and privacy ting
 
 This is the Ting where we initiate **cross-organizational dialogue on privacy, security and ethics** in HUNT Cloud. All privacy and security contacts, and data space compliance administrators, are invited.
 
@@ -34,7 +34,7 @@ This is the Ting where we initiate **cross-organizational dialogue on privacy, s
 
 ### Dates
 
-:::
+::: plain
 [See past and future Ting dates](/govern-science/tingweek/dates).
 :::
 
@@ -44,7 +44,7 @@ Our Tingweeks take place during one week in winter, spring and autumn.
 
 We aim to schedule our winter Ting in mid-February, the week before Norway's winter holidays (vinterferie). The spring Ting is scheduled in late May or early June. The autumn Ting is scheduled in the second half of October, usually the week after Norway's autumn holiday (høstferie).
 
-Individual Tings are scheduled throughout the week at fixed time slots. The current schedule is as follows: Labting is held on Tuesdays 2-4 pm CET, Admin ting on Wednesdays 9-11 am CET and Data controller ting on Wednesdays 1-3 pm CET.
+Individual Tings are scheduled throughout the week at fixed time slots. The current schedule is as follows: Labting is held on Tuesdays 2-4 pm CET, Admin ting on Wednesdays 9-11 am CET and Security and privacy ting on Wednesdays 1-3 pm CET.
 
 ## Agenda
 

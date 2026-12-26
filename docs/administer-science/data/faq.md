@@ -14,7 +14,7 @@ description: This page list frequently asked questions about data coordination i
 
 ::: plain
 
-This section prospers on questions. [Contact us](/contact) with burning topics so we can grow the page together.
+This section prospers on questions. [Contact us](/contact) with your questions so we can expand this page together.
 
 :::
 

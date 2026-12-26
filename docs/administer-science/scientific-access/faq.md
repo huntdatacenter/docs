@@ -13,7 +13,7 @@ description: This page contains common questions on scientific access to HUNT Cl
 
 ::: plain
 
-This section prospers on questions. [Contact us](/contact) with your wonders and burning questions.
+This section prospers on questions. [Contact us](/contact) with your questions so we can expand this page together.
 
 :::
 

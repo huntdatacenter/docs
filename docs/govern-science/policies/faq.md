@@ -14,6 +14,6 @@ description: This page cover policies within HUNT Cloud.
 
 ::: plain
 
-This section prospers on questions. [Contact us](/contact) with your burning topics so we can grow the page together.
+This section prospers on questions. [Contact us](/contact) with your questions so we can expand this page together.
 
 :::

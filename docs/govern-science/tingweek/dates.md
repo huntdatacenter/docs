@@ -25,13 +25,13 @@ description: This page lists information and questions about our Tingweeks.
 
 - **Labting**: Tuesday 1 June 2027 - 2 to 3 p.m. CET
 - **Admin ting**: Wednesday 2 June 2027 - 9 to 10 a.m. CET
-- **Data controller ting**: Wednesday 2 June 2027 - 2 to 3 p.m. CET
+- **Security and privacy ting**: Wednesday 2 June 2027 - 2 to 3 p.m. CET
 
 ### Tingweek #20 (2027-02)
 
 - **Labting**: Tuesday 9 February 2027 - 2 to 3 p.m. CET
 - **Admin ting**: Wednesday 10 February 2027 - 9 to 10 a.m. CET
-- **Data controller ting**: Wednesday 10 February 2027 - 2 to 3 p.m. CET
+- **Security and privacy ting**: Wednesday 10 February 2027 - 2 to 3 p.m. CET
 
 ### Tingweek #19 (2026-10)
 
