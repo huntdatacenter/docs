@@ -7,11 +7,13 @@ description: If you run into any issues, please send us an email or chat with us
 
 # Contact us
 
+**Use the options below to find the right channel for your request.**
+
 !["Victorian mailbox in red and yellow."](./images/hunt-cloud_mailbox_250.jpg)
 
 ### General requests
 
-Click the blue button to contact us for information, dialogues on how your science may prosper from our services, how to establish your first lab, how we protect your data etc. - or just to share the joy and excitement of data-driven science!
+Click the "Contact HUNT Cloud" button to reach us for information, discuss how your science may benefit from our services, learn how to establish your first lab, or understand how we protect your data. We also welcome messages that simply share the joy of data-driven science!
 
 <SDButton form="general_contact_request" />
 
@@ -25,12 +27,12 @@ To speed up your answers and deliveries, check if your request is predefined in 
 
 ### Cloud community for active users
 
-Come join us at our community cafe ([hunt-cloud.slack.com](https://hunt-cloud.slack.com)) to chat with lab users from other labs and us at HUNT Cloud. [Click here](/do-science/community/) to learn more.
+Join our community on [hunt-cloud.slack.com](https://hunt-cloud.slack.com) to chat with lab users from other labs and with us at HUNT Cloud. [Learn more about the community](/do-science/community/).
 
-### <font color="#bc463e">EMERGENCIES</font>
+### <span style="color:#bc463e">EMERGENCIES</span>
 
 Report ongoing data breach or data loss to [soc@ntnu.no](mailto:soc@ntnu.no) and phone [906 64 350](https://innsida.ntnu.no/wiki/-/wiki/English/NTNU+SOC+-+Digital+security).
 
-### <font color="#bc463e">Threats and vulnerabilities</font>
+### <span style="color:#bc463e">Threats and vulnerabilities</span>
 
-Report potential threats, vulnerabilities and adverse events by clicking the blue "Contact HUNT Cloud" button above.
+Report potential threats, vulnerabilities and adverse events by clicking the "Contact HUNT Cloud" button above.
