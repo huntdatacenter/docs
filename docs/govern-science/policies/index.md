@@ -16,8 +16,6 @@ description: This page list policies for HUNT Cloud.
 
 This document state our overarching quality management policy. We build our quality framework to ensure predictable services from this policy.
 
-The current HUNT Cloud Quality policy is revision 1.6 from 2026-05-08.
-
 ### Agent friendly version
 
 - [Quality policy](/govern-science/policies/quality-policy/) ([.md](/govern-science/policies/quality-policy/index.md){download})
@@ -36,8 +34,6 @@ The PDF version is the authoritative version in case of discrepancies between th
 
 This document state our overarching information security and privacy management policy. We build our security and privacy framework from this policy to protect information assets and manage risk so that services remain trustworthy for data controllers and scientists.
 
-The current HUNT Cloud Security and privacy management policy is revision 2.9 from 2026-11-08.
-
 ### Agent friendly version
 
 - [Security and privacy management policy](/govern-science/policies/security-and-privacy-management-policy/) ([.md](/govern-science/policies/security-and-privacy-management-policy/index.md){download})
@@ -54,9 +50,7 @@ The PDF version is the authoritative version in case of discrepancies between th
 
 ## Security and privacy policies
 
-This document outlines our individual information security and privacy policies. Collectively, these policies provides the detailed framework that we use to protect technologies and data in HUNT Cloud, and to ensure that every control is implemented in accordance with international standards, regulations and data agreements. Practical implementation is documented in supporting procedures that are available on request.
-
-The current HUNT Cloud Security and privacy policies is revision 6.8 from 2026-12-16.
+This document outlines our security and privacy policies governing the protection of technologies and data in HUNT Cloud. Collectively, they form a framework mapped to ISO/IEC 27002, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701 and GDPR. The document contains 362 policies, 299 must-statements and 50 should-statements. Supporting procedures document practical implementations and are available on request.
 
 ### Agent friendly version
 
