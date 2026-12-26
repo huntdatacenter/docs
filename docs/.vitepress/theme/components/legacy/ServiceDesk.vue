@@ -407,6 +407,13 @@ onMounted(() => {
                             @focus="$event.target.select()"
                             @update:model-value="setValue($event, item.key)"
                           />
+
+                          <p
+                            v-else-if="item.field === 'section'"
+                            class="text-subtitle-2 text-grey-darken-1 mt-2 mb-1"
+                          >
+                            {{ item.label }}
+                          </p>
                         </v-col>
                       </template>
                     </v-row>

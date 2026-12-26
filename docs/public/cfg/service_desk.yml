@@ -219,6 +219,53 @@ request_new_lab:
         autocapitalize: "off",
         field: "textfield",
       },
+      {
+        label: "Are you from NTNU or an external organization?",
+        key: "client_type",
+        field: "autocompleteone",
+        options:
+          [
+            { value: "ntnu", text: "NTNU" },
+            { value: "external", text: "External" },
+          ],
+      },
+      {
+        label: "Account Information: Kostnadssted",
+        key: "account_information_k_sted",
+        autocapitalize: "off",
+        field: "textfield",
+        optional: "(formData) => formData.client_type !== 'ntnu'",
+        hide: "(formData) => formData.client_type !== 'ntnu'",
+      },
+      {
+        label: "Account Information: Project Number",
+        key: "account_information_p_number",
+        autocapitalize: "off",
+        field: "textfield",
+        optional: "(formData) => formData.client_type !== 'ntnu'",
+        hide: "(formData) => formData.client_type !== 'ntnu'",
+      },
+      {
+        label: "Billing Information: PEPPOL BIS",
+        key: "billing_information_peppol_bis",
+        autocapitalize: "off",
+        field: "textfield",
+        optional: "(formData) => formData.client_type !== 'external'",
+        hide: "(formData) => formData.client_type !== 'external'",
+      },
+      {
+        label: "Billing Information: REFERENCE NUMBER",
+        key: "billing_information_reference_number",
+        autocapitalize: "off",
+        field: "textfield",
+        optional: "(formData) => formData.client_type !== 'external'",
+        hide: "(formData) => formData.client_type !== 'external'"
+      },
+      {
+        label: "Below are our standard lab resources. Change if you need other sizes:",
+        key: "resource_section",
+        field: "section",
+      },
       
 #      { label: "Data space name", 
 #        key: "data_space", 
@@ -305,48 +352,6 @@ request_new_lab:
         step: 100,
         field: "number",
         default: 300,
-      },
-      {
-        label: "Are you from NTNU or external?",
-        key: "client_type",
-        field: "autocompleteone",
-        options:
-          [
-            { value: "ntnu", text: "NTNU" },
-            { value: "external", text: "External" },
-          ],
-      },
-      {
-        label: "Account Information: Kostnadssted",
-        key: "account_information_k_sted",
-        autocapitalize: "off",
-        field: "textfield",
-        optional: "(formData) => formData.client_type !== 'ntnu'",
-        hide: "(formData) => formData.client_type !== 'ntnu'",
-      },
-      {
-        label: "Account Information: Project Number",
-        key: "account_information_p_number",
-        autocapitalize: "off",
-        field: "textfield",
-        optional: "(formData) => formData.client_type !== 'ntnu'",
-        hide: "(formData) => formData.client_type !== 'ntnu'",
-      },
-      {
-        label: "Billing Information: PEPPOL BIS",
-        key: "billing_information_peppol_bis",
-        autocapitalize: "off",
-        field: "textfield",
-        optional: "(formData) => formData.client_type !== 'external'",
-        hide: "(formData) => formData.client_type !== 'external'",
-      },
-      {
-        label: "Billing Information: REFERENCE NUMBER",
-        key: "billing_information_reference_number",
-        autocapitalize: "off",
-        field: "textfield",
-        optional: "(formData) => formData.client_type !== 'external'",
-        hide: "(formData) => formData.client_type !== 'external'"
       },
     ]
   requirements:
