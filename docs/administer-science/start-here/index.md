@@ -33,6 +33,10 @@ buttons:
       subtitle: 'Intro to support in HUNT Clouds.'
       href: '/administer-science/start-here/support'
       icon: "mdi-help-circle-outline"
+    - title: 'Roles'
+      subtitle: 'Intro to roles in HUNT Cloud.'
+      href: '/administer-science/roles'
+      icon: "mdi-account-group"
 ---
 
 # Start here

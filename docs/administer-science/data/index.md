@@ -21,6 +21,10 @@ description: This page gives an introduction to data administration in HUNT Clou
 * [External kista](/do-science/data-transfers/external-kista) for data transfers to and from external users outside HUNT Cloud.
 * See our [internal](/do-science/faq/internal-transfer) and [external](/do-science/faq/external-transfer) pages in the do science FAQ for general information on the services.
 
+### DPIAs and data applications
+
+See our [DPIAs and data applications](/administer-science/dpia-and-data-applications) page for information on data protection impact assessments and data applications.
+
 ::: tip
 This section thrives on ideas and feedback. [Contact us](/contact) with things that you would like so see included.
 :::

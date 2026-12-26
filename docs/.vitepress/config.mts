@@ -770,10 +770,10 @@ function sidebarAdministerScience() {
       link: "/administer-science/",
       collapsed: false,
       items: [
-        // {
-        //   text: "Welcome",
-        //   link: "/administer-science/",
-        // // },
+        {
+          text: "Welcome",
+          link: "/administer-science/",
+        },
         {
           text: "System status",
           link: "/administer-science/system-status",
@@ -793,14 +793,6 @@ function sidebarAdministerScience() {
         {
           text: "Contribute",
           link: "/administer-science/contribute",
-        },
-        {
-          text: "Roles",
-          link: "/administer-science/roles",
-        },
-        {
-          text: "DPIAs and data applications",
-          link: "/administer-science/dpia-and-data-applications",
         },
       ],
     },
@@ -824,6 +816,33 @@ function sidebarAdministerScience() {
         {
           text: "Organizational orders",
           link: "/administer-science/service-desk/organizational-orders",
+        },
+      ],
+    },
+    {
+      text: "Start here",
+      collapsed: true,
+      link: "/administer-science/start-here/",
+      items: [
+        {
+          text: "Introduction",
+          link: "/administer-science/start-here/",
+        },
+        {
+          text: "Labs",
+          link: "/administer-science/start-here/labs",
+        },
+        {
+          text: "Users",
+          link: "/administer-science/start-here/users",
+        },
+        {
+          text: "Agreements",
+          link: "/administer-science/start-here/agreements",
+        },
+        {
+          text: "Finance",
+          link: "/administer-science/start-here/finance",
         },
       ],
     },
@@ -907,6 +926,10 @@ function sidebarAdministerScience() {
           link: "/administer-science/data/",
         },
         {
+          text: "DPIAs and data applications",
+          link: "/administer-science/dpia-and-data-applications",
+        },
+        {
           text: "Tape service",
           collapsed: true,
           link: "/administer-science/data/tape-service/",
@@ -941,7 +964,7 @@ function sidebarAdministerScience() {
       ],
     },
     {
-      text: "Scientific access",
+      text: "Access",
       collapsed: true,
       link: "/administer-science/scientific-access/",
       items: [
