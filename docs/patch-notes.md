@@ -258,7 +258,7 @@ Our community translation of [Freedom to explore](/do-science/community/freedom-
 
 **Migration to the new location has started**
 
-After years in the making, we are excited to announce that the migration to our new location and cloud installation has started! We have a new server-room with upgraded equipment and more flexibility ready for your as soon as you complete your migration. We are reaching out to labs to schedule the migration with the aim to avoid conflicts with deadlines and other important work. See our [FAQ pages for migration](/do-science/faq/migration) for more information.
+After years in the making, we are excited to announce that the migration to our new location and cloud installation has started! We have a new server-room with upgraded equipment and more flexibility ready for your as soon as you complete your migration. We are reaching out to labs to schedule the migration with the aim to avoid conflicts with deadlines and other important work. See our FAQ pages on migration for more information.
 
 **New price list (v4.1)**
 
@@ -673,7 +673,7 @@ We are introducing the ability for users to reset passphrase directly in Workben
 
 We are changing the way we approach onboarding of new users. This approach allows you to connect to our services using tailored-to-you copy-paste commands for your initial configuration.
 
-* You can find Lab access link in your onboarding email, or request a new link in our Do science [service desk](/do-science/service-desk/#request-lab-access-reissue)
+* You can find Lab access link in your onboarding email, or request a new link in our Do science [service desk](/do-science/service-desk/#request-lab-access-link-reissue)
 
 
 <h3>Minor changes</h3>

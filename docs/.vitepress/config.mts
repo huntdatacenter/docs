@@ -745,14 +745,10 @@ function sidebarDoScience() {
           text: "Security",
           link: "/do-science/faq/security",
         },
-        // {
-        //   text: "Migration",
-        //   link: "/do-science/faq/migration",
-        // },
-        // {
-        //   text: "OS Upgrade",
-        //   link: "/do-science/faq/os-upgrade",
-        // },
+        {
+          text: "OS upgrade",
+          link: "/do-science/faq/os-upgrade",
+        },
         {
           text: "VPN update",
           link: "/do-science/faq/vpn-update",

@@ -32,7 +32,7 @@ Send us a [general service request](#general-service-request) if you can not fin
 
 ::: warning New users
 
-The service orders below are aimed at active lab users. Lab access for new users are ordered by lab leaders or lab coordinators from our [administer science service desk](/administer-science/service-desk/lab-orders#add-a-new-lab-user).
+The service orders below are aimed at active lab users. Lab access for new users are ordered by lab leaders or lab coordinators from our [administer science service desk](/administer-science/service-desk/lab-orders#new-lab-user).
 
 :::
 

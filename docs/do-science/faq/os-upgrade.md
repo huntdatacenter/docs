@@ -1,6 +1,6 @@
 ---
 title: OS Upgrade
-category: FAQ
+category: Frequently asked questions
 permalink: /do-science/faq/os-upgrade
 outline: 1
 description: This page lists frequently asked questions related to the 2026 OS upgrade of labs to new Ubuntu release.
@@ -11,6 +11,12 @@ description: This page lists frequently asked questions related to the 2026 OS u
 **This page lists frequently asked questions related to the OS Upgrades of labs to new Ubuntu release in 2026. [Contact us](/contact) with questions to help us grow this FAQ.**
 
 [[toc]]
+
+::: plain
+
+See our [do science FAQ](/do-science/faq/) for other FAQ topics.
+
+:::
 
 ## General
 

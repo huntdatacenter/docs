@@ -64,6 +64,7 @@ See our [Tingweek FAQ](/govern-science/tingweek/faq) for answers to common quest
 
 We aim to continuously evolve the Tingweeks along with evolving scientific and administrative needs:
 
+- Tingweek #20: The Data controller ting was renamed Security and privacy ting.
 - Tingweek #18: The Financial ting and Admin ting were merged. Lagtun resolutions were renamed Ting resolutions and from now on are promoted directly by HUNT Cloud.
 - Tingweek #14: The Coordinator ting changed name to Admin ting to focus on administrative aspects. Lagtun changed its name to Financial ting.
 - Tingweek #5: The original Coordinator ting changed name to Data space ting to reflect contractual roles in the new services model.

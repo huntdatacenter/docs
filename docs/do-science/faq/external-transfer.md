@@ -1,6 +1,6 @@
 ---
 title: External transfer
-category: FAQ
+category: Frequently asked questions
 permalink: /do-science/faq/external-transfer
 outline: 1
 description: This page lists frequently asked questions related to external transfers in labs.
@@ -8,9 +8,15 @@ description: This page lists frequently asked questions related to external tran
 
 # FAQ on external data transfer
 
-This page lists frequently asked questions related to external transfers in labs.
+**This page lists frequently asked questions related to external transfers in labs.**
 
 [[toc]]
+
+::: plain
+
+See our [do science FAQ](/do-science/faq/) for other FAQ topics.
+
+:::
 
 
 ## External Kista

@@ -1,6 +1,6 @@
 ---
 title: Storage
-category: FAQ
+category: Frequently asked questions
 permalink: /do-science/faq/storage
 outline: 1
 description: This page lists frequently asked questions related to lab storage.
@@ -8,9 +8,15 @@ description: This page lists frequently asked questions related to lab storage.
 
 # FAQ on lab storage
 
-This page lists frequently asked questions related to lab storage.
+**This page lists frequently asked questions related to lab storage.**
 
 [[toc]]
+
+::: plain
+
+See our [do science FAQ](/do-science/faq/) for other FAQ topics.
+
+:::
 
 ## Resources
 
