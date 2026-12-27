@@ -258,7 +258,7 @@ Our community translation of [Freedom to explore](/do-science/community/freedom-
 
 **Migration to the new location has started**
 
-After years in the making, we are excited to announce that the migration to our new location and cloud installation has started! We have a new server-room with upgraded equipment and more flexibility ready for your as soon as you complete your migration. We are reaching out to labs to schedule the migration with the aim to avoid conflicts with deadlines and other important work. See our [FAQ pages for migration](/do-science/faq/migration) for more information.
+After years in the making, we are excited to announce that the migration to our new location and cloud installation has started! We have a new server-room with upgraded equipment and more flexibility ready for your as soon as you complete your migration. We are reaching out to labs to schedule the migration with the aim to avoid conflicts with deadlines and other important work. See our FAQ pages on migration for more information.
 
 **New price list (v4.1)**
 
