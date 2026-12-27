@@ -73,7 +73,7 @@ After you have successfully completed above steps, you can login to your Workben
 
 ::: tip Cannot find your access link ?
 
-Request reissue [here](/do-science/service-desk/#request-lab-access-reissue)
+Request reissue [here](/do-science/service-desk/#request-lab-access-link-reissue)
 
 :::
 

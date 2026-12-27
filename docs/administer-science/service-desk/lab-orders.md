@@ -42,7 +42,7 @@ We are happy to see your science fly! 🚀 Click the button below to order a new
 
 It's important that you order lab access for each scientist (lab user) who will work in your lab as soon as you send us the above Lab order. Without these, your scientists will not be able to access your new lab.
 
-[Add your first lab user >>](/administer-science/service-desk/lab-orders#add-a-new-lab-user)
+[Add your first lab user >>](/administer-science/service-desk/lab-orders#new-lab-user)
 
 :::
 

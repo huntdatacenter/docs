@@ -11,7 +11,7 @@ description: Guide on how to request and receive your keys. Note requirements be
 
 ::: warning Requirements
 
-- Signed user agreement forwarded to us over the administer science [service desk](/administer-science/service-desk/lab-orders#add-a-new-lab-user) for account activation.
+- Signed user agreement forwarded to us over the administer science [service desk](/administer-science/service-desk/lab-orders#new-lab-user) for account activation.
 - Private phone to receive your lab keys.
 - Organizational email to receive your lab configuration files.
 

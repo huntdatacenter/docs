@@ -22,7 +22,7 @@ This section prospers on questions. [Contact us](/contact) with your questions s
 
 ### Where do we start?
 
-Welcome! The starting point for access to HUNT Cloud depends on your role: Organizations starts with [organizational access](/govern-science/organizational-access/), scientific centers and groups start with [scientific access](/administer-science/scientific-access/) and scientists starts with [lab access](/administer-science/service-desk/lab-orders#add-a-new-lab-user). [Contact us](/contact) if you need guidance.
+Welcome! The starting point for access to HUNT Cloud depends on your role: Organizations starts with [organizational access](/govern-science/organizational-access/), scientific centers and groups start with [scientific access](/administer-science/scientific-access/) and scientists starts with [lab access](/administer-science/service-desk/lab-orders#new-lab-user). [Contact us](/contact) if you need guidance.
 
 ### Do we need all agreement layers?
 

@@ -673,7 +673,7 @@ We are introducing the ability for users to reset passphrase directly in Workben
 
 We are changing the way we approach onboarding of new users. This approach allows you to connect to our services using tailored-to-you copy-paste commands for your initial configuration.
 
-* You can find Lab access link in your onboarding email, or request a new link in our Do science [service desk](/do-science/service-desk/#request-lab-access-reissue)
+* You can find Lab access link in your onboarding email, or request a new link in our Do science [service desk](/do-science/service-desk/#request-lab-access-link-reissue)
 
 
 <h3>Minor changes</h3>

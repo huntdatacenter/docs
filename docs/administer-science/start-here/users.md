@@ -40,5 +40,5 @@ When that is said, we encourage you to make a small offboarding check-list for u
 
 ### Read more
 
-- [Add a new lab user](/administer-science/service-desk/lab-orders#add-a-new-lab-user)
+- [Add a new lab user](/administer-science/service-desk/lab-orders#new-lab-user)
 
