@@ -1,6 +1,6 @@
 ---
 title: Access
-category: FAQ
+category: Frequently asked questions
 permalink: /do-science/faq/access
 outline: 1
 description: This page lists frequently asked questions related to access for lab users.
@@ -8,15 +8,21 @@ description: This page lists frequently asked questions related to access for la
 
 # FAQ on user access
 
-This page lists frequently asked questions related to lab user access in labs.
+**This page lists frequently asked questions related to lab user access in labs.**
 
 [[toc]]
+
+::: plain
+
+See our [do science FAQ](/do-science/faq/) for other FAQ topics.
+
+:::
 
 ## System access
 
 ### Can I connect from home?
 
-Most likely. We allow connections both from organizations and private networks. However, be aware that teleworking conditions from your own organization and/or conditions from your data controller may restrict connections outside your office space and from [private machines](#can-i-connect-from-my-private-machine). Contact your lab owner for more information on the specific conditions in your lab.
+Most likely. We allow connections both from organizations and private networks. However, be aware that teleworking conditions from your own organization and/or conditions from your data controller may restrict connections outside your office space and from [private machines](#can-i-connect-from-my-private-machine). Contact your lab leader for more information on the specific conditions in your lab.
 
 ### Can I connect from more than one local computer?
 
@@ -43,13 +49,13 @@ Your phone needs an updated OS that is able to install and activate the [Signal]
 
 ## Lab access
 
-### How can I reset my password?
+### How can I reset my SSH passphrase?
 
 You may request a SSH passphrase reset in our do science [service desk](/do-science/service-desk/#ssh-passphrase-reset).
 
-### How do I change my machine passphrase?
+### How do I change my SSH passphrase?
 
-You can change your SSH passphrase with the **`passwd`** command. You will be asked to type your current password, and your future password two times. You will need to run the command on both your entry and home machine for a full update. Order a SSH passphrase reset in our [service desk](/do-science/service-desk/#ssh-passphrase-reset) if you don't remember your passwords and need a reset.
+You can change your SSH passphrase with the **`passwd`** command. You will be asked to type your current passphrase, and your new passphrase two times. You will need to run the command on both your entry and home machine for a full update. Order a SSH passphrase reset in our [service desk](/do-science/service-desk/#ssh-passphrase-reset) if you don't remember your passphrase and need a reset.
 
 ```bash
 passwd

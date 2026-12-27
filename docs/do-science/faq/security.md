@@ -1,6 +1,6 @@
 ---
 title: Security
-category: FAQ
+category: Frequently asked questions
 permalink: /do-science/faq/security
 outline: 1
 description: This page lists frequently asked questions related to security management in labs.
@@ -8,9 +8,15 @@ description: This page lists frequently asked questions related to security mana
 
 # FAQ on security
 
-This page lists frequently asked questions related to security management in labs.
+**This page lists frequently asked questions related to security management in labs.**
 
 [[toc]]
+
+::: plain
+
+See our [do science FAQ](/do-science/faq/) for other FAQ topics.
+
+:::
 
 ## Incident reporting
 

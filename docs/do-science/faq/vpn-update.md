@@ -1,6 +1,6 @@
 ---
 title: VPN update
-category: FAQ
+category: Frequently asked questions
 permalink: /do-science/faq/vpn-update
 outline: 1
 description: This page lists frequently asked questions related to the 2026 VPN update.
@@ -21,6 +21,12 @@ The fastest way to get help today (Wednesday) is to contact us in your Slack lab
 ::: warning Link to the VPN update guide
 
 [Click here](/do-science/guides/access-guides/reset-vpn) to start with your VPN certificate reset.
+
+:::
+
+::: plain
+
+See our [do science FAQ](/do-science/faq/) for other FAQ topics.
 
 :::
 

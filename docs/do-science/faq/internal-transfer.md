@@ -1,6 +1,6 @@
 ---
 title: Internal transfer
-category: FAQ
+category: Frequently asked questions
 permalink: /do-science/faq/internal-transfer
 outline: 1
 description: This page lists frequently asked questions related to internal transfers and network openings in labs.
@@ -11,6 +11,12 @@ description: This page lists frequently asked questions related to internal tran
 **This page lists frequently asked questions related to internal transfers and network openings in labs.**
 
 [[toc]]
+
+::: plain
+
+See our [do science FAQ](/do-science/faq/) for other FAQ topics.
+
+:::
 
 ## Internal Kista
 

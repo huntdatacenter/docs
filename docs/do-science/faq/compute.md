@@ -1,6 +1,6 @@
 ---
 title: Compute
-category: FAQ
+category: Frequently asked questions
 permalink: /do-science/faq/compute
 outline: 1
 description: Frequently asked questions related to computation and analysis in labs.
@@ -8,9 +8,15 @@ description: Frequently asked questions related to computation and analysis in l
 
 # FAQ on lab compute
 
-This page lists frequently asked questions related to computation and analysis in labs.
+**This page lists frequently asked questions related to computation and analysis in labs.**
 
 [[toc]]
+
+::: plain
+
+See our [do science FAQ](/do-science/faq/) for other FAQ topics.
+
+:::
 
 ## Resources
 
